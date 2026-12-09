@@ -64,8 +64,6 @@ const STATIC_PAGES: SitemapUrl[] = [
   { loc: '/ve-jmenu-lilie', changefreq: 'monthly', priority: 0.8 },
   { loc: '/zasady-ochrany-osobnich-udaju', changefreq: 'yearly', priority: 0.5 },
   { loc: '/projekty', changefreq: 'weekly', priority: 0.9 },
-  { loc: '/probehle-akce', changefreq: 'weekly', priority: 0.7 },
-  { loc: '/admin', changefreq: 'monthly', priority: 0.3 },
 ];
 
 /** Obrázky z /public/images (bez externích URL) – pro image sitemap */
@@ -97,7 +95,6 @@ export async function getAllSitemapUrls(): Promise<SitemapUrl[]> {
     urls.push({
       ...p,
       loc: p.loc === '' ? SITE + '/' : SITE + p.loc + '/',
-      lastmod: now,
     });
   }
 
@@ -112,11 +109,10 @@ export async function getAllSitemapUrls(): Promise<SitemapUrl[]> {
   }
 
   for (const project of projects) {
+    // externí weby a projekty s vlastní stránkou (např. /ve-jmenu-lilie) do sitemapy znovu nepatří
+    if (project.externalUrl) continue;
     urls.push({
-      loc: project.externalUrl?.startsWith('http')
-        ? project.externalUrl
-        : `${SITE}${project.externalUrl || `/projekty/${project.slug}/`}`,
-      lastmod: now,
+      loc: `${SITE}/projekty/${project.slug}/`,
       changefreq: 'monthly',
       priority: 0.8,
     });
@@ -126,7 +122,6 @@ export async function getAllSitemapUrls(): Promise<SitemapUrl[]> {
   for (let page = 1; page <= totalPages; page++) {
     urls.push({
       loc: page === 1 ? `${SITE}/probehle-akce/` : `${SITE}/probehle-akce/${page}/`,
-      lastmod: now,
       changefreq: 'weekly',
       priority: 0.6,
     });
@@ -180,8 +175,8 @@ export async function getUrlsWithImages(): Promise<UrlWithImages[]> {
   }
 
   for (const project of projectsList) {
-    if (project.externalUrl?.startsWith('http')) continue;
-    const projectLoc = `${SITE}${project.externalUrl || `/projekty/${project.slug}/`}`;
+    if (project.externalUrl) continue;
+    const projectLoc = `${SITE}/projekty/${project.slug}/`;
     add(projectLoc, [{
       loc: project.heroImage.startsWith('http') ? project.heroImage : SITE + project.heroImage,
       title: project.heroImageAlt || project.name,

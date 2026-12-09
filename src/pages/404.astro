@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Navigation from '../components/Navigation.astro';
+import Footer from '../components/Footer.astro';
+
+const links = [
+  { href: '/projekty/', title: 'Projekty', text: 'Kameny zmizelých, Ve jménu lilie, Liberecké příběhy a další.' },
+  { href: '/magazin/', title: 'Magazín', text: 'Příběhy lidí a míst Liberce, rozhovory s pamětníky.' },
+  { href: '/kontakt/', title: 'Kontakt', text: 'Hledáte něco konkrétního? Napište nám.' },
+];
+---
+
+<BaseLayout
+  title="Stránka nenalezena – Memoriae Loci"
+  description="Tato stránka neexistuje nebo byla přesunuta."
+  noindex
+>
+  <Navigation />
+  <main class="min-h-[70vh] bg-slate-950 pt-32 pb-20">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl">
+      <p class="text-accent text-sm font-semibold uppercase tracking-wide mb-3">Chyba 404</p>
+      <h1 class="text-4xl md:text-6xl font-bold text-slate-50 mb-6">Toto místo jsme nenašli</h1>
+      <p class="text-slate-300 text-lg max-w-2xl mb-12">
+        Stránka neexistuje nebo se přestěhovala. Pokračujte na úvod nebo do některé z hlavních částí webu.
+      </p>
+      <div class="grid gap-4 md:grid-cols-3 mb-10">
+        {links.map((l) => (
+          <a href={l.href} class="group block rounded-lg border border-slate-800 bg-slate-900 p-6 hover:border-accent transition-colors">
+            <span class="block text-lg font-semibold text-slate-50 group-hover:text-accent transition-colors mb-2">{l.title} →</span>
+            <span class="block text-sm text-slate-300">{l.text}</span>
+          </a>
+        ))}
+      </div>
+      <a href="/" class="inline-block rounded-lg bg-accent px-6 py-3 font-semibold text-slate-950 hover:bg-accent-light transition-colors">Zpět na úvod</a>
+    </div>
+  </main>
+  <Footer />
+</BaseLayout>

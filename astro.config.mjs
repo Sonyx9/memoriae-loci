@@ -6,6 +6,9 @@ export default defineConfig({
   site: 'https://memoriaeloci.cz',
   integrations: [tailwind()],
   output: 'static',
+  redirects: {
+    '/projekty/pribehy-mest': '/ve-jmenu-lilie/',
+  },
   build: {
     assets: '_assets'
   },
