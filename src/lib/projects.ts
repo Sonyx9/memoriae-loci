@@ -19,7 +19,8 @@ export const projects: Project[] = [
     heroImage: '/images/denik-tabor-1973.webp',
     longDescription: 'Odhalte, jak se skauting v Liberci vyvíjel a jaké klíčové momenty ho formovaly.',
     subtitle: 'Příběh libereckých skautů',
-    externalUrl: '/ve-jmenu-lilie',
+    // mikroweb z repa skaut-osa, sestavuje ho .github/workflows/deploy.yml
+    externalUrl: '/ve-jmenu-lilie/',
   },
   {
     slug: 'liberecke-pribehy',

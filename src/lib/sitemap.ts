@@ -61,7 +61,7 @@ const STATIC_PAGES: SitemapUrl[] = [
   { loc: '/o-nas', changefreq: 'monthly', priority: 0.8 },
   { loc: '/podporte-nas', changefreq: 'monthly', priority: 0.8 },
   { loc: '/kontakt', changefreq: 'monthly', priority: 0.7 },
-  { loc: '/ve-jmenu-lilie', changefreq: 'monthly', priority: 0.8 },
+  // /ve-jmenu-lilie/ je mikroweb z repa skaut-osa – má vlastní sitemap (/ve-jmenu-lilie/sitemap.xml v sitemap-index)
   { loc: '/zasady-ochrany-osobnich-udaju', changefreq: 'yearly', priority: 0.5 },
   { loc: '/zasady-cookies', changefreq: 'yearly', priority: 0.3 },
   { loc: '/projekty', changefreq: 'weekly', priority: 0.9 },
@@ -153,10 +153,6 @@ export async function getUrlsWithImages(): Promise<UrlWithImages[]> {
     loc: p.heroImage.startsWith('http') ? p.heroImage : SITE + p.heroImage,
     title: p.heroImageAlt || p.name,
   })));
-  add(`${SITE}/ve-jmenu-lilie/`, [
-    { loc: `${SITE}/images/skautsky-vedouci-charlie-archivni-fotografie.webp`, title: 'Skautský výcvik' },
-    { loc: `${SITE}/images/podporte-nas.webp`, title: 'Podpora' },
-  ]);
   add(`${SITE}/podporte-nas/`, [
     { loc: `${SITE}/images/podporte-nas.webp`, title: 'Podpora' },
     { loc: `${SITE}/images/qr-platba.jpg`, title: 'QR platba' },

@@ -29,6 +29,10 @@ export async function GET() {
     <loc>${site}/sitemap-images.xml</loc>
     <lastmod>${now}</lastmod>
   </sitemap>
+  <sitemap>
+    <loc>${site}/ve-jmenu-lilie/sitemap.xml</loc>
+    <lastmod>${now}</lastmod>
+  </sitemap>
 ${videoSitemapEntry}</sitemapindex>`;
 
   return new Response(xml, {

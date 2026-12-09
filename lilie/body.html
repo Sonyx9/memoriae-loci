@@ -1,0 +1,99 @@
+<!-- Cookie lišta pro /ve-jmenu-lilie/ (build.py, proměnná BODY_SNIPPET) – bez Tailwindu, stejná logika a úložiště (ml-consent) jako src/components/CookieConsent.astro. Při změně kategorií upravit obojí a zvýšit VERSION. -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KDDXR4LC" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<style>
+#cookie-consent{font-family:Barlow,system-ui,sans-serif;color:#f8fafc}
+#cookie-consent[hidden],#cookie-consent [hidden]{display:none!important}
+#cc-overlay{position:fixed;inset:0;background:rgba(2,6,23,.4);z-index:997}
+#cc-banner,#cc-settings{position:fixed;left:50%;z-index:999;background:#0f172a;border:1px solid #334155;border-radius:8px;box-shadow:0 25px 50px -12px rgba(0,0,0,.5)}
+#cc-banner{bottom:24px;transform:translateX(-50%);width:92vw;max-width:672px;padding:20px 24px;display:flex;flex-direction:column;gap:16px}
+#cc-settings{top:50%;transform:translate(-50%,-50%);width:92vw;max-width:512px;max-height:85vh;overflow-y:auto;padding:32px}
+#cookie-consent .cc-k{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#f97316;margin:0 0 6px}
+#cookie-consent .cc-t{font-size:14px;line-height:1.6;color:#e2e8f0;margin:0}
+#cookie-consent .cc-t a{color:#f8fafc;text-decoration:underline;white-space:nowrap}
+#cookie-consent .cc-t a:hover{color:#f97316}
+#cookie-consent .cc-b{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+#cookie-consent button{min-height:44px;padding:10px 16px;border-radius:6px;font:600 14px/1.2 Barlow,system-ui,sans-serif;cursor:pointer;transition:background-color .2s,color .2s,border-color .2s}
+#cookie-consent .cc-p{background:#f8fafc;color:#020617;border:1px solid #f8fafc}
+#cookie-consent .cc-p:hover{background:#f97316;border-color:#f97316}
+#cookie-consent .cc-o{background:transparent;color:#f8fafc;border:1px solid #64748b}
+#cookie-consent .cc-o:hover{border-color:#f97316;color:#f97316}
+#cookie-consent .cc-r{margin-left:auto}
+#cookie-consent .cc-row{border-top:1px solid #334155;padding:16px 0;display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+#cookie-consent .cc-row--last{border-bottom:1px solid #334155;margin-bottom:24px;cursor:pointer}
+#cookie-consent .cc-row b{display:block;margin-bottom:4px}
+#cookie-consent .cc-row small{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:#94a3b8;white-space:nowrap;margin-top:4px}
+#cookie-consent .cc-end{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+#cookie-consent .cc-toggle{appearance:none;-webkit-appearance:none;width:44px;height:24px;border-radius:9999px;border:1px solid #64748b;background:transparent;position:relative;cursor:pointer;flex:none;margin-top:4px;transition:background-color .2s,border-color .2s}
+#cookie-consent .cc-toggle::after{content:"";position:absolute;top:2px;left:2px;width:18px;height:18px;border-radius:9999px;background:#cbd5e1;transition:transform .2s,background-color .2s}
+#cookie-consent .cc-toggle:checked{background:#f97316;border-color:#f97316}
+#cookie-consent .cc-toggle:checked::after{transform:translateX(20px);background:#0f172a}
+#cookie-consent :focus-visible{outline:2px solid #f97316;outline-offset:2px}
+@media (max-width:767px){#cc-banner{bottom:16px}#cookie-consent .cc-r{margin-left:0}}
+</style>
+<div id="cookie-consent" hidden aria-live="polite">
+<div id="cc-overlay" hidden></div>
+<div id="cc-banner" role="dialog" aria-modal="false" aria-labelledby="cc-title">
+<div><p id="cc-title" class="cc-k">Vážíme si vašeho soukromí</p>
+<p class="cc-t">Nezbytné cookies potřebuje web ke svému chodu. Analytické cookies (Google Analytics, Microsoft Clarity) nám pomáhají pochopit, jak web používáte, a spouštíme je jen s vaším souhlasem. <a href="/zasady-cookies/">Zásady cookies</a></p></div>
+<div class="cc-b"><button type="button" class="cc-p" data-cc="reject">Jen nezbytné</button><button type="button" class="cc-o" data-cc="settings">Nastavení</button><button type="button" class="cc-p cc-r" data-cc="accept">Přijmout vše</button></div>
+</div>
+<div id="cc-settings" role="dialog" aria-modal="true" aria-labelledby="cc-settings-title" hidden>
+<p id="cc-settings-title" class="cc-k" style="margin-bottom:16px">Nastavení cookies</p>
+<div class="cc-row"><div><b>Nezbytné</b><p class="cc-t" style="color:#cbd5e1">Zapamatování této volby a základní chod webu. Nelze vypnout.</p></div><small>Vždy aktivní</small></div>
+<label class="cc-row cc-row--last"><div><b>Analytické</b><p class="cc-t" style="color:#cbd5e1">Statistiky návštěvnosti (Google Analytics) a záznam používání stránek (Microsoft Clarity). Pomáhají nám web zlepšovat.</p></div><input type="checkbox" class="cc-toggle" data-cc-cat="analytics"></label>
+<div class="cc-end"><button type="button" class="cc-o" data-cc="back">Zpět</button><button type="button" class="cc-p" data-cc="save">Uložit volbu</button></div>
+</div>
+</div>
+<script>
+(function () {
+  var KEY = 'ml-consent', VERSION = 1;
+  var root = document.getElementById('cookie-consent');
+  if (!root) return;
+  var overlay = document.getElementById('cc-overlay'), banner = document.getElementById('cc-banner'), settings = document.getElementById('cc-settings');
+  var toggles = root.querySelectorAll('.cc-toggle');
+  function load() { try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { return null; } }
+  function apply(analytics) {
+    if (typeof window.gtag === 'function') {
+      window.gtag('consent', 'update', { analytics_storage: analytics ? 'granted' : 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', personalization_storage: 'denied' });
+    }
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: 'cookie_consent_update', consent_analytics: analytics });
+  }
+  function persist(analytics) {
+    var rec = { v: VERSION, ts: new Date().toISOString(), analytics: analytics };
+    try { localStorage.setItem(KEY, JSON.stringify(rec)); } catch (e) {}
+    try { document.cookie = 'ml_consent=' + encodeURIComponent(JSON.stringify(rec)) + ';path=/;max-age=' + (60 * 60 * 24 * 180) + ';SameSite=Lax'; } catch (e) {}
+  }
+  function showBanner() { root.hidden = false; banner.hidden = false; }
+  function openSettings() {
+    root.hidden = false; banner.hidden = true; overlay.hidden = false; settings.hidden = false;
+    var c = load();
+    toggles.forEach(function (t) { t.checked = c ? !!c[t.getAttribute('data-cc-cat')] : false; });
+    var f = settings.querySelector('input, button'); if (f) f.focus();
+  }
+  function closeSettings() {
+    overlay.hidden = true; settings.hidden = true;
+    var c = load();
+    if (!c || c.v !== VERSION) showBanner(); else root.hidden = true;
+  }
+  function decide(analytics) {
+    persist(analytics); apply(analytics);
+    overlay.hidden = true; settings.hidden = true; banner.hidden = true; root.hidden = true;
+  }
+  root.addEventListener('click', function (e) {
+    var el = e.target.closest('[data-cc]'); if (!el) return;
+    var a = el.getAttribute('data-cc');
+    if (a === 'accept') decide(true);
+    else if (a === 'reject') decide(false);
+    else if (a === 'settings') openSettings();
+    else if (a === 'back') closeSettings();
+    else if (a === 'save') { var t = root.querySelector('.cc-toggle[data-cc-cat="analytics"]'); decide(!!(t && t.checked)); }
+  });
+  overlay.addEventListener('click', function () { if (!settings.hidden) closeSettings(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !settings.hidden) closeSettings(); });
+  window.mlConsent = { open: openSettings };
+  document.querySelectorAll('[data-cc-open]').forEach(function (b) { b.addEventListener('click', function (e) { e.preventDefault(); openSettings(); }); });
+  var stored = load();
+  if (!stored || stored.v !== VERSION) showBanner();
+})();
+</script>

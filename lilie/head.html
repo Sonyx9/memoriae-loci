@@ -1,0 +1,23 @@
+<!-- Vkládá se do <head> mikrowebu /ve-jmenu-lilie/ (build.py z repa skaut-osa, proměnná HEAD_SNIPPET). Držet ve shodě se src/layouts/BaseLayout.astro. -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+window.gtag = gtag;
+gtag('consent', 'default', {
+  ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied',
+  functionality_storage: 'granted', personalization_storage: 'denied', security_storage: 'granted', wait_for_update: 500
+});
+try {
+  var __c = JSON.parse(localStorage.getItem('ml-consent') || 'null');
+  if (__c && __c.v === 1) {
+    gtag('consent', 'update', { analytics_storage: __c.analytics ? 'granted' : 'denied' });
+    if (__c.analytics) dataLayer.push({ consent_analytics: true });
+  }
+} catch (e) {}
+</script>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KDDXR4LC');</script>
+<script src="https://analytics.ahrefs.com/analytics.js" data-key="q8stTRXugPog0odmhERwZQ" async></script>

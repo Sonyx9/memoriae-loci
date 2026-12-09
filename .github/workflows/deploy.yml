@@ -33,6 +33,30 @@ jobs:
       
       - name: Build
         run: npm run build
+
+      # Ve jménu lilie: mikroweb z repa Sonyx9/skaut-osa do dist/ve-jmenu-lilie/
+      - name: Checkout Ve jménu lilie
+        uses: actions/checkout@v4
+        with:
+          repository: Sonyx9/skaut-osa
+          path: _lilie
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Build Ve jménu lilie
+        # Ostrý režim (indexace, sitemap.xml). Staging s noindex: PRODUCTION: ''
+        env:
+          SITE_URL: https://memoriaeloci.cz/ve-jmenu-lilie/
+          CLEAN_URLS: '1'
+          HEAD_SNIPPET: ${{ github.workspace }}/lilie/head.html
+          BODY_SNIPPET: ${{ github.workspace }}/lilie/body.html
+          PRODUCTION: '1'
+        run: |
+          test ! -e dist/ve-jmenu-lilie || { echo "dist/ve-jmenu-lilie už existuje – kolize s Astro stránkou"; exit 1; }
+          python3 _lilie/build.py --out dist/ve-jmenu-lilie
       
       - name: Setup Pages
         uses: actions/configure-pages@v4
