@@ -13,6 +13,7 @@ interface Props {
 }
 
 import { toHttps } from '../lib/utils';
+import CookieConsent from '../components/CookieConsent.astro';
 
 const { title, description = "Memoriae Loci - Paměť míst. Dokumentujeme příběhy a historii míst, která mají význam.", image, ogTitle, ogDescription, ogImageWidth, ogImageHeight, ogImageAlt, ogType = 'website', noindex = false } = Astro.props;
 const siteURL = Astro.site || 'https://memoriaeloci.cz';
@@ -25,6 +26,30 @@ const ogDescriptionFinal = ogDescription ?? description;
 <!doctype html>
 <html lang="cs">
   <head>
+    <!-- Google Consent Mode v2 – výchozí stav (opt-in), musí běžet před GTM -->
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      window.gtag = gtag;
+      gtag('consent', 'default', {
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+        analytics_storage: 'denied',
+        functionality_storage: 'granted',
+        personalization_storage: 'denied',
+        security_storage: 'granted',
+        wait_for_update: 500
+      });
+      // dřívější volbu aplikuj hned (bez blikání lišty a bez ztráty prvního pageview)
+      try {
+        var __c = JSON.parse(localStorage.getItem('ml-consent') || 'null');
+        if (__c && __c.v === 1) {
+          gtag('consent', 'update', { analytics_storage: __c.analytics ? 'granted' : 'denied' });
+          if (__c.analytics) dataLayer.push({ consent_analytics: true });
+        }
+      } catch (e) {}
+    </script>
     <!-- Google Tag Manager -->
     <script is:inline>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -54,9 +79,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <slot name="head" />
     
     <script src="https://analytics.ahrefs.com/analytics.js" data-key="q8stTRXugPog0odmhERwZQ" async></script>
-    
-    <!-- Cookie Banner Script -->
-    <script type="text/javascript" charset="UTF-8" src="//cdn.cookie-script.com/s/77d2c938551ed8a9cd7a58eed08996cd.js"></script>
   </head>
   <body class="bg-slate-950 text-slate-50 antialiased">
     <!-- Google Tag Manager (noscript) -->
@@ -64,6 +86,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
     <slot />
+    <CookieConsent />
   </body>
 </html>
 

@@ -255,7 +255,7 @@ const articleJsonLd = {
           <div class="rounded-lg overflow-hidden border border-slate-700 bg-slate-800/50 aspect-video {!article.youtubeId ? 'flex items-center justify-center text-slate-500' : ''}" aria-hidden={!article.youtubeId}>
             {article.youtubeId ? (
               <iframe
-                src={`https://www.youtube.com/embed/${article.youtubeId}`}
+                src={`https://www.youtube-nocookie.com/embed/${article.youtubeId}`}
                 title="Video z YouTube"
                 class="w-full h-full"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"

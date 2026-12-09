@@ -20,7 +20,7 @@ area_served = "Liberec, CZ"
 mission = "Podpora a rozšiřování znalostí o historii a kultuře místa, které zahrnují nejen historické a fyzické aspekty, ale také emocionální, sociální a symbolické rozměry paměti."
 
 [contact]
-email = "info@memoriaeloci.cz"
+email = "lukas.koula@memoriaeloci.cz"
 phone = "+420775347915"
 contact_page = "https://memoriaeloci.cz/kontakt"
 

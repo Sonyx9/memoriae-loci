@@ -63,6 +63,7 @@ const STATIC_PAGES: SitemapUrl[] = [
   { loc: '/kontakt', changefreq: 'monthly', priority: 0.7 },
   { loc: '/ve-jmenu-lilie', changefreq: 'monthly', priority: 0.8 },
   { loc: '/zasady-ochrany-osobnich-udaju', changefreq: 'yearly', priority: 0.5 },
+  { loc: '/zasady-cookies', changefreq: 'yearly', priority: 0.3 },
   { loc: '/projekty', changefreq: 'weekly', priority: 0.9 },
 ];
 

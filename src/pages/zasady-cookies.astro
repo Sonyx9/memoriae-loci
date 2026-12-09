@@ -1,0 +1,75 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Navigation from '../components/Navigation.astro';
+import Footer from '../components/Footer.astro';
+
+// Seznam odpovídá tomu, co web skutečně načítá (GTM-KDDXR4LC: GA4 + Microsoft Clarity).
+// Při přidání nové služby (např. reklamní konverze) doplň řádek sem i kategorii do CookieConsent.astro.
+const rows = [
+  { name: 'ml_consent', provider: 'Memoriae Loci', purpose: 'Uložení vaší volby v cookie liště', category: 'Nezbytné', expiry: '6 měsíců' },
+  { name: '_ga', provider: 'Google Analytics', purpose: 'Rozlišení návštěvníků pro statistiky návštěvnosti', category: 'Analytické', expiry: '2 roky' },
+  { name: '_ga_PTF12H0FRB', provider: 'Google Analytics', purpose: 'Udržení stavu relace pro statistiky návštěvnosti', category: 'Analytické', expiry: '2 roky' },
+  { name: '_clck', provider: 'Microsoft Clarity', purpose: 'Rozlišení návštěvníků v záznamech používání stránek', category: 'Analytické', expiry: '1 rok' },
+  { name: '_clsk', provider: 'Microsoft Clarity', purpose: 'Propojení zobrazení stránek v jedné návštěvě', category: 'Analytické', expiry: '1 den' },
+];
+---
+
+<BaseLayout
+  title="Zásady cookies – Memoriae Loci"
+  description="Jaké cookies používá web Memoriae Loci, k čemu slouží a jak můžete změnit svůj souhlas."
+>
+  <Navigation />
+  <main class="pt-16 min-h-screen">
+    <section class="bg-slate-900 py-20">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <h1 class="text-5xl md:text-6xl font-bold text-slate-50 mb-6">Zásady cookies</h1>
+        <p class="text-xl text-slate-300 max-w-2xl">Jaké cookies na webu používáme a jak můžete svou volbu změnit.</p>
+      </div>
+    </section>
+
+    <section class="bg-slate-950 py-16">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl text-slate-300 space-y-6 leading-relaxed">
+        <p>
+          Cookies jsou malé textové soubory, které web ukládá do vašeho zařízení. Nezbytné cookies potřebujeme k chodu webu.
+          Analytické cookies spouštíme jen tehdy, když nám k tomu dáte souhlas v cookie liště. Bez souhlasu měření běží
+          v omezeném režimu bez ukládání analytických cookies (Google Consent Mode).
+        </p>
+
+        <h2 class="text-2xl md:text-3xl font-bold text-slate-50 pt-4">Přehled cookies</h2>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm text-left border border-slate-800">
+            <thead class="bg-slate-900 text-slate-100">
+              <tr>
+                <th class="p-3">Název</th><th class="p-3">Poskytovatel</th><th class="p-3">Účel</th><th class="p-3">Kategorie</th><th class="p-3">Platnost</th>
+              </tr>
+            </thead>
+            <tbody>
+              {rows.map((r) => (
+                <tr class="border-t border-slate-800">
+                  <td class="p-3 font-mono text-slate-100">{r.name}</td><td class="p-3">{r.provider}</td><td class="p-3">{r.purpose}</td><td class="p-3">{r.category}</td><td class="p-3 whitespace-nowrap">{r.expiry}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        <h2 class="text-2xl md:text-3xl font-bold text-slate-50 pt-4">Další služby</h2>
+        <ul class="list-disc pl-6 space-y-2">
+          <li><strong class="text-slate-100">Ahrefs Web Analytics</strong> – souhrnné statistiky návštěvnosti bez ukládání cookies.</li>
+          <li><strong class="text-slate-100">Videa z YouTube</strong> vkládáme v režimu se zvýšenou ochranou soukromí (youtube-nocookie.com). Po spuštění videa může YouTube ukládat vlastní data podle svých pravidel.</li>
+        </ul>
+
+        <h2 class="text-2xl md:text-3xl font-bold text-slate-50 pt-4">Jak změnit souhlas</h2>
+        <p>
+          Svou volbu můžete kdykoli změnit:
+          <button type="button" data-cc-open class="text-accent underline hover:no-underline">otevřít nastavení cookies</button>.
+          Cookies můžete také smazat nebo zablokovat v nastavení svého prohlížeče.
+        </p>
+        <p>
+          Více o tom, jak zpracováváme osobní údaje, najdete v <a href="/zasady-ochrany-osobnich-udaju/" class="text-accent underline hover:no-underline">Zásadách ochrany osobních údajů</a>.
+        </p>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>
