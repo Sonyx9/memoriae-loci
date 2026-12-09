@@ -10,7 +10,6 @@ export const projects: Project[] = [
     heroImageTitle: 'Auschwitz – vstupní brána s nápisem ‚Arbeit macht frei‘',
     heroImageDescription: 'Historická fotografie vstupní brány bývalého koncentračního tábora Auschwitz s nápisem ‚Arbeit macht frei‘, symbolu nacistické perzekuce a genocidy.',
     longDescription: 'Jedním z klíčových center pohraničí bylo město Liberec, které před okupací nacionálně socialistickým Německem patřilo mezi nejvýznamnější centra českých Němců.',
-    externalUrl: 'https://stolpersteine.memoriaeloci.cz/',
     subtitle: 'Kameny zmizelých',
   },
   {

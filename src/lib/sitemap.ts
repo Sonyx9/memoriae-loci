@@ -143,7 +143,6 @@ export async function getUrlsWithImages(): Promise<UrlWithImages[]> {
   add(`${SITE}/`, [
     { loc: `${SITE}/images/liberec-hero.webp`, title: 'Liberec 1968' },
     { loc: `${SITE}/images/logo-footer.png`, title: 'Memoriae Loci' },
-    { loc: `${SITE}/images/hejnice-1938.webp`, title: 'Hejnice 1938' },
   ]);
   add(`${SITE}/magazin/`, articles.slice(0, 12).map((a) => ({
     loc: a.coverImage.startsWith('http') ? a.coverImage : SITE + a.coverImage,
