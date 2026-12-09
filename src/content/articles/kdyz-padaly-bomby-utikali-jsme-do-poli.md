@@ -17,8 +17,6 @@ sources:
   - "Rozhovor s Miroslavem Palmem. Tazatel: Lukáš Koula. Liberec, 18. prosince 2011."
 ---
 
-Miroslav Palm se narodil 29. února 1924 a zemřel ve věku 99 let. Jeho hlas, jeho paměť, jeho příběh dnes tvoří důležitou součást živé paměti.
-
 
 Ačkoliv nacistické Německo formálně uznalo autonomii Protektorátu Čechy a Morava, šlo pouze o prostředek k rychlému začlenění českých zemí do říšského prostoru. Konfiskací majetku a tzv. arizací se postupně měnila vlastnická struktura průmyslu a celá ekonomika se podřizovala válečným potřebám. Jak později uvedl bývalý ministr financí Josef Kalfus, šlo o „systematicky organizované lupičství“.
 

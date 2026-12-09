@@ -124,7 +124,7 @@ const jsonLd = {
                 <h2 class="text-2xl font-bold text-slate-50 mb-2">{project.name}</h2>
                 <p class="text-slate-300 text-sm line-clamp-2">{project.description}</p>
                 <span class="inline-block mt-4 text-accent font-semibold text-sm group-hover:underline">
-                  Zjistit více →
+                  {project.slug === 'zapomenuta-mista-liberec' ? 'Připravujeme' : 'Zjistit více →'}
                 </span>
               </div>
             </a>
@@ -252,7 +252,7 @@ const jsonLd = {
               class="hover:opacity-80 transition-opacity"
             >
               <img 
-                src="https://www.fp.tul.cz/templates/yootheme/cache/d8/FP-znacka-d8bb453b.png" 
+                src="/images/logo-fp-tul.png" 
                 alt="Fakulta přírodovědně-humanitní a pedagogická TUL"
                 class="h-12 brightness-0 invert opacity-80 hover:opacity-100 transition-opacity"
               />

@@ -100,7 +100,7 @@ const navItems = [
       <div class="flex items-center gap-4">
         <!-- Search Dropdown -->
         <div class="hidden md:block relative" id="search-container">
-          <button class="text-slate-300 hover:text-slate-50 transition-colors" id="search-button">
+          <button class="text-slate-300 hover:text-slate-50 transition-colors" id="search-button" aria-label="Hledat" aria-controls="search-dropdown">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
             </svg>
@@ -117,7 +117,7 @@ const navItems = [
             </form>
           </div>
         </div>
-        <button class="md:hidden text-slate-300 hover:text-slate-50" id="mobile-menu-button">
+        <button class="md:hidden text-slate-300 hover:text-slate-50" id="mobile-menu-button" aria-label="Menu">
         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
         </svg>
