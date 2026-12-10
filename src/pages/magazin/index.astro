@@ -230,7 +230,7 @@ if (searchQuery) {
                         data-tag={tag}
                         class={`px-3 py-1.5 rounded-lg text-sm font-medium transition-colors ${
                           tagFilter === tag
-                            ? 'bg-accent text-slate-950'
+                            ? 'bg-accent-strong text-white'
                             : 'bg-slate-800 text-slate-200 hover:bg-slate-700'
                         }`}
                       >
@@ -523,8 +523,8 @@ if (searchQuery) {
       noResults?.classList.toggle('hidden', visible > 0);
       tagButtons.forEach((btn) => {
         const active = btn.getAttribute('data-tag') === state.tag;
-        btn.classList.toggle('bg-accent', active);
-        btn.classList.toggle('text-slate-950', active);
+        btn.classList.toggle('bg-accent-strong', active);
+        btn.classList.toggle('text-white', active);
         btn.classList.toggle('bg-slate-800', !active);
         btn.classList.toggle('text-slate-200', !active);
       });
