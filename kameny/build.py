@@ -238,7 +238,8 @@ def build(out):
     def mini(x):
         yrs = ', '.join(x['years'])
         return (f'<article class="mini" id="m-{x["slug"]}" data-item data-text="{e(norm(x["addr"] + " " + " ".join(q["name"] for q in x["persons"])))}">'
-                f'<p class="card__tag">{kamenu(len(x["persons"]))}{" · položeno " + yrs if yrs else ""} · příběh připravujeme</p><h3>{e(x["addr"])}</h3>{stones_ul(x)}</article>')
+                f'<p class="card__tag">{kamenu(len(x["persons"]))}{" · položeno " + yrs if yrs else ""} · příběh připravujeme</p>'
+                f'<h3>{(chr(60) + "a href=" + chr(34) + U(x["slug"] + "/") + chr(34) + chr(62) + e(x["addr"]) + "</a>") if x["existing"] else e(x["addr"])}</h3>{stones_ul(x)}</article>')
 
     def mapbox(pts, h, cls=''):
         return f'<div class="map {cls}" style="height:{h}px" data-points="{e(json.dumps(pts, ensure_ascii=False))}" role="region" aria-label="Mapa Kamenů zmizelých v Liberci"></div>'
@@ -297,10 +298,10 @@ def build(out):
                      'Např. Steiner nebo Bendlova', 'Hledat jméno nebo ulici', f'{n_allp} míst, {n_all} jmen', 'Místa a příběhy')
     mista += f'''<section class="sec sec--tight"><div class="wrap">{mapbox(hero_pts, 520)}<p class="caption">Klikněte na špendlík – otevře se karta místa s fotografií a odkazem na příběhy.</p>
 <h2 class="sec__t" id="pribehy">Místa s příběhy</h2>
-<div class="grid grid--list" data-list>{''.join(card(s) for s in streets)}</div>
+<div class="grid grid--list" data-list>{''.join(card(s) for s in streets if s['persons'])}</div>
 <h2 class="sec__t" id="dalsi-mista">Další místa s Kameny zmizelých</h2>
 <p class="sec__lead">Příběhy lidí z těchto míst připravujeme. Jména a adresy uvádíme podle soupisu Židovské obce Liberec (88 kamenů k srpnu 2026) a přehledu města Liberec, který uvádí i rok pokládky; pokládky z roku 2026 zatím jen podle přehledu města.</p>
-<div class="minis" data-list>{''.join(mini(x) for x in extras)}</div></div></section>{SUPPORT}'''
+<div class="minis" data-list>{''.join(mini(x) for x in sorted(extras + [ext[s['slug']] for s in streets if not s['persons'] and s['slug'] in ext], key=lambda x: norm(x['addr'])))}</div></div></section>{SUPPORT}'''
     pages['mista/'] = page('mista/', 'Mapa Kamenů zmizelých v Liberci – místa a příběhy',
         'Mapa míst v Liberci, kde leží Kameny zmizelých (Stolpersteine): adresy, fotografie kamenů a jména obětí nacismu.',
         mista, [{'@type': 'CollectionPage', '@id': A('mista/') + '#page', 'url': A('mista/'), 'name': 'Místa a příběhy', 'isPartOf': {'@id': A() + '#web'}, 'inLanguage': 'cs',

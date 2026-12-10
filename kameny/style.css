@@ -257,3 +257,4 @@ blockquote cite{display:block;margin-top:10px;font:400 14px var(--sans);color:va
 .mini__txt{display:block;font-size:12px;letter-spacing:.02em;color:var(--muted);margin-top:4px;font-family:'PT Serif',Georgia,serif}
 .mini__src{font-size:13px;color:var(--muted);margin:0}
 .mini--in{border-top:4px solid var(--navy);padding:20px 22px;margin-top:28px}
+.mini h3 a{color:var(--ink);text-decoration:none}.mini h3 a:hover{color:var(--red-text);text-decoration:underline}
