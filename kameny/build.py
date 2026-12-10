@@ -232,7 +232,7 @@ def build(out):
             meta = (f' · položen {q["year"]}' if q['year'] else '')
             foto = f' · <a href="{e(q["photo"])}" rel="noopener">foto kamene</a>' if q.get('photo') else ''
             txt = f'<span class="mini__txt">{e(q["text"])}</span>' if q.get('text') else ''
-            li += f'<li data-item data-text="{e(norm(q["name"] + " " + x["addr"]))}"><b>{e(q["name"])}</b><span class="mini__meta">{meta}{foto}</span>{txt}</li>'
+            li += f'<li><b>{e(q["name"])}</b><span class="mini__meta">{meta}{foto}</span>{txt}</li>'
         return f'<ul class="mini__list">{li}</ul><p class="mini__src">Zdroje: {srcs_of(x)}</p>'
 
     def mini(x):
@@ -297,11 +297,13 @@ def build(out):
     mista = hub_head('mista/', 'Stolpersteine v Liberci', 'Místa a příběhy', f'Na mapě najdete všechna místa v Liberci, kde Kameny zmizelých leží. U {n_places} z nich si přečtete příběhy lidí, které připomínají; u ostatních uvádíme jména, rok pokládky a zdroje a příběhy postupně doplňujeme.',
                      'Např. Steiner nebo Bendlova', 'Hledat jméno nebo ulici', f'{n_allp} míst, {n_all} jmen', 'Místa a příběhy')
     mista += f'''<section class="sec sec--tight"><div class="wrap">{mapbox(hero_pts, 520)}<p class="caption">Klikněte na špendlík – otevře se karta místa s fotografií a odkazem na příběhy.</p>
-<h2 class="sec__t" id="pribehy">Místa s příběhy</h2>
-<div class="grid grid--list" data-list>{''.join(card(s) for s in streets if s['persons'])}</div>
-<h2 class="sec__t" id="dalsi-mista">Další místa s Kameny zmizelých</h2>
+<div class="ptabs" role="tablist" aria-label="Seznam míst">
+<button type="button" role="tab" id="tab-pribehy" aria-controls="pribehy" aria-selected="true">Místa s příběhem <span>{n_places}</span></button>
+<button type="button" role="tab" id="tab-dalsi-mista" aria-controls="dalsi-mista" aria-selected="false" tabindex="-1">Další místa <span>{n_allp - n_places}</span></button></div>
+<div class="ptab" id="pribehy" role="tabpanel" aria-labelledby="tab-pribehy"><div class="grid grid--list" data-list>{''.join(card(s) for s in streets if s['persons'])}</div></div>
+<div class="ptab" id="dalsi-mista" role="tabpanel" aria-labelledby="tab-dalsi-mista" hidden>
 <p class="sec__lead">Příběhy lidí z těchto míst připravujeme. Jména a adresy uvádíme podle soupisu Židovské obce Liberec (88 kamenů k srpnu 2026) a přehledu města Liberec, který uvádí i rok pokládky; pokládky z roku 2026 zatím jen podle přehledu města.</p>
-<div class="minis" data-list>{''.join(mini(x) for x in sorted(extras + [ext[s['slug']] for s in streets if not s['persons'] and s['slug'] in ext], key=lambda x: norm(x['addr'])))}</div></div></section>{SUPPORT}'''
+<div class="minis" data-list>{''.join(mini(x) for x in sorted(extras + [ext[s['slug']] for s in streets if not s['persons'] and s['slug'] in ext], key=lambda x: norm(x['addr'])))}</div></div></div></section>{SUPPORT}'''
     pages['mista/'] = page('mista/', 'Mapa Kamenů zmizelých v Liberci – místa a příběhy',
         'Mapa míst v Liberci, kde leží Kameny zmizelých (Stolpersteine): adresy, fotografie kamenů a jména obětí nacismu.',
         mista, [{'@type': 'CollectionPage', '@id': A('mista/') + '#page', 'url': A('mista/'), 'name': 'Místa a příběhy', 'isPartOf': {'@id': A() + '#web'}, 'inLanguage': 'cs',

@@ -15,6 +15,31 @@
     });
   });
 
+  // karty na stránce Místa: Místa s příběhem / Další místa
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.ptabs [role=tab]'));
+  var showTab = function (id, focus) {
+    tabs.forEach(function (t) {
+      var on = t.getAttribute('aria-controls') === id;
+      t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+      if (on && focus) t.focus();
+    });
+  };
+  if (tabs.length) {
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { showTab(t.getAttribute('aria-controls')); });
+      t.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { var n = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length]; showTab(n.getAttribute('aria-controls'), true); }
+      });
+    });
+    var fromHash = function () {
+      var h = location.hash.slice(1); if (!h) return;
+      var el = document.getElementById(h), panel = el && el.closest('[role=tabpanel]');
+      if (panel) { showTab(panel.id); setTimeout(function () { el.scrollIntoView(); }, 0); }
+    };
+    window.addEventListener('hashchange', fromHash); fromHash();
+  }
+
   // hledání (Místa, Jména A–Z, Transporty)
   var form = document.querySelector('[data-search]');
   if (form) {
@@ -28,6 +53,10 @@
       groups.forEach(function (g) { g.hidden = !g.querySelector('[data-item]:not([hidden])'); });
       info.textContent = q ? 'Nalezeno: ' + n + ' z ' + items.length : def;
       if (empty) empty.hidden = n > 0;
+      if (tabs.length) {
+        if (q) tabs.forEach(function (t) { var pn = document.getElementById(t.getAttribute('aria-controls')); pn.hidden = !pn.querySelector('[data-item]:not([hidden])'); });
+        else showTab((tabs.filter(function (t) { return t.getAttribute('aria-selected') === 'true'; })[0] || tabs[0]).getAttribute('aria-controls'));
+      }
     };
     form.addEventListener('submit', function (e) { e.preventDefault(); });
     input.addEventListener('input', run);

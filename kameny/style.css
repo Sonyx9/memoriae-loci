@@ -258,3 +258,9 @@ blockquote cite{display:block;margin-top:10px;font:400 14px var(--sans);color:va
 .mini__src{font-size:13px;color:var(--muted);margin:0}
 .mini--in{border-top:4px solid var(--navy);padding:20px 22px;margin-top:28px}
 .mini h3 a{color:var(--ink);text-decoration:none}.mini h3 a:hover{color:var(--red-text);text-decoration:underline}
+.ptabs{display:flex;flex-wrap:wrap;border-bottom:2px solid var(--line);margin:36px 0 26px}
+.ptabs button{background:none;border:0;border-bottom:4px solid transparent;margin-bottom:-2px;padding:14px 22px;font:900 14px/1 var(--sans);letter-spacing:1px;text-transform:uppercase;color:var(--muted);cursor:pointer}
+.ptabs button span{display:inline-block;margin-left:6px;padding:3px 7px;border-radius:10px;background:var(--tint);color:var(--navy);font-size:12px;letter-spacing:0}
+.ptabs button[aria-selected=true]{color:var(--navy);border-color:var(--yellow)}
+.ptabs button:hover{color:var(--navy)}
+.ptabs button:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
