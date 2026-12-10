@@ -223,7 +223,7 @@ def build(out):
     hero_pts = pin_points(streets)
     home = f'''<section class="hero"><div class="wrap hero__in">
 <div><p class="kicker">Stolpersteine · paměť míst</p><h1>Kameny zmizelých v Liberci</h1>
-<p class="lead">Stolpersteine, pro které se vžil český název Kameny zmizelých, se dají doslova přeložit jako „kameny, o které je třeba klopýtnout“. V Liberci (německy Reichenberg) připomínají {n_people} lidí na {n_places} místech města.</p>
+<p class="lead">Stolpersteine, pro které se vžil český název Kameny zmizelých, se dají doslova přeložit jako „kameny, o které je třeba klopýtnout“. V Liberci (německy Reichenberg) jich leží několik desítek – už v listopadu 2021 jich bylo 52. Na webu postupně zveřejňujeme jejich příběhy, zatím {n_people} jmen na {n_places} místech.</p>
 <a class="btn" href="{U('mista/')}">Kde kameny najdete</a>
 <span class="rule" aria-hidden="true"></span>
 <p class="small">Malé mosazné desky v chodníku před domy, kde oběti nacismu naposledy svobodně žily.</p>
@@ -233,14 +233,14 @@ def build(out):
 <section class="dark"><img class="dark__bg" src="{U(streets[[s["slug"] for s in streets].index("bendlova-ulice")]["photo"]["src"])}" alt="" aria-hidden="true" loading="lazy">
 <div class="wrap dark__in"><div class="dark__box" aria-hidden="true"></div>
 <div class="dark__txt"><p class="kicker kicker--light">Paměť míst</p><h2>Jména, která nezmizí</h2>
-<ul class="checks"><li>{n_people} příběhů obětí nacistického pronásledování</li><li>{n_places} míst v ulicích Liberce</li><li>Fotografie každého kamene a jeho poloha na mapě</li><li>Životní data, transporty a osudy rodin</li></ul>
+<ul class="checks"><li>{n_people} zveřejněných příběhů obětí nacistického pronásledování</li><li>{n_places} míst v ulicích Liberce, další doplňujeme</li><li>Fotografie každého kamene a jeho poloha na mapě</li><li>Životní data, transporty a osudy rodin</li></ul>
 <a class="btn btn--y" href="#ulice">Příběhy podle ulic</a></div></div></section>
 <section class="sec" id="ulice"><div class="wrap"><h2 class="sec__t">Příběhy podle ulic</h2>
 <div class="grid">{''.join(card(s) for s in feat)}</div>
-<p class="center"><a class="btn" href="{U('mista/')}">Zobrazit všech {len(streets)} míst</a></p></div></section>
+<p class="center"><a class="btn" href="{U('mista/')}">Zobrazit všechna místa</a></p></div></section>
 {SUPPORT}'''
     pages[''] = page('', f'{NAME} – mapa a příběhy obětí | Stolpersteine',
-        f'Kameny zmizelých (Stolpersteine) v Liberci: mapa {n_places} míst, příběhy {n_people} obětí nacismu, fotografie kamenů, transporty a rejstřík jmen.',
+        'Kameny zmizelých (Stolpersteine) v Liberci: mapa míst, příběhy obětí nacismu, fotografie kamenů, transporty a rejstřík jmen.',
         home, [{'@type': 'CollectionPage', '@id': A() + '#page', 'url': A(), 'name': NAME, 'inLanguage': 'cs', 'isPartOf': {'@id': A() + '#web'},
                 'about': {'@type': 'Thing', 'name': 'Stolpersteine', 'sameAs': 'https://cs.wikipedia.org/wiki/Stolpersteine'},
                 'spatialCoverage': {'@type': 'City', 'name': 'Liberec', 'alternateName': 'Reichenberg', 'sameAs': 'https://cs.wikipedia.org/wiki/Liberec'},
@@ -248,12 +248,12 @@ def build(out):
         og_image=streets[0]['photo']['src'] if streets[0].get('photo') else None)
 
     # ------------------------------------------------------------------ místa
-    mista = hub_head('mista/', 'Stolpersteine v Liberci', 'Místa a příběhy', f'{n_people} jmen na {n_places} místech města. Na mapě najdete, kde kameny leží, a u každého místa si přečtete příběhy lidí, které připomínají.',
+    mista = hub_head('mista/', 'Stolpersteine v Liberci', 'Místa a příběhy', f'Na mapě najdete, kde kameny leží, a u každého místa si přečtete příběhy lidí, které připomínají. Zatím zveřejňujeme {n_people} jmen na {n_places} místech; seznam průběžně doplňujeme o další pokládky.',
                      'Např. Steiner nebo Bendlova', 'Hledat jméno nebo ulici', f'{len(streets)} míst, {n_people} jmen', 'Místa a příběhy')
     mista += f'''<section class="sec sec--tight"><div class="wrap">{mapbox(hero_pts, 520)}<p class="caption">Klikněte na špendlík – otevře se karta místa s fotografií a odkazem na příběhy.</p>
 <div class="grid grid--list" data-list>{''.join(card(s) for s in streets)}</div></div></section>{SUPPORT}'''
-    pages['mista/'] = page('mista/', 'Mapa Kamenů zmizelých v Liberci – všech ' + str(len(streets)) + ' míst',
-        f'Mapa a seznam všech míst v Liberci, kde leží Kameny zmizelých (Stolpersteine): adresy, fotografie a jména {n_people} obětí nacismu.',
+    pages['mista/'] = page('mista/', 'Mapa Kamenů zmizelých v Liberci – místa a příběhy',
+        'Mapa míst v Liberci, kde leží Kameny zmizelých (Stolpersteine): adresy, fotografie kamenů a jména obětí nacismu.',
         mista, [{'@type': 'CollectionPage', '@id': A('mista/') + '#page', 'url': A('mista/'), 'name': 'Místa a příběhy', 'isPartOf': {'@id': A() + '#web'}, 'inLanguage': 'cs',
                  'mainEntity': {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'item': place_node(s)} for i, s in enumerate(streets)]}}],
         crumbs=[('Místa a příběhy', A('mista/'))])
@@ -324,7 +324,7 @@ def build(out):
                   'Např. Steiner, Rosenbach nebo Husova', 'Hledat jméno nebo ulici', f'{len(allp)} jmen', 'Jména A–Z')
     jm += f'<section class="sec sec--tight"><div class="wrap"><nav class="letters" aria-label="Písmena">{letters}</nav><div class="letters__grid" data-list>{gh}</div></div></section>{SUPPORT}'
     pages['jmena/'] = page('jmena/', 'Jména obětí na Kamenech zmizelých v Liberci (A–Z)',
-        f'Rejstřík jmen: {n_people} obětí nacismu, které v Liberci připomínají Kameny zmizelých (Stolpersteine). Abecedně, s adresou kamene a odkazem na příběh.',
+        'Rejstřík jmen obětí nacismu, které v Liberci připomínají Kameny zmizelých (Stolpersteine). Abecedně, s adresou kamene a odkazem na příběh.',
         jm, [{'@type': 'CollectionPage', '@id': A('jmena/') + '#page', 'url': A('jmena/'), 'name': 'Jména A–Z', 'isPartOf': {'@id': A() + '#web'}, 'inLanguage': 'cs',
               'mainEntity': {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'item': {'@type': 'Person', '@id': A(s['slug'] + '/') + '#' + pid, 'name': n, 'url': A(s['slug'] + '/') + '#' + pid}} for i, (n, s, pid) in enumerate(x for x in allp if x[2])]}}],
         crumbs=[('Jména A–Z', A('jmena/'))])
@@ -354,7 +354,7 @@ def build(out):
     FAQ = [
         ('Co jsou Kameny zmizelých?', 'Kameny zmizelých (německy Stolpersteine) jsou betonové kostky o velikosti 10 × 10 cm s mosaznou deskou se jménem a životními daty oběti nacistického pronásledování. Pokládají se do chodníku před dům, kde člověk naposledy svobodně žil.'),
         ('Kdo je autorem projektu?', 'Německý umělec Gunter Demnig. První Stolperstein položil před radnici v Kolíně nad Rýnem v prosinci 1992.'),
-        ('Kde najdu Kameny zmizelých v Liberci?', f'Na tomto webu evidujeme {n_places} míst s {n_people} jmény; všechna jsou na mapě v sekci Místa a příběhy. Seznam průběžně ověřujeme a doplňujeme.'),
+        ('Kde najdu Kameny zmizelých v Liberci?', f'V Liberci leží několik desítek kamenů – podle Českého rozhlasu jich bylo v listopadu 2021 celkem 52 a v listopadu 2022 přibyla další jména. Na webu zatím zveřejňujeme {n_places} míst s {n_people} jmény, všechna jsou na mapě v sekci Místa a příběhy; další doplňujeme.'),
         ('Koho kameny připomínají?', 'Většina Stolpersteine připomíná židovské oběti holocaustu. Jsou ale i kameny pro Sinti a Romy, homosexuály, tělesně nebo mentálně postižené, svědky Jehovovy, politické odpůrce a členy odboje.'),
     ]
     faq_html = ''.join(f'<details class="faq"><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in FAQ)
@@ -369,7 +369,7 @@ def build(out):
 <p>Většina Stolpersteine připomíná židovské oběti holocaustu. Jsou zde ale i takové, které připomínají Sinti a Romy, homosexuály, tělesně nebo mentálně postižené, svědky Jehovovy, mormony, lidi tmavé pleti, členy komunistické i sociálně demokratické strany, členy protinacistického odboje, křesťanské opozice, Zednáře a v neposlední řadě také vojáky bojující proti nacismu.</p>
 <h2>Časté otázky</h2>{faq_html}
 </div><div>{video(YT_ROZHLAS, 'Stolpersteine – Český rozhlas Liberec')}<p class="caption">Zdroj videa: Český rozhlas Liberec – <a href="https://liberec.rozhlas.cz/" rel="noopener">liberec.rozhlas.cz</a></p>
-<div class="statbox"><p class="statbox__n">{n_people}</p><p>jmen na {n_places} místech Liberce</p><a class="btn btn--y" href="{U('mista/')}">Místa a příběhy</a></div></div></div></section>
+<div class="statbox"><p class="statbox__n">52+</p><p>kamenů v Liberci (stav 11/2021, Český rozhlas)</p><a class="btn btn--y" href="{U('mista/')}">Místa a příběhy</a></div></div></div></section>
 {SUPPORT}'''
     pages['o-stolpersteinech/'] = page('o-stolpersteinech/', 'Co jsou Kameny zmizelých (Stolpersteine)? | Liberec',
         'Co jsou Kameny zmizelých (Stolpersteine), kdo je autorem projektu, koho připomínají a kde je najdete v Liberci.',
