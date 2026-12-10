@@ -2,17 +2,7 @@
  * Sitemap obrázků – stránky a jejich obrázky (formát Google image sitemap)
  */
 import { getUrlsWithImages } from '../lib/sitemap';
-
-export const prerender = true;
-
-function escapeXml(unsafe: string): string {
-  return unsafe
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&apos;');
-}
+import { escapeXml } from '../lib/utils';
 
 export async function GET() {
   const urlEntries = await getUrlsWithImages();
@@ -39,10 +29,5 @@ ${imagesXml}
 ${urlElements}
 </urlset>`;
 
-  return new Response(xml, {
-    headers: {
-      'Content-Type': 'application/xml; charset=utf-8',
-      'Cache-Control': 'public, max-age=3600',
-    },
-  });
+  return new Response(xml, { headers: { 'Content-Type': 'application/xml; charset=utf-8' } });
 }

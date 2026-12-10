@@ -7,64 +7,24 @@ import ArticlePanel from '../../components/article/ArticlePanel.astro';
 import RelatedArticles from '../../components/article/RelatedArticles.astro';
 import SupportCard from '../../components/SupportCard.astro';
 import Footer from '../../components/Footer.astro';
-import { getArticleEntry, getRelatedArticles, getPublishedArticles } from '../../lib/articles';
+import Partners from '../../components/Partners.astro';
+import { getRelatedArticles, toArticle } from '../../lib/articles';
 import { projects } from '../../lib/projects';
 import { estimateReadingTime, toHttps } from '../../lib/utils';
 import { getCollection } from 'astro:content';
 
-// Generate static paths for all published articles
 export async function getStaticPaths() {
-  const entries = await getCollection('articles', ({ data }) => {
-    return data.status === 'published';
-  });
-  
-  return entries.map((entry) => {
-    // Remove .md extension from slug
-    const slug = entry.id.replace(/\.md$/, '');
-    return {
-      params: { slug },
-      props: { entry },
-    };
-  });
+  const entries = await getCollection('articles', ({ data }) => data.status === 'published');
+  return entries.map((entry) => ({
+    params: { slug: entry.id.replace(/\.md$/, '') },
+    props: { entry },
+  }));
 }
 
 const { entry } = Astro.props;
-
-if (!entry) {
-  return Astro.redirect('/magazin');
-}
-
 const { Content } = await entry.render();
-// Remove .md extension from entry.id for slug
-const slug = entry.id.replace(/\.md$/, '');
-const article = {
-  id: entry.data.id || entry.id,
-  title: entry.data.title,
-  slug: slug, // Astro automatically generates slug from filename (without .md)
-  date: entry.data.date || entry.data.publishedAt || '',
-  publishedAt: entry.data.publishedAt || entry.data.date || '',
-  status: entry.data.status,
-  excerpt: entry.data.excerpt,
-  content: entry.body,
-  coverImage: (() => {
-    const coverImg = (entry.data.coverImage && entry.data.coverImage.trim()) || entry.data.cover?.src;
-    // Ignore non-existent files and placeholder.svg, use hero image as fallback
-    if (!coverImg || coverImg === '/images/placeholder.svg' || coverImg === '/images/liberec.png' || coverImg === '/images/articles/example.jpg') {
-      return '/images/liberec-hero.webp';
-    }
-    return toHttps(coverImg);
-  })(),
-  cover: entry.data.cover ? { src: toHttps(entry.data.cover.src), alt: entry.data.cover.alt } : undefined,
-  heroCaption: entry.data.heroCaption,
-  gallery: entry.data.gallery?.map((g) => ({ src: toHttps(g.src), alt: g.alt })) ?? undefined,
-  project: entry.data.project,
-  tags: entry.data.tags || [],
-  author: entry.data.author,
-  sources: entry.data.sources || [],
-  audioUrl: entry.data.audioUrl,
-  youtubeId: entry.data.youtubeId,
-  infographic: entry.data.infographic ? { src: toHttps(entry.data.infographic.src), alt: entry.data.infographic.alt } : undefined,
-};
+const article = toArticle(entry);
+const slug = article.slug;
 
 const relatedArticles = await getRelatedArticles(article, 3);
 const readingTime = estimateReadingTime(entry.body);
@@ -133,7 +93,7 @@ const articleJsonLd = {
     cover={article.cover}
     heroCaption={article.heroCaption}
     gallery={article.gallery}
-    publishedAt={article.publishedAt || article.date}
+    publishedAt={article.publishedAt}
     project={article.project}
     tags={article.tags}
     readingTime={readingTime}
@@ -166,37 +126,11 @@ const articleJsonLd = {
           Článek se přepracovává
         </div>
       )}
-      <article class="article-body prose prose-invert prose-xl max-w-7xl mx-auto
-        prose-p:text-slate-200 prose-p:leading-relaxed prose-p:mb-8 prose-p:text-lg prose-p:text-left
-        prose-headings:font-serif prose-headings:text-slate-100 prose-headings:font-bold prose-headings:leading-tight
-        prose-h1:text-5xl prose-h1:md:text-6xl prose-h1:mb-6 prose-h1:mt-10
-        prose-h2:text-5xl prose-h2:md:text-6xl prose-h2:font-bold prose-h2:mb-6 prose-h2:mt-14 prose-h2:leading-tight
-        prose-h3:text-3xl prose-h3:md:text-4xl prose-h3:mb-4 prose-h3:mt-8
-        prose-a:text-accent prose-a:no-underline prose-a:border-b prose-a:border-accent/30 hover:prose-a:border-accent prose-a:transition-colors
-        prose-strong:text-slate-100 prose-strong:font-semibold
-        prose-li:text-slate-200 prose-li:leading-relaxed prose-li:text-lg
-        prose-blockquote:border-l-4 prose-blockquote:border-slate-600 prose-blockquote:pl-6 prose-blockquote:italic prose-blockquote:text-slate-200 prose-blockquote:text-lg prose-blockquote:my-12
-        prose-img:rounded-lg prose-img:my-10
-        prose-code:text-accent prose-code:bg-slate-800/50 prose-code:px-1.5 prose-code:py-0.5 prose-code:rounded
-        prose-pre:bg-slate-900 prose-pre:border prose-pre:border-slate-800
-        prose-hr:hidden">
+      <article class="article-body max-w-7xl mx-auto">
         <Content />
       </article>
       <style>
-        /* Odstranit všechny hr elementy v článku - absolutní jistota */
-        .article-body hr,
-        .article-body > hr,
-        .article-body * hr {
-          display: none !important;
-          visibility: hidden !important;
-          height: 0 !important;
-          margin: 0 !important;
-          padding: 0 !important;
-          border: none !important;
-          opacity: 0 !important;
-        }
-        /* H2 v článku: větší, tučné, oddělené od textu nad nimi ( :global() aby styly dopadly na H2 z markdownu ) */
-        /* Mezery mezi odstavci v článku */
+        /* Obsah z markdownu nemá scope atribut, proto :global() */
         .article-body :global(p) {
           margin-bottom: 2rem !important;
         }
@@ -204,17 +138,28 @@ const articleJsonLd = {
           margin-bottom: 0 !important;
         }
         .article-body :global(h2) {
-          font-size: 1.125rem !important; /* poloviční – mobil */
+          font-size: 1.125rem !important;
           font-weight: 700 !important;
-          margin-top: 2.5rem !important;  /* volný řádek / oddělení od odstavce */
+          margin-top: 2.5rem !important;
           margin-bottom: 1.25rem !important;
           line-height: 1.2 !important;
-          color: rgb(241 245 249) !important; /* slate-100 */
+          color: rgb(241 245 249) !important;
         }
         @media (min-width: 768px) {
           .article-body :global(h2) {
-            font-size: 1.5rem !important; /* poloviční – desktop */
+            font-size: 1.5rem !important;
           }
+        }
+        /* Kotva tlačítka v panelu – rezerva pod fixní menu (prvek vzniká až ve skriptu) */
+        :global(#debata) {
+          scroll-margin-top: 5rem;
+        }
+        @keyframes articleFadeIn {
+          from { opacity: 0; transform: translateY(10px); }
+          to { opacity: 1; transform: translateY(0); }
+        }
+        article {
+          animation: articleFadeIn 0.6s ease-out;
         }
       </style>
       <!-- Zvuková stopa – shrnutí článku (skript vloží pod první odstavec). Zobrazí se jen když má článek audioUrl. -->
@@ -305,253 +250,55 @@ const articleJsonLd = {
     </div>
   </section>
   
-  <!-- Partneři vybraných akcí Section -->
-  <section class="relative py-16 bg-slate-950">
-    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-7xl">
-        <h2 class="text-2xl md:text-3xl font-bold text-slate-50 mb-8 uppercase tracking-wide">
-          Partneři vybraných akcí
-        </h2>
-        <div class="flex flex-wrap items-center gap-8 md:gap-12">
-          <!-- Liberecký kraj logo -->
-          <a 
-            href="https://www.kraj-lbc.cz" 
-            target="_blank"
-            rel="noopener noreferrer"
-            class="hover:opacity-80 transition-opacity"
-          >
-            <img 
-              src="/images/logo-liberecky-kraj-bile.svg" 
-              alt="Liberecký kraj"
-              class="h-12"
-            />
-          </a>
-          <!-- Krajská vědecká knihovna v Liberci logo -->
-          <a 
-            href="https://www.kvkli.cz" 
-            target="_blank"
-            rel="noopener noreferrer"
-            class="hover:opacity-80 transition-opacity"
-          >
-            <img 
-              src="/images/logo-kvkli.svg" 
-              alt="Krajská vědecká knihovna v Liberci"
-              class="h-12"
-            />
-          </a>
-          <!-- FP TUL logo -->
-          <a 
-            href="https://www.fp.tul.cz" 
-            target="_blank"
-            rel="noopener noreferrer"
-            class="hover:opacity-80 transition-opacity"
-          >
-            <img 
-              src="/images/logo-fp-tul-bile.svg" 
-              alt="Fakulta přírodovědně-humanitní a pedagogická TUL"
-              class="h-12"
-            />
-          </a>
-          <!-- Academia logo -->
-          <a 
-            href="https://www.academiaknihy.cz" 
-            target="_blank"
-            rel="noopener noreferrer"
-            class="hover:opacity-80 transition-opacity"
-          >
-            <img 
-              src="https://www.academiaknihy.cz/public/dist/images/header-logo-cz--inverse.svg" 
-              alt="Nakladatelství Academia"
-              class="h-12"
-            />
-          </a>
-          <!-- SKAUT – Liberecký kraj -->
-          <a 
-            href="https://www.skautlib.cz/" 
-            target="_blank"
-            rel="noopener noreferrer"
-            class="hover:opacity-80 transition-opacity"
-          >
-            <img 
-              src="/images/logo-skaut-liberecky-kraj-bile.svg" 
-              alt="SKAUT – Liberecký kraj"
-              class="h-14"
-            />
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
+  <Partners />
   
   <Footer />
 </BaseLayout>
 
-<style>
-  /* Úvodní odstavec větším písmem */
-  .article-body.prose > p:first-of-type {
-    font-size: 1.375rem;
-    line-height: 1.6;
-    color: rgb(226 232 240);
-  }
-
-  /* Kotva „Poslechnout si rozhovor“ – scroll s rezervou pod fixní menu */
-  #debata {
-    scroll-margin-top: 5rem;
-  }
-
-  /* Odstranit oddělovače pod zvukovou stopou */
-  #article-audio-block + hr {
-    display: none !important;
-    visibility: hidden !important;
-    height: 0 !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    border: none !important;
-  }
-  
-  /* Odstranit hr elementy v následujících elementech */
-  #article-audio-block ~ hr {
-    display: none !important;
-  }
-  
-  /* Odstranit border-top z elementu následujícího po audio bloku */
-  #article-audio-block + * {
-    border-top: none !important;
-  }
-  
-  /* Odstranit hr elementy v prose stylu obecně (pro jistotu) */
-  .article-body hr {
-    display: none !important;
-  }
-
-  /* Fade-in animation for content */
-  @keyframes fadeIn {
-    from {
-      opacity: 0;
-      transform: translateY(10px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
-  
-  article {
-    animation: fadeIn 0.6s ease-out;
-  }
-  
-  /* Parallax effect for hero image (desktop only) */
-  @media (min-width: 1024px) {
-    .hero-parallax {
-      will-change: transform;
-    }
-  }
-</style>
-
 <script>
-  document.addEventListener('DOMContentLoaded', () => {
-    // Odstranit všechny hr elementy (oddělovače) z článku
-    const article = document.querySelector('.article-body');
-    if (article) {
-      const hrElements = article.querySelectorAll('hr');
-      hrElements.forEach(hr => hr.remove());
-      
-      // Odstranit odstavce začínající "Tento článek je součástí projektu"
-      const paragraphs = article.querySelectorAll('p, em');
-      paragraphs.forEach(p => {
-        const text = p.textContent?.trim() || '';
-        if (text.startsWith('Tento článek je součástí projektu')) {
-          p.remove();
-        }
-      });
-    }
-    
-    // Zvuková stopa (shrnutí) – u článků s „Přepis rozhovoru“ vložit nad ten nadpis, jinak pod první odstavec
-    const audioBlock = document.getElementById('article-audio-block');
-    if (article && audioBlock) {
-      const prepisH2 = Array.from(article.querySelectorAll('h2')).find(h => h.textContent?.trim() === 'Přepis rozhovoru');
-      if (prepisH2) {
-        // Obálka s kotvou #debata: nadpis „Poslechnout rozhovor“ + audio (scroll sem po kliku na tlačítko)
-        const debataWrap = document.createElement('div');
-        debataWrap.id = 'debata';
-        debataWrap.className = 'scroll-mt-20 max-w-7xl mx-auto';
-        const heading = document.createElement('h2');
-        heading.className = 'text-slate-100 font-serif font-bold text-2xl md:text-3xl mb-6 mt-14';
-        heading.textContent = 'Poslechnout rozhovor';
-        prepisH2.parentNode.insertBefore(debataWrap, prepisH2);
-        debataWrap.appendChild(heading);
-        debataWrap.appendChild(audioBlock);
-      } else {
-        const firstP = article.querySelector('p');
-        const insertAfter = firstP || article.querySelector('h1, h2') || article.firstElementChild;
-        if (insertAfter) {
-          insertAfter.after(audioBlock);
-        }
-      }
-      // Odstranit hr element (oddělovač) hned po audio bloku (pokud se ještě objevil)
-      const nextSibling = audioBlock.nextElementSibling;
-      if (nextSibling && nextSibling.tagName === 'HR') {
-        nextSibling.remove();
-      }
-      if (nextSibling) {
-        const hrInNext = nextSibling.querySelector('hr');
-        if (hrInNext) hrInNext.remove();
-      }
-    }
+  const article = document.querySelector('.article-body');
 
-    // Když se zvuk nenačte (404, CORS, …), zobrazit hlášku
-    const audioEl = document.getElementById('article-audio');
-    const audioErrorEl = document.getElementById('article-audio-error');
-    if (audioEl && audioErrorEl) {
-      audioEl.addEventListener('error', () => {
-        audioErrorEl.classList.remove('hidden');
-      });
-      audioEl.addEventListener('canplaythrough', () => {
-        audioErrorEl.classList.add('hidden');
-      });
+  // Zvuková stopa: u článků s „Přepis rozhovoru“ nad ten nadpis (kotva #debata), jinak pod první odstavec
+  const audioBlock = document.getElementById('article-audio-block');
+  if (article && audioBlock) {
+    const prepisH2 = Array.from(article.querySelectorAll('h2')).find((h) => h.textContent?.trim() === 'Přepis rozhovoru');
+    if (prepisH2) {
+      const debataWrap = document.createElement('div');
+      debataWrap.id = 'debata';
+      debataWrap.className = 'scroll-mt-20 max-w-7xl mx-auto';
+      const heading = document.createElement('h2');
+      heading.className = 'text-slate-100 font-serif font-bold text-2xl md:text-3xl mb-6 mt-14';
+      heading.textContent = 'Poslechnout rozhovor';
+      debataWrap.append(heading, audioBlock);
+      prepisH2.before(debataWrap);
+    } else {
+      (article.querySelector('p') || article.querySelector('h1, h2') || article.firstElementChild)?.after(audioBlock);
     }
+  }
 
-    // Video a infografika: vložit před nadpis „Rozsudek“ (sekce s videem a obrázkem nad Rozsudkem)
-    const videoInfographicSection = document.getElementById('article-video-infographic-section');
-    if (article && videoInfographicSection) {
-      const rozsudekH2 = Array.from(article.querySelectorAll('h2')).find(h => h.textContent?.trim() === 'Rozsudek');
-      if (rozsudekH2) {
-        rozsudekH2.id = 'debata'; // cíl pro tlačítko „Debata“ v panelu
-        rozsudekH2.parentNode.insertBefore(videoInfographicSection, rozsudekH2);
-        videoInfographicSection.style.display = 'block';
-      } else {
-        // Fallback: vložit přibližně uprostřed
-        const contentElements = Array.from(article.children).filter(el => {
-          const tagName = el.tagName.toLowerCase();
-          return ['p', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'ul', 'ol', 'blockquote', 'figure', 'img'].includes(tagName);
-        });
-        if (contentElements.length > 0) {
-          const middleIndex = Math.floor(contentElements.length / 2);
-          const middleElement = contentElements[middleIndex];
-          if (middleElement?.nextSibling) {
-            middleElement.parentNode.insertBefore(videoInfographicSection, middleElement.nextSibling);
-          } else if (middleElement) {
-            middleElement.after(videoInfographicSection);
-          }
-          videoInfographicSection.style.display = 'block';
-        }
+  // Když se zvuk nenačte (404, CORS, …), zobrazit hlášku
+  const audioEl = document.getElementById('article-audio');
+  const audioErrorEl = document.getElementById('article-audio-error');
+  if (audioEl && audioErrorEl) {
+    audioEl.addEventListener('error', () => audioErrorEl.classList.remove('hidden'));
+    audioEl.addEventListener('canplaythrough', () => audioErrorEl.classList.add('hidden'));
+  }
+
+  // Video a infografika: před nadpis „Rozsudek“, jinak přibližně doprostřed článku
+  const mediaSection = document.getElementById('article-video-infographic-section');
+  if (article && mediaSection) {
+    const rozsudekH2 = Array.from(article.querySelectorAll('h2')).find((h) => h.textContent?.trim() === 'Rozsudek');
+    if (rozsudekH2) {
+      rozsudekH2.id = 'debata'; // cíl tlačítka „Debata“ v panelu
+      rozsudekH2.before(mediaSection);
+      mediaSection.style.display = 'block';
+    } else {
+      const blocks = Array.from(article.children).filter((el) => /^(P|H[1-6]|UL|OL|BLOCKQUOTE|FIGURE|IMG)$/.test(el.tagName));
+      const middle = blocks[Math.floor(blocks.length / 2)];
+      if (middle) {
+        middle.after(mediaSection);
+        mediaSection.style.display = 'block';
       }
     }
-
-    // Subtle parallax effect for hero image (desktop only)
-    if (window.innerWidth >= 1024) {
-      const hero = document.querySelector('.hero-media-container');
-      const panel = document.querySelector('[slot="panel"]')?.parentElement;
-      if (hero && panel) {
-        const heroImg = hero.querySelector('.hero-image');
-        if (heroImg) {
-          panel.addEventListener('scroll', () => {
-            const scrollTop = panel.scrollTop;
-            const parallaxSpeed = 0.2;
-            heroImg.style.transform = `translateY(${scrollTop * parallaxSpeed}px)`;
-          }, { passive: true });
-        }
-      }
-    }
-  });
+  }
 </script>

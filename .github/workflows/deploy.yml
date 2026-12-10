@@ -6,10 +6,9 @@ on:
       - main
   workflow_dispatch:
 
+# Výchozí práva jen ke čtení; zápis na Pages má pouze job deploy
 permissions:
-  contents: write # Needed for Git Gateway (Decap CMS)
-  pages: write
-  id-token: write
+  contents: read
 
 concurrency:
   group: "pages"
@@ -21,11 +20,13 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
           cache: 'npm'
       
       - name: Install dependencies
@@ -40,6 +41,7 @@ jobs:
         with:
           repository: Sonyx9/skaut-osa
           path: _lilie
+          persist-credentials: false
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -68,9 +70,10 @@ jobs:
         run: |
           test ! -e dist/kameny-zmizelych || { echo "dist/kameny-zmizelych už existuje – kolize s Astro stránkou"; exit 1; }
           python3 kameny/build.py --out dist/kameny-zmizelych
-      
-      - name: Setup Pages
-        uses: actions/configure-pages@v4
+
+      # Mikroweby vznikají mimo Astro – CSS, JS a HTML se zmenší až tady
+      - name: Minify mikroweby
+        run: node integrations/minify-html.mjs dist/ve-jmenu-lilie dist/kameny-zmizelych
       
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
@@ -78,6 +81,9 @@ jobs:
           path: './dist'
 
   deploy:
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

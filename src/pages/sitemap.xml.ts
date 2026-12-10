@@ -2,17 +2,7 @@
  * Hlavní sitemap – všechny stránky webu
  */
 import { getAllSitemapUrls } from '../lib/sitemap';
-
-export const prerender = true;
-
-function escapeXml(unsafe: string): string {
-  return unsafe
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&apos;');
-}
+import { escapeXml } from '../lib/utils';
 
 export async function GET() {
   const urls = await getAllSitemapUrls();
@@ -30,10 +20,5 @@ export async function GET() {
 ${urlElements}
 </urlset>`;
 
-  return new Response(xml, {
-    headers: {
-      'Content-Type': 'application/xml; charset=utf-8',
-      'Cache-Control': 'public, max-age=3600',
-    },
-  });
+  return new Response(xml, { headers: { 'Content-Type': 'application/xml; charset=utf-8' } });
 }

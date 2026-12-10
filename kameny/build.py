@@ -268,7 +268,7 @@ def build(out):
     feat = [s for s in streets if s['persons']][:9]
     hero_pts = pin_points(streets) + extra_points()
     home = f'''<section class="hero"><div class="wrap hero__in">
-<div><p class="kicker">Stolpersteine · paměť míst</p><h1>Kameny zmizelých v Liberci</h1>
+<div><p class="kicker">Stolpersteine · paměť místa</p><h1>Kameny zmizelých v Liberci</h1>
 <p class="lead">Stolpersteine, pro které se vžil český název Kameny zmizelých, se dají doslova přeložit jako „kameny, o které je třeba klopýtnout“. V Liberci (německy Reichenberg) jich podle Židovské obce Liberec leželo k srpnu 2026 už 88 a v roce 2026 přibyly další. Kameny pokládá Židovská obec Liberec, Katedra historie TUL a další partneři – my je mapujeme a soupis všech míst držíme na jednom místě.</p>
 <a class="btn" href="{U('mista/')}">Kde kameny najdete</a>
 <span class="rule" aria-hidden="true"></span>
@@ -278,7 +278,7 @@ def build(out):
 </div></section>
 <section class="dark"><img class="dark__bg" src="{U(streets[[s["slug"] for s in streets].index("bendlova-ulice")]["photo"]["src"])}" alt="" aria-hidden="true" loading="lazy">
 <div class="wrap dark__in"><div class="dark__box" aria-hidden="true"></div>
-<div class="dark__txt"><p class="kicker kicker--light">Paměť míst</p><h2>Jména, která nezmizí</h2>
+<div class="dark__txt"><p class="kicker kicker--light">Paměť místa</p><h2>Jména, která nezmizí</h2>
 <ul class="checks"><li>Mapujeme všech {n_allp} míst v ulicích Liberce, další doplňujeme</li><li>{n_all} jmen v rejstříku, u {n_people} z nich už s životním příběhem</li><li>Poloha každého místa na mapě, fotografie kamenů a zdroje</li><li>Životní data, transporty a osudy rodin</li></ul>
 <a class="btn btn--y" href="{U('mista/')}">Mapa všech míst</a></div></div></section>
 <section class="sec" id="ulice"><div class="wrap"><h2 class="sec__t">Příběhy podle ulic</h2>

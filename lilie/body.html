@@ -62,7 +62,7 @@
   function persist(analytics) {
     var rec = { v: VERSION, ts: new Date().toISOString(), analytics: analytics };
     try { localStorage.setItem(KEY, JSON.stringify(rec)); } catch (e) {}
-    try { document.cookie = 'ml_consent=' + encodeURIComponent(JSON.stringify(rec)) + ';path=/;max-age=' + (60 * 60 * 24 * 180) + ';SameSite=Lax'; } catch (e) {}
+    try { document.cookie = 'ml_consent=' + encodeURIComponent(JSON.stringify(rec)) + ';path=/;max-age=' + (60 * 60 * 24 * 180) + ';SameSite=Lax;Secure'; } catch (e) {}
   }
   function showBanner() { root.hidden = false; banner.hidden = false; }
   function openSettings() {

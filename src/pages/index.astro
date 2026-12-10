@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Navigation from '../components/Navigation.astro';
 import SupportCard from '../components/SupportCard.astro';
 import Footer from '../components/Footer.astro';
+import Partners from '../components/Partners.astro';
 import { getPublishedArticles } from '../lib/articles';
 import { projects } from '../lib/projects';
 import { formatDate } from '../lib/utils';
@@ -72,7 +73,7 @@ const nextEvents = getUpcomingEvents().slice(0, 2);
           "inLanguage": "cs-CZ",
           "potentialAction": {
             "@type": "SearchAction",
-            "target": "https://memoriaeloci.cz/?s={search_term_string}",
+            "target": "https://memoriaeloci.cz/magazin/?search={search_term_string}",
             "query-input": "required name=search_term_string"
           }
         },
@@ -198,7 +199,7 @@ const nextEvents = getUpcomingEvents().slice(0, 2);
               Přidejte se k nám a pomozte zachovat historii míst, která by jinak mohla zmizet z kolektivní paměti.
             </p>
             <a 
-              href="/podporte-nas" 
+              href="/podporte-nas/" 
               class="inline-flex items-center text-slate-50 font-semibold text-sm hover:text-accent transition-colors group mt-auto"
             >
               <span class="border-b border-slate-50 group-hover:border-accent pb-1">PODPOŘTE NÁS</span>
@@ -303,7 +304,7 @@ const nextEvents = getUpcomingEvents().slice(0, 2);
           const isUpcoming = index === 3;
           return (
           <a 
-            href={project.externalUrl || `/projekty/${project.slug}`}
+            href={project.externalUrl || `/projekty/${project.slug}/`}
             class="group relative flex flex-col justify-end overflow-hidden rounded-lg bg-slate-800 min-h-[360px] md:min-h-[420px] lg:aspect-[16/10] lg:min-h-0 z-10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
             {...(isExternalUrl ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
           >
@@ -362,7 +363,7 @@ const nextEvents = getUpcomingEvents().slice(0, 2);
           <!-- Button -->
           <div class="space-y-4">
             <a 
-              href="/magazin" 
+              href="/magazin/" 
               class="inline-flex items-center text-slate-50 font-semibold text-lg hover:text-accent transition-colors group"
             >
               <div class="w-12 h-12 border-2 border-slate-50 rounded-full flex items-center justify-center mr-4 group-hover:border-accent transition-colors">
@@ -383,18 +384,12 @@ const nextEvents = getUpcomingEvents().slice(0, 2);
         <div class="hidden lg:flex flex-col gap-4">
           {latestArticles.slice(0, 2).map((article) => (
             <a 
-              href={`/magazin/${article.slug}`}
+              href={`/magazin/${article.slug}/`}
               class="group relative"
             >
               <div class="relative">
                 <img 
-                  src={(() => {
-                    const img = article.coverImage && article.coverImage.trim();
-                    if (!img || img === '/images/placeholder.svg' || img === '/images/liberec.png' || img === '/images/articles/example.jpg') {
-                      return '/images/liberec-hero.webp';
-                    }
-                    return img;
-                  })()} 
+                  src={article.coverImage} 
                   alt={article.title}
                   class={`w-full h-48 object-cover rounded-lg opacity-80 grayscale group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500 ${article.slug === 'kdyz-padaly-bomby-utikali-jsme-do-poli' ? 'object-top' : ''}`}
                 />
@@ -421,18 +416,12 @@ const nextEvents = getUpcomingEvents().slice(0, 2);
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
         {latestArticles.slice(2, 5).map((article) => (
           <a 
-            href={`/magazin/${article.slug}`}
+            href={`/magazin/${article.slug}/`}
             class="group bg-slate-900 rounded-lg overflow-hidden hover:bg-slate-800 transition-all duration-300 relative z-10"
           >
             <div class="aspect-video overflow-hidden">
               <img 
-                src={(() => {
-                  const img = article.coverImage && article.coverImage.trim();
-                  if (!img || img === '/images/placeholder.svg' || img === '/images/liberec.png' || img === '/images/articles/example.jpg') {
-                    return '/images/liberec-hero.webp';
-                  }
-                  return img;
-                })()} 
+                src={article.coverImage} 
                 alt={article.title}
                 class={`w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-500 ${article.slug === 'kdyz-padaly-bomby-utikali-jsme-do-poli' ? 'object-top' : ''}`}
               />
@@ -463,83 +452,7 @@ const nextEvents = getUpcomingEvents().slice(0, 2);
     <div class="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-b from-transparent to-slate-950 pointer-events-none" style="z-index: 0;"></div>
   </section>
   
-  <!-- Partneři vybraných akcí Section -->
-  <section class="relative py-16 bg-slate-950" style="margin-top: -32px;">
-    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-7xl">
-        <h2 class="text-2xl md:text-3xl font-bold text-slate-50 mb-8 uppercase tracking-wide">
-          Partneři vybraných akcí
-        </h2>
-        <div class="flex flex-wrap items-center gap-8 md:gap-12">
-          <!-- Liberecký kraj logo -->
-          <a 
-            href="https://www.kraj-lbc.cz" 
-            target="_blank"
-            rel="noopener noreferrer"
-            class="hover:opacity-80 transition-opacity"
-          >
-            <img 
-              src="/images/logo-liberecky-kraj-bile.svg" 
-              alt="Liberecký kraj"
-              class="h-12"
-            />
-          </a>
-          <!-- Krajská vědecká knihovna v Liberci logo -->
-          <a 
-            href="https://www.kvkli.cz" 
-            target="_blank"
-            rel="noopener noreferrer"
-            class="hover:opacity-80 transition-opacity"
-          >
-            <img 
-              src="/images/logo-kvkli.svg" 
-              alt="Krajská vědecká knihovna v Liberci"
-              class="h-12"
-            />
-          </a>
-          <!-- FP TUL logo -->
-          <a 
-            href="https://www.fp.tul.cz" 
-            target="_blank"
-            rel="noopener noreferrer"
-            class="hover:opacity-80 transition-opacity"
-          >
-            <img 
-              src="/images/logo-fp-tul-bile.svg" 
-              alt="Fakulta přírodovědně-humanitní a pedagogická TUL"
-              class="h-12"
-            />
-          </a>
-          <!-- Academia logo -->
-          <a 
-            href="https://www.academiaknihy.cz" 
-            target="_blank"
-            rel="noopener noreferrer"
-            class="hover:opacity-80 transition-opacity"
-          >
-            <img 
-              src="https://www.academiaknihy.cz/public/dist/images/header-logo-cz--inverse.svg" 
-              alt="Nakladatelství Academia"
-              class="h-12"
-            />
-          </a>
-          <!-- SKAUT – Liberecký kraj -->
-          <a 
-            href="https://www.skautlib.cz/" 
-            target="_blank"
-            rel="noopener noreferrer"
-            class="hover:opacity-80 transition-opacity"
-          >
-            <img 
-              src="/images/logo-skaut-liberecky-kraj-bile.svg" 
-              alt="SKAUT – Liberecký kraj"
-              class="h-14"
-            />
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
+  <Partners style="margin-top: -32px;" />
   
   <Footer />
 </BaseLayout>

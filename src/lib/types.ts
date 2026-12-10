@@ -1,5 +1,3 @@
-import type { CollectionEntry } from 'astro:content';
-
 export interface Article {
   id: string;
   title: string;
@@ -9,16 +7,18 @@ export interface Article {
   updatedAt?: string;
   status: 'draft' | 'published';
   excerpt: string;
-  content: string;
   cover?: { src: string; alt: string };
-  coverImage?: string;
+  /** Vždy vyplněno – chybějící obrázek nahrazuje výchozí fotka */
+  coverImage: string;
   heroCaption?: string;
   gallery?: Array<{ src: string; alt: string }>;
   project?: string;
   tags: string[];
   author?: string;
-  sources?: string[];
-  entry?: CollectionEntry<'articles'>;
+  sources: string[];
+  audioUrl?: string;
+  youtubeId?: string;
+  infographic?: { src: string; alt: string };
 }
 
 export interface Project {

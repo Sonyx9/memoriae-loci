@@ -49,7 +49,3 @@ export const projects: Project[] = [
     subtitle: 'Skrytá tajemství',
   },
 ];
-
-export function getProjectBySlug(slug: string): Project | undefined {
-  return projects.find(p => p.slug === slug);
-}

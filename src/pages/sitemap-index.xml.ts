@@ -1,48 +1,20 @@
 /**
- * Sitemap index – odkazuje na sitemap.xml, sitemap-images.xml;
- * sitemap-videos.xml se přidá jen pokud existují videa (prázdný video sitemap je u Google neplatný).
+ * Sitemap index – hlavní web a mikroweby (Ve jménu lilie, Kameny zmizelých mají vlastní sitemap.xml)
  */
-import { getUrlsWithVideos } from '../lib/sitemap';
-
-export const prerender = true;
+const SITE = 'https://memoriaeloci.cz';
+const SITEMAPS = ['/sitemap.xml', '/sitemap-images.xml', '/ve-jmenu-lilie/sitemap.xml', '/kameny-zmizelych/sitemap.xml'];
 
 export async function GET() {
-  const site = 'https://memoriaeloci.cz';
   const now = new Date().toISOString().slice(0, 10);
-  const hasVideos = (await getUrlsWithVideos()).length > 0;
-
-  const videoSitemapEntry = hasVideos
-    ? `  <sitemap>
-    <loc>${site}/sitemap-videos.xml</loc>
+  const entries = SITEMAPS.map((path) => `  <sitemap>
+    <loc>${SITE}${path}</loc>
     <lastmod>${now}</lastmod>
-  </sitemap>
-`
-    : '';
+  </sitemap>`).join('\n');
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <sitemap>
-    <loc>${site}/sitemap.xml</loc>
-    <lastmod>${now}</lastmod>
-  </sitemap>
-  <sitemap>
-    <loc>${site}/sitemap-images.xml</loc>
-    <lastmod>${now}</lastmod>
-  </sitemap>
-  <sitemap>
-    <loc>${site}/ve-jmenu-lilie/sitemap.xml</loc>
-    <lastmod>${now}</lastmod>
-  </sitemap>
-  <sitemap>
-    <loc>${site}/kameny-zmizelych/sitemap.xml</loc>
-    <lastmod>${now}</lastmod>
-  </sitemap>
-${videoSitemapEntry}</sitemapindex>`;
+${entries}
+</sitemapindex>`;
 
-  return new Response(xml, {
-    headers: {
-      'Content-Type': 'application/xml; charset=utf-8',
-      'Cache-Control': 'public, max-age=3600',
-    },
-  });
+  return new Response(xml, { headers: { 'Content-Type': 'application/xml; charset=utf-8' } });
 }

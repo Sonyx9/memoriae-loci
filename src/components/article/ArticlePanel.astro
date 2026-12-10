@@ -79,7 +79,8 @@ const projectData = project ? projects.find(p => p.slug === project) : null;
     <div class="flex flex-col gap-2">
       <div class="hidden sm:flex flex-col sm:flex-row gap-2">
         <button 
-          id="read-article-btn"
+          type="button"
+          data-read-article
           class="flex-1 px-4 py-2.5 text-xs uppercase tracking-wider text-white bg-accent-strong hover:bg-accent-stronger transition-all font-semibold rounded-lg"
         >
           Číst
@@ -135,58 +136,23 @@ const projectData = project ? projects.find(p => p.slug === project) : null;
 </div>
 
 <style>
-  /* Serif font with better fallbacks */
-  .font-serif {
-    font-family: 'Georgia', 'Times New Roman', 'Times', serif;
-    font-weight: 700;
-    letter-spacing: -0.02em;
-  }
-  
-  /* Smooth scroll for panel */
-  .article-panel {
-    scroll-behavior: smooth;
-  }
-  
-  /* Fade-in animation */
   @keyframes fadeInUp {
-    from {
-      opacity: 0;
-      transform: translateY(20px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
   }
-  
   .article-panel > * {
     animation: fadeInUp 0.6s ease-out;
   }
-  
   .article-panel > header {
     animation-delay: 0.1s;
-  }
-  
-  .article-panel > article {
-    animation-delay: 0.2s;
   }
 </style>
 
 <script>
-  if (typeof window !== 'undefined') {
-    document.addEventListener('DOMContentLoaded', () => {
-      const readBtn = document.getElementById('read-article-btn');
-      if (readBtn) {
-        readBtn.addEventListener('click', () => {
-          const articleContent = document.getElementById('article-content');
-          if (articleContent) {
-            articleContent.scrollIntoView({ 
-              behavior: 'smooth',
-              block: 'start'
-            });
-          }
-        });
-      }
+  // Panel je na stránce dvakrát (desktop a mobil), proto atribut místo id
+  document.querySelectorAll('[data-read-article]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.getElementById('article-content')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
-  }
+  });
 </script>

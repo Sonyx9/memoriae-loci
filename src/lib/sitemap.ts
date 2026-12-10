@@ -1,5 +1,5 @@
 /**
- * Sitemap data for sitemap.xml, image sitemap and video sitemap.
+ * Data pro sitemap.xml a sitemap obrázků.
  *
  * Mapy jsou dynamické: při každém buildu se generují z aktuálního obsahu
  * (články z content collection, projekty z lib/projects, akce z lib/pastEvents).
@@ -38,21 +38,6 @@ export interface UrlWithImages {
   images: ImageEntry[];
 }
 
-export interface VideoEntry {
-  loc: string;
-  thumbnail: string;
-  title: string;
-  description?: string;
-  duration?: number; // seconds
-  publicationDate?: string;
-}
-
-export interface UrlWithVideos {
-  loc: string;
-  lastmod?: string;
-  videos: VideoEntry[];
-}
-
 /** Statické stránky – při přidání nové stránky do webu ji přidej i sem */
 const STATIC_PAGES: SitemapUrl[] = [
   { loc: '', changefreq: 'weekly', priority: 1 },
@@ -66,27 +51,6 @@ const STATIC_PAGES: SitemapUrl[] = [
   { loc: '/zasady-ochrany-osobnich-udaju', changefreq: 'yearly', priority: 0.5 },
   { loc: '/zasady-cookies', changefreq: 'yearly', priority: 0.3 },
   { loc: '/projekty', changefreq: 'weekly', priority: 0.9 },
-];
-
-/** Obrázky z /public/images (bez externích URL) – pro image sitemap */
-const PUBLIC_IMAGES = [
-  '/images/casova-osa-perzekuce-skautu.webp',
-  '/images/den-lidskych-prav.webp',
-  '/images/denik-tabor-1973.webp',
-  '/images/hejnice-1938.webp',
-  '/images/kameny-zmizelych.webp',
-  '/images/liberec-hero.webp',
-  '/images/liberecke-pribehy.webp',
-  '/images/logo-footer.png',
-  '/images/podporte-nas.webp',
-  '/images/qr-platba.jpg',
-  '/images/skautsky-vedouci-charlie-archivni-fotografie.webp',
-  '/images/ve-jmenu-lilie-hero.webp',
-  '/images/zapomenuta-mista.webp',
-  '/images/team/radek-motka.jpg',
-  '/images/team/lukas-koula.jpg',
-  '/images/team/marketa-filla.webp',
-  '/images/team/michaela-motka-kanovska.jpg',
 ];
 
 export async function getAllSitemapUrls(): Promise<SitemapUrl[]> {
@@ -181,17 +145,4 @@ export async function getUrlsWithImages(): Promise<UrlWithImages[]> {
   }
 
   return result;
-}
-
-/** Videa – aktuálně žádná na webu; struktura připravena pro budoucí obsah */
-export async function getUrlsWithVideos(): Promise<UrlWithVideos[]> {
-  const result: UrlWithVideos[] = [];
-  return result;
-}
-
-export function getStandaloneImageEntries(): ImageEntry[] {
-  return PUBLIC_IMAGES.map((path) => ({
-    loc: SITE + path,
-    title: path.split('/').pop()?.replace(/\.[^.]+$/, '') ?? path,
-  }));
 }

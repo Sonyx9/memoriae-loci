@@ -1,0 +1,30 @@
+---
+interface Props {
+  /** Volitelný inline styl sekce (úvodní stránka sekci přitahuje k předchozí) */
+  style?: string;
+}
+const { style } = Astro.props;
+
+const partners = [
+  { href: 'https://www.kraj-lbc.cz', src: '/images/logo-liberecky-kraj-bile.svg', alt: 'Liberecký kraj' },
+  { href: 'https://www.kvkli.cz', src: '/images/logo-kvkli.svg', alt: 'Krajská vědecká knihovna v Liberci' },
+  { href: 'https://www.fp.tul.cz', src: '/images/logo-fp-tul-bile.svg', alt: 'Fakulta přírodovědně-humanitní a pedagogická TUL' },
+  { href: 'https://www.academiaknihy.cz', src: '/images/logo-academia-bile.svg', alt: 'Nakladatelství Academia' },
+  { href: 'https://www.skautlib.cz/', src: '/images/logo-skaut-liberecky-kraj-bile.svg', alt: 'SKAUT – Liberecký kraj', height: 'h-14' },
+];
+---
+
+<section class="relative py-16 bg-slate-950" style={style}>
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl">
+      <h2 class="text-2xl md:text-3xl font-bold text-slate-50 mb-8 uppercase tracking-wide">Partneři vybraných akcí</h2>
+      <div class="flex flex-wrap items-center gap-8 md:gap-12">
+        {partners.map((p) => (
+          <a href={p.href} target="_blank" rel="noopener noreferrer" class="hover:opacity-80 transition-opacity">
+            <img src={p.src} alt={p.alt} class={p.height ?? 'h-12'} loading="lazy" />
+          </a>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>

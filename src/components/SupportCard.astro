@@ -2,8 +2,12 @@
 interface Props {
   /** Volitelná třída pro obal */
   class?: string;
+  /** Fotka černobílá, barevná až po najetí myší (úvod, článek). false = stále barevná. */
+  grayscale?: boolean;
+  /** Odkaz „Více informací o podpoře“ – na stránce Podpořte nás se nezobrazuje. */
+  showLink?: boolean;
 }
-const { class: className = '' } = Astro.props;
+const { class: className = '', grayscale = true, showLink = true } = Astro.props;
 ---
 
 <div class={`bg-slate-800 rounded-lg overflow-hidden border border-slate-700 hover:border-accent/50 transition-all group ${className}`}>
@@ -14,7 +18,7 @@ const { class: className = '' } = Astro.props;
         alt="Historický soudní proces s obviněným stojícím před soudem, kolem něj soudci a diváci"
         title="Historický soudní proces v soudní síni"
         data-description="Černobílý snímek z historického soudního procesu. Obviněný stojí před soudem, zatímco soudci a diváci sledují. Na stěně je obraz významné historické osobnosti."
-        class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-[filter] duration-500"
+        class:list={['w-full h-full object-cover', grayscale && 'grayscale group-hover:grayscale-0 transition-[filter] duration-500']}
       />
       <div class="absolute inset-0 bg-slate-950/50"></div>
     </div>
@@ -58,12 +62,11 @@ const { class: className = '' } = Astro.props;
         </div>
       </div>
       
-      <a 
-        href="/podporte-nas" 
-        class="inline-flex items-center text-accent text-sm font-semibold hover:underline w-fit"
-      >
-        Více informací o podpoře →
-      </a>
+      {showLink && (
+        <a href="/podporte-nas/" class="inline-flex items-center text-accent text-sm font-semibold hover:underline w-fit">
+          Více informací o podpoře →
+        </a>
+      )}
     </div>
     <div class="p-8 flex flex-col justify-center items-center border-t md:border-t-0 md:border-l border-slate-700">
       <div class="text-xs uppercase tracking-wide text-slate-300 mb-3 text-center">QR platba</div>
@@ -78,23 +81,20 @@ const { class: className = '' } = Astro.props;
 </div>
 
 <script>
-  document.addEventListener('DOMContentLoaded', () => {
-    document.querySelectorAll('.support-copy-btn').forEach((btn) => {
-      const account = (btn as HTMLButtonElement).dataset.account || '384868895/0600';
-      const copyIcon = btn.querySelector('.copy-icon');
-      const checkIcon = btn.querySelector('.check-icon');
-      btn.addEventListener('click', () => {
-        navigator.clipboard.writeText(account).then(() => {
-          copyIcon?.classList.add('hidden');
-          checkIcon?.classList.remove('hidden');
-          btn.classList.add('text-accent');
-          setTimeout(() => {
-            copyIcon?.classList.remove('hidden');
-            checkIcon?.classList.add('hidden');
-            btn.classList.remove('text-accent');
-          }, 2000);
-        });
-      });
+  document.querySelectorAll<HTMLButtonElement>('.support-copy-btn').forEach((btn) => {
+    const icons = btn.querySelectorAll('svg');
+    btn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(btn.dataset.account ?? '');
+      } catch {
+        return;
+      }
+      icons.forEach((i) => i.classList.toggle('hidden'));
+      btn.classList.add('text-accent');
+      setTimeout(() => {
+        icons.forEach((i) => i.classList.toggle('hidden'));
+        btn.classList.remove('text-accent');
+      }, 2000);
     });
   });
 </script>

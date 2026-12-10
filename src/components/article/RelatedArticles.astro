@@ -15,18 +15,12 @@ const { articles } = Astro.props;
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
         {articles.map((article) => (
           <a 
-            href={`/magazin/${article.slug}`}
+            href={`/magazin/${article.slug}/`}
             class="group block"
           >
             <div class="aspect-video overflow-hidden mb-4 rounded">
               <img 
-                src={(() => {
-                  const img = article.coverImage && article.coverImage.trim();
-                  if (!img || img === '/images/placeholder.svg' || img === '/images/liberec.png' || img === '/images/articles/example.jpg') {
-                    return '/images/liberec-hero.webp';
-                  }
-                  return img;
-                })()} 
+                src={article.coverImage} 
                 alt={article.title}
                 class={`w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 ${article.slug === 'kdyz-padaly-bomby-utikali-jsme-do-poli' ? 'object-top' : ''}`}
                 loading="lazy"

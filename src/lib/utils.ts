@@ -13,19 +13,20 @@ export function estimateReadingTime(content: string): number {
   return Math.ceil(words / wordsPerMinute);
 }
 
-export function slugify(text: string): string {
-  return text
-    .toLowerCase()
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-+|-+$/g, '');
-}
-
 /** Převádí URL obrázků na HTTPS (relativní cesty nechá beze změny). */
 export function toHttps(url: string | undefined): string {
   if (!url || typeof url !== 'string') return url || '';
   const trimmed = url.trim();
   if (trimmed.startsWith('http://')) return 'https://' + trimmed.slice(7);
   return trimmed;
+}
+
+/** Escapuje text pro vložení do XML (sitemapy). */
+export function escapeXml(unsafe: string): string {
+  return unsafe
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
 }

@@ -1,0 +1,124 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Navigation from '../../components/Navigation.astro';
+import Footer from '../../components/Footer.astro';
+import Partners from '../../components/Partners.astro';
+import SupportCard from '../../components/SupportCard.astro';
+import { getPastEventsForPage, allPastEvents, EVENTS_PER_PAGE } from '../../lib/pastEvents';
+
+// Stránka 1 = /probehle-akce/, další = /probehle-akce/2/ …
+export function getStaticPaths() {
+  const totalPages = Math.max(1, Math.ceil(allPastEvents.length / EVENTS_PER_PAGE));
+  return Array.from({ length: totalPages }, (_, i) => ({
+    params: { page: i === 0 ? undefined : String(i + 1) },
+  }));
+}
+
+const { events, totalPages, currentPage, total } = getPastEventsForPage(Number(Astro.params.page ?? 1));
+---
+
+<BaseLayout 
+  title={currentPage === 1 ? 'Proběhlé akce - Memoriae Loci' : `Proběhlé akce – stránka ${currentPage} - Memoriae Loci`}
+  description="Přehled proběhlých akcí pořádaných nebo spolupořádaných Memoriae Loci"
+>
+  <Navigation />
+  
+  <main class="pt-16 min-h-screen">
+    <!-- Hero -->
+    <section class="bg-slate-900 py-20">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <h1 class="text-5xl md:text-6xl font-bold text-slate-50 mb-6">Proběhlé akce</h1>
+        <p class="text-xl text-slate-200 max-w-2xl">
+          Přehled akcí, které jsme doporučovali, uspořádali nebo na nichž jsme se podíleli.
+        </p>
+      </div>
+    </section>
+    
+    <!-- Boxy proběhlých akcí – 5 na stránku -->
+    <section class="bg-slate-950 py-16 border-t border-slate-800">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="space-y-10">
+          {events.map((akce) => (
+            <div class="relative bg-slate-800 rounded-lg overflow-hidden border border-slate-700 hover:border-accent/50 transition-all group">
+              <img 
+                src="/images/logo-znak-ml-bile.svg" 
+                alt="Memoriae Loci" 
+                class="absolute top-8 right-8 z-10 h-12 w-auto opacity-90 group-hover:brightness-100 group-hover:invert-0 transition-[filter,opacity] duration-300"
+              />
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-0">
+                <div class="aspect-video md:aspect-auto bg-slate-700 relative overflow-hidden">
+                  <img 
+                    src={akce.image} 
+                    alt={akce.imageAlt}
+                    class="w-full h-full object-cover grayscale"
+                  />
+                  <div class="absolute inset-0 bg-slate-950/40"></div>
+                </div>
+                <div class="p-8 flex flex-col justify-center">
+                  <p class="text-slate-200 text-lg md:text-xl font-medium mb-2">Akce již proběhla.</p>
+                  <div class="text-xs text-slate-300 uppercase tracking-wide mb-3">
+                    {akce.date}
+                  </div>
+                  <h2 class="text-2xl md:text-3xl font-bold text-slate-50 mb-4 group-hover:text-accent transition-colors">
+                    {akce.title}
+                  </h2>
+                  <p class="text-slate-200 text-base mb-6 leading-relaxed">
+                    {akce.description}
+                  </p>
+                  {akce.moreUrl && (
+                    <a 
+                      href={akce.moreUrl} 
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-flex items-center text-accent text-sm font-semibold hover:underline w-fit"
+                    >
+                      Více informací →
+                    </a>
+                  )}
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+        {events.length === 0 && (
+          <p class="text-slate-300 text-center py-12">Zatím zde nejsou žádné proběhlé akce.</p>
+        )}
+        <!-- Stránkování – pouze u seznamu akcí -->
+        {total > 0 && totalPages > 1 && (
+          <nav class="mt-12 flex items-center justify-center gap-4" aria-label="Stránkování proběhlých akcí">
+            {currentPage > 1 && (
+              <a 
+                href={currentPage === 2 ? '/probehle-akce/' : `/probehle-akce/${currentPage - 1}/`}
+                class="px-4 py-2 text-slate-200 border border-slate-600 rounded-lg hover:bg-slate-800 hover:text-slate-50 transition-colors"
+              >
+                ← Předchozí
+              </a>
+            )}
+            <span class="text-slate-300 text-sm">
+              Stránka {currentPage} / {totalPages}
+            </span>
+            {currentPage < totalPages && (
+              <a 
+                href={`/probehle-akce/${currentPage + 1}/`}
+                class="px-4 py-2 text-slate-200 border border-slate-600 rounded-lg hover:bg-slate-800 hover:text-slate-50 transition-colors"
+              >
+                Další →
+              </a>
+            )}
+          </nav>
+        )}
+      </div>
+    </section>
+
+    <!-- Vaše podpora má smysl -->
+    <section class="bg-slate-950 pt-8 pb-20">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <SupportCard grayscale={false} />
+      </div>
+    </section>
+
+    <Partners />
+  </main>
+  
+  <Footer />
+</BaseLayout>
