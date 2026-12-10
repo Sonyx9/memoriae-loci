@@ -14,6 +14,8 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = 'https://memoriaeloci.cz'
 BASE = '/kameny-zmizelych/'
 ORG = SITE + '/#organization'
+import hashlib
+VER = {f: hashlib.md5(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), f), 'rb').read()).hexdigest()[:8] for f in ('style.css', 'app.js')}  # cache-busting
 NAME = 'Kameny zmizelých v Liberci'
 PROD = os.environ.get('PRODUCTION') == '1'
 YT_ROZHLAS = '-WHjSK5xux0'
@@ -87,7 +89,7 @@ def page(path, title, desc, body, graph=(), crumbs=None, extra_head='', og_image
 <meta name="theme-color" content="#1a2238">
 <link rel="icon" href="{U('memoriae-loci.svg')}" type="image/svg+xml">
 <link rel="preload" href="{U('fonts/pt-serif-latin-700-normal.woff2')}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{U('style.css')}">
+<link rel="stylesheet" href="{U('style.css')}?v={VER['style.css']}">
 {extra_head}
 <script type="application/ld+json">{ld}</script>
 {snippet('HEAD_SNIPPET')}
@@ -107,7 +109,7 @@ def page(path, title, desc, body, graph=(), crumbs=None, extra_head='', og_image
 {body}
 </main>
 {FOOTER}
-<script src="{U('app.js')}" defer></script>
+<script src="{U('app.js')}?v={VER['app.js']}" defer></script>
 {snippet('BODY_SNIPPET')}
 </body>
 </html>
