@@ -1088,7 +1088,7 @@
    "status": "polozen",
    "announced": [],
    "published": null,
-   "note": "Ester Fischlerová je v seznamu u této adresy i v ulici Na Ladech – ověřujeme, zda jde o jednu osobu."
+   "note": null
   },
   {
    "slug": "udolni",
@@ -1103,14 +1103,9 @@
    "photo_sm": null,
    "videos": [],
    "persons": [],
-   "status": "nejasne",
-   "announced": [
-    "Elise Perlmannová",
-    "Gertrude Erika Perlmannová",
-    "Hans Peter Perlmann"
-   ],
+   "status": "polozen",
    "published": null,
-   "note": "Pokládka byla ohlášena na podzim 2019. Ověřujeme, zda kameny leží."
+   "note": null
   },
   {
    "slug": "vitezna",
@@ -1125,12 +1120,9 @@
    "photo_sm": null,
    "videos": [],
    "persons": [],
-   "status": "nejasne",
-   "announced": [
-    "Wilhelm Schur"
-   ],
+   "status": "polozen",
    "published": null,
-   "note": "Pokládka byla ohlášena na podzim 2019. Ověřujeme, zda kameny leží."
+   "note": null
   },
   {
    "slug": "zakopnicka",

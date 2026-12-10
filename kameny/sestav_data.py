@@ -34,10 +34,10 @@ NEW = [
  dict(slug='u-vody', title='U Vody', addr='U Vody 4 (dům byl zbořen)', page='ulice-u-vody', photo='ulice-u-vody/u vody.jpg', coords=G('U Vody 4'), approx=True,
       names=[('Tila Lieberová', r'Tila Lieberová', 'ulice-u-vody/Tila_Lieberová.JPG', ''), ('Josef Fischler', r'Josef Fischler', 'ulice-u-vody/Josef Fischler.JPG', ''),
              ('Hermann Fischler', r'Hermann Fischler', 'ulice-u-vody/Hermann Fischler.JPG', ''), ('Hana Fischlerová', r'Hana Fischlerová', 'ulice-u-vody/Hana Fischlerová.JPG', '')]),
- dict(slug='udolni', title='Údolní ulice', addr='Údolní 903/7', page='ulice-udolni', photo=None, coords=G('Údolní 903/7'), status='nejasne',
-      names=[], announced=['Elise Perlmannová', 'Gertrude Erika Perlmannová', 'Hans Peter Perlmann']),
- dict(slug='vitezna', title='Vítězná ulice', addr='Vítězná 731/22', page='ulice-vitezna', photo=None, coords=G('Vítězná 731/22'), status='nejasne',
-      names=[], announced=['Wilhelm Schur']),
+ dict(slug='udolni', title='Údolní ulice', addr='Údolní 903/7', page='ulice-udolni', photo=None, coords=G('Údolní 903/7'), status='polozen',
+      names=[], announced=[]  # jména ze soupis.json),
+ dict(slug='vitezna', title='Vítězná ulice', addr='Vítězná 731/22', page='ulice-vitezna', photo=None, coords=G('Vítězná 731/22'), status='polozen',
+      names=[], announced=[]  # jméno ze soupis.json),
  dict(slug='zakopnicka', title='Zákopnická ulice', addr='Zákopnická 360/13', page='ulice-zakopnicka', photo='ulice-zakopnicka/zákopnická.jpg', coords=G('Zákopnická 360/13'),
       names=[('Fritz Taussig', r'Fritz Taussig', 'ulice-zakopnicka/Fritz Taussig.JPG', ''), ('Marie Taussigová', r'Marie Taussigová', 'ulice-zakopnicka/Marie Taussigová.JPG', ''),
              ('Hanna Taussigová', r'Hanna Taussigová', 'ulice-zakopnicka/Hanna Taussigová.JPG', '')]),
@@ -88,8 +88,8 @@ for d in NEW:
                     'announced': d.get('announced', []), 'published': None})
 # poznámky k ověření
 for s in streets:
-    if s['slug'] == 'u-vody': s['note'] = 'Ester Fischlerová je v seznamu u této adresy i v ulici Na Ladech – ověřujeme, zda jde o jednu osobu.'
-    if s['slug'] in ('udolni', 'vitezna'): s['note'] = 'Pokládka byla ohlášena na podzim 2019. Ověřujeme, zda kameny leží.'
+    # u-vody: Ester Fischlerová je podle soupisu Židovské obce Liberec jen na Na Ladech 31
+    # Údolní a Vítězná: Židovská obec Liberec je uvádí v soupisu položených kamenů (k 8/2026), viz soupis.json
 im = Image.open(os.path.join(R, '..', 'public', 'images', 'qr-platba.jpg')).convert('RGB'); im.thumbnail((496, 496)); im.save(os.path.join(R, 'static', 'img', 'qr-platba.webp'), 'WEBP', quality=90)
 json.dump({'v': 2, 'streets': streets}, open(os.path.join(R, 'data.json'), 'w'), ensure_ascii=False, indent=1)
 for s in streets: print(f"{s['slug']:28} {len(s['persons'])} os. foto={'ano' if s['photo'] else 'ne'} kameny={sum(1 for p in s['persons'] if p['image'])} text={sum(len(' '.join(p['text'])) for p in s['persons'])}")

@@ -50,7 +50,7 @@
       pts.forEach(function (p) {
         var html = '<div class="mpop">' + (p.img ? '<img src="' + esc(p.img) + '" alt="">' : '') +
           '<b>' + esc(p.title) + '</b><span>' + esc(p.addr) + ' · ' + esc(p.count) + '</span>' + p.names.map(esc).join(', ') +
-          '<br><a class="btn btn--y" href="' + esc(p.href) + '">Číst příběhy</a></div>';
+          '<br><a class="btn btn--y" href="' + esc(p.href) + '">' + esc(p.btn || 'Číst příběhy') + '</a></div>';
         L.marker([p.lat, p.lng], { icon: icon, title: p.title, alt: p.title, keyboard: true }).addTo(m).bindPopup(html, { maxWidth: 264 });
         b.push([p.lat, p.lng]);
       });

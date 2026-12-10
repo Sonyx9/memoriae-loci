@@ -172,6 +172,12 @@ def build(out):
     people = [(p, s) for s in streets for p in s['persons']]
     announced = [(n, s) for s in streets for n in s.get('announced', [])]
     n_people = len(people); n_places = sum(1 for s in streets if s['persons'])
+    SP = json.load(open(os.path.join(ROOT, 'soupis.json'), encoding='utf-8'))['places']
+    extras = [x for x in SP if not x['existing']]
+    ext = {x['slug']: x for x in SP if x['existing']}
+    n_all = n_people + sum(len(x['persons']) for x in SP)
+    n_allp = len(streets) + len(extras)
+    def enames(s): return [q['name'] for q in ext.get(s['slug'], {}).get('persons', [])]
     T, PT = TR['transporty'], TR['osoby']
 
     os.makedirs(out, exist_ok=True)
@@ -188,26 +194,63 @@ def build(out):
             groups = {}
             for p in s['persons']:
                 groups.setdefault(tuple(p['coords']), []).append(p['name'])
-            if not s['persons'] and s.get('coords'):
-                groups[tuple(s['coords'])] = s.get('announced', [])
+            if enames(s) and s.get('coords'):
+                groups.setdefault(tuple(s['coords']), []).extend(enames(s))
             for c, names in groups.items():
                 pts.append({'lat': c[0], 'lng': c[1], 'title': s['title'], 'addr': s['addr'], 'names': names,
                             'href': U(s['slug'] + '/'), 'img': U(s['photo']['src']) if s.get('photo') else '',
-                            'count': osob(len(names)) if s['persons'] else 'pokládka ohlášena'})
+                            'count': kamenu(len(names)), 'btn': 'Číst příběhy' if s['persons'] else 'Zobrazit místo'})
         return pts
+
+    def extra_points():
+        return [{'lat': x['coords'][0], 'lng': x['coords'][1], 'title': x['addr'], 'addr': 'položeno ' + ', '.join(x['years']) if x['years'] else 'Liberec',
+                 'names': [q['name'] for q in x['persons']], 'href': U('mista/') + '#m-' + x['slug'], 'img': '',
+                 'count': kamenu(len(x['persons'])), 'btn': 'Zobrazit kameny'} for x in extras if x.get('coords')]
+
+    SRCL = [('kehila-liberec', 'Židovská obec Liberec'), ('visitliberec', 'Visit Liberec (město Liberec)'), ('cs.wikipedia', 'Wikipedie'),
+            ('de.wikipedia', 'Wikipedie (německá)'), ('vets.cz', 'Spolek pro VPM'), ('rozhlas.cz', 'Český rozhlas'), ('kraj-lbc', 'Liberecký kraj'),
+            ('liberec.cz', 'Město Liberec'), ('stolpersteinecz', 'Stolpersteine CZ')]
+    KEH = 'https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx'
+    VL = 'https://www.visitliberec.eu/turisticke-cile/socharske-objekty/?view=min&cat=zajimavosti_a_cile&detail=23528'
+    def srcs_of(x):
+        out = []
+        for q in x['persons']:
+            for u_ in ([KEH] if q['year'] != '2026' else []) + q['sources'] + [VL]:
+                if u_ not in out: out.append(u_)
+        lab = lambda u_: next((l for k, l in SRCL if k in u_), u_.split('/')[2])
+        seen, res = set(), []
+        for u_ in out:
+            if lab(u_) in seen: continue
+            seen.add(lab(u_)); res.append(f'<a href="{e(u_)}" rel="noopener">{e(lab(u_))}</a>')
+        return ', '.join(res)
+
+    def stones_ul(x):
+        li = ''
+        for q in x['persons']:
+            meta = (f' · položen {q["year"]}' if q['year'] else '')
+            foto = f' · <a href="{e(q["photo"])}" rel="noopener">foto kamene</a>' if q.get('photo') else ''
+            txt = f'<span class="mini__txt">{e(q["text"])}</span>' if q.get('text') else ''
+            li += f'<li data-item data-text="{e(norm(q["name"] + " " + x["addr"]))}"><b>{e(q["name"])}</b><span class="mini__meta">{meta}{foto}</span>{txt}</li>'
+        return f'<ul class="mini__list">{li}</ul><p class="mini__src">Zdroje: {srcs_of(x)}</p>'
+
+    def mini(x):
+        yrs = ', '.join(x['years'])
+        return (f'<article class="mini" id="m-{x["slug"]}" data-item data-text="{e(norm(x["addr"] + " " + " ".join(q["name"] for q in x["persons"])))}">'
+                f'<p class="card__tag">{kamenu(len(x["persons"]))}{" · položeno " + yrs if yrs else ""} · příběh připravujeme</p><h3>{e(x["addr"])}</h3>{stones_ul(x)}</article>')
 
     def mapbox(pts, h, cls=''):
         return f'<div class="map {cls}" style="height:{h}px" data-points="{e(json.dumps(pts, ensure_ascii=False))}" role="region" aria-label="Mapa Kamenů zmizelých v Liberci"></div>'
 
     def card(s):
-        names = ', '.join(p['name'] for p in s['persons']) or ', '.join(s.get('announced', []))
-        cnt = osob(len(s['persons'])) if s['persons'] else 'pokládka ohlášena'
+        nl = [p['name'] for p in s['persons']] + enames(s)
+        names = ', '.join(nl)
+        cnt = kamenu(len(nl)) + ('' if s['persons'] else ' · příběh připravujeme')
         ph = s.get('photo_sm') or s.get('photo')
         pic = img_tag(ph, f'Kameny zmizelých – {s["title"]}, Liberec', 'card__img') if ph else '<div class="card__img card__img--none">Fotografie zatím chybí</div>'
         return (f'<article class="card" data-item data-text="{e(norm(s["title"] + " " + s["addr"] + " " + names))}">{pic}'
                 f'<p class="card__tag">{cnt}</p><h3><a href="{U(s["slug"] + "/")}">{e(s["title"])}</a></h3>'
                 f'<p class="card__addr">{e(s["addr"])}</p><p class="card__names">{e(names)}</p>'
-                f'<a class="btn btn--y btn--sm" href="{U(s["slug"] + "/")}" aria-label="Číst příběhy – {e(s["title"])}">Číst příběhy</a></article>')
+                f'<a class="btn btn--y btn--sm" href="{U(s["slug"] + "/")}" aria-label="{"Číst příběhy" if s["persons"] else "Zobrazit místo"} – {e(s["title"])}">{"Číst příběhy" if s["persons"] else "Zobrazit místo"}</a></article>')
 
     def place_node(s):
         n = {'@type': 'LandmarksOrHistoricalBuildings', '@id': A(s['slug'] + '/') + '#misto', 'name': f'Kameny zmizelých – {s["addr"]}, Liberec',
@@ -220,10 +263,10 @@ def build(out):
 
     # ------------------------------------------------------------------ úvod
     feat = [s for s in streets if s['persons']][:9]
-    hero_pts = pin_points(streets)
+    hero_pts = pin_points(streets) + extra_points()
     home = f'''<section class="hero"><div class="wrap hero__in">
 <div><p class="kicker">Stolpersteine · paměť míst</p><h1>Kameny zmizelých v Liberci</h1>
-<p class="lead">Stolpersteine, pro které se vžil český název Kameny zmizelých, se dají doslova přeložit jako „kameny, o které je třeba klopýtnout“. V Liberci (německy Reichenberg) jich leží několik desítek – už v listopadu 2021 jich bylo 52. Na webu postupně zveřejňujeme jejich příběhy, zatím {n_people} jmen na {n_places} místech.</p>
+<p class="lead">Stolpersteine, pro které se vžil český název Kameny zmizelých, se dají doslova přeložit jako „kameny, o které je třeba klopýtnout“. V Liberci (německy Reichenberg) jich podle Židovské obce Liberec leželo k srpnu 2026 už 88 a v roce 2026 přibyly další. Kameny pokládá Židovská obec Liberec, Katedra historie TUL a další partneři – my je mapujeme a soupis všech míst držíme na jednom místě.</p>
 <a class="btn" href="{U('mista/')}">Kde kameny najdete</a>
 <span class="rule" aria-hidden="true"></span>
 <p class="small">Malé mosazné desky v chodníku před domy, kde oběti nacismu naposledy svobodně žily.</p>
@@ -233,8 +276,8 @@ def build(out):
 <section class="dark"><img class="dark__bg" src="{U(streets[[s["slug"] for s in streets].index("bendlova-ulice")]["photo"]["src"])}" alt="" aria-hidden="true" loading="lazy">
 <div class="wrap dark__in"><div class="dark__box" aria-hidden="true"></div>
 <div class="dark__txt"><p class="kicker kicker--light">Paměť míst</p><h2>Jména, která nezmizí</h2>
-<ul class="checks"><li>{n_people} zveřejněných příběhů obětí nacistického pronásledování</li><li>{n_places} míst v ulicích Liberce, další doplňujeme</li><li>Fotografie každého kamene a jeho poloha na mapě</li><li>Životní data, transporty a osudy rodin</li></ul>
-<a class="btn btn--y" href="#ulice">Příběhy podle ulic</a></div></div></section>
+<ul class="checks"><li>Mapujeme všech {n_allp} míst v ulicích Liberce, další doplňujeme</li><li>{n_all} jmen v rejstříku, u {n_people} z nich už s životním příběhem</li><li>Poloha každého místa na mapě, fotografie kamenů a zdroje</li><li>Životní data, transporty a osudy rodin</li></ul>
+<a class="btn btn--y" href="{U('mista/')}">Mapa všech míst</a></div></div></section>
 <section class="sec" id="ulice"><div class="wrap"><h2 class="sec__t">Příběhy podle ulic</h2>
 <div class="grid">{''.join(card(s) for s in feat)}</div>
 <p class="center"><a class="btn" href="{U('mista/')}">Zobrazit všechna místa</a></p></div></section>
@@ -248,14 +291,23 @@ def build(out):
         og_image=streets[0]['photo']['src'] if streets[0].get('photo') else None)
 
     # ------------------------------------------------------------------ místa
-    mista = hub_head('mista/', 'Stolpersteine v Liberci', 'Místa a příběhy', f'Na mapě najdete, kde kameny leží, a u každého místa si přečtete příběhy lidí, které připomínají. Zatím zveřejňujeme {n_people} jmen na {n_places} místech; seznam průběžně doplňujeme o další pokládky.',
-                     'Např. Steiner nebo Bendlova', 'Hledat jméno nebo ulici', f'{len(streets)} míst, {n_people} jmen', 'Místa a příběhy')
+    mista = hub_head('mista/', 'Stolpersteine v Liberci', 'Místa a příběhy', f'Na mapě najdete všechna místa v Liberci, kde Kameny zmizelých leží. U {n_places} z nich si přečtete příběhy lidí, které připomínají; u ostatních uvádíme jména, rok pokládky a zdroje a příběhy postupně doplňujeme.',
+                     'Např. Steiner nebo Bendlova', 'Hledat jméno nebo ulici', f'{n_allp} míst, {n_all} jmen', 'Místa a příběhy')
     mista += f'''<section class="sec sec--tight"><div class="wrap">{mapbox(hero_pts, 520)}<p class="caption">Klikněte na špendlík – otevře se karta místa s fotografií a odkazem na příběhy.</p>
-<div class="grid grid--list" data-list>{''.join(card(s) for s in streets)}</div></div></section>{SUPPORT}'''
+<h2 class="sec__t" id="pribehy">Místa s příběhy</h2>
+<div class="grid grid--list" data-list>{''.join(card(s) for s in streets)}</div>
+<h2 class="sec__t" id="dalsi-mista">Další místa s Kameny zmizelých</h2>
+<p class="sec__lead">Příběhy lidí z těchto míst připravujeme. Jména a adresy uvádíme podle soupisu Židovské obce Liberec (88 kamenů k srpnu 2026) a přehledu města Liberec, který uvádí i rok pokládky; pokládky z roku 2026 zatím jen podle přehledu města.</p>
+<div class="minis" data-list>{''.join(mini(x) for x in extras)}</div></div></section>{SUPPORT}'''
     pages['mista/'] = page('mista/', 'Mapa Kamenů zmizelých v Liberci – místa a příběhy',
         'Mapa míst v Liberci, kde leží Kameny zmizelých (Stolpersteine): adresy, fotografie kamenů a jména obětí nacismu.',
         mista, [{'@type': 'CollectionPage', '@id': A('mista/') + '#page', 'url': A('mista/'), 'name': 'Místa a příběhy', 'isPartOf': {'@id': A() + '#web'}, 'inLanguage': 'cs',
-                 'mainEntity': {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'item': place_node(s)} for i, s in enumerate(streets)]}}],
+                 'mainEntity': {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'item': place_node(s)} for i, s in enumerate(streets)]
+                    + [{'@type': 'ListItem', 'position': len(streets) + i + 1, 'item': {'@type': 'LandmarksOrHistoricalBuildings', '@id': A('mista/') + '#m-' + x['slug'],
+                        'name': f'Kameny zmizelých – {x["addr"]}, Liberec', 'url': A('mista/') + '#m-' + x['slug'],
+                        'address': {'@type': 'PostalAddress', 'streetAddress': x['addr'], 'addressLocality': 'Liberec', 'addressCountry': 'CZ'},
+                        **({'geo': {'@type': 'GeoCoordinates', 'latitude': x['coords'][0], 'longitude': x['coords'][1]}} if x.get('coords') and not x.get('approx') else {})}}
+                       for i, x in enumerate(extras)]}}],
         crumbs=[('Místa a příběhy', A('mista/'))])
 
     # ------------------------------------------------------------------ detail místa
@@ -274,17 +326,18 @@ def build(out):
                           f'<p><a class="btn btn--y btn--sm" href="{maps}" rel="noopener">Podívat se v mapách</a></p></div></div></section>')
             persons_ld.append({'@type': 'Person', '@id': A(path) + '#' + p['id'], 'name': p['name'], 'url': A(path) + '#' + p['id'],
                                **({'image': SITE + U(p['image']['src'])} if p.get('image') else {})})
-        if not s['persons']:
-            blocks.append(f'<section class="osoba"><h2>Ohlášená pokládka</h2><p>Na této adrese byla ohlášena pokládka Kamenů zmizelých pro: {e(", ".join(s.get("announced", [])))}.</p></section>')
+        if s['slug'] in ext:
+            x = ext[s['slug']]
+            h = 'Další kameny na této adrese' if s['persons'] else 'Kameny na této adrese'
+            blocks.append(f'<section class="osoba mini mini--in" id="dalsi"><h2>{h}</h2><p>Příběhy připravujeme. Jména a údaje z kamenů uvádíme podle dostupných soupisů.</p>{stones_ul(x)}</section>')
         note = f'<p class="note">{e(s["note"])}</p>' if s.get('note') else ''
         vids = ''.join(video(v['id'], v.get('title') or s['title']) for v in s.get('videos', []))
         side = ''.join(f'<li><a href="{U(x["slug"] + "/")}"{AC if x is s else ""}>{e(x["title"])}</a></li>' for x in streets)
-        names = [p['name'] for p in s['persons']]
+        names = [p['name'] for p in s['persons']] + enames(s)
         fam = []
         for sn in sorted(set(surname(n) for n in names), key=lambda x: (x.endswith('ová'), x)):
             if not any(norm(sn)[:4] == norm(f)[:4] for f in fam): fam.append(sn)
-        facts = [('Adresa', s['addr'] + ', Liberec'), ('Počet kamenů', kamenu(len(names)) if names else 'pokládka ohlášena'),
-                 ('Připomínaní lidé', ', '.join(names) or ', '.join(s.get('announced', [])))]
+        facts = [('Adresa', s['addr'] + ', Liberec'), ('Počet kamenů', kamenu(len(names))), ('Připomínaní lidé', ', '.join(names))]
         dates = sorted(set(T[c][0] for n in names for c in PT.get(n, [])), key=lambda d: (d.split('. ')[2], int(d.split('. ')[1]), int(d.split('.')[0])))
         if dates: facts.append(('Deportace', f'{dates[0]} – {dates[-1]}' if len(dates) > 1 else dates[0]))
         fbox = '<dl class="facts">' + ''.join(f'<div><dt>{k}</dt><dd>{e(v)}</dd></div>' for k, v in facts) + '</dl>'
@@ -301,7 +354,7 @@ def build(out):
 {SUPPORT}'''
         title = (f'{s["title"]} – Kameny zmizelých v Liberci: {", ".join(fam)}' if fam else f'{s["title"]} – Kameny zmizelých v Liberci')
         desc = (f'Kameny zmizelých na adrese {s["addr"]} v Liberci připomínají {", ".join(names)}. Životní příběhy, transporty, fotografie kamenů a mapa.'
-                if names else f'Ohlášená pokládka Kamenů zmizelých na adrese {s["addr"]} v Liberci.')
+                if s['persons'] else f'Kameny zmizelých na adrese {s["addr"]} v Liberci připomínají {", ".join(names)}. Údaje z kamenů, zdroje a mapa.')
         art = {'@type': 'Article', '@id': A(path) + '#article', 'headline': f'Kameny zmizelých – {s["addr"]}, Liberec', 'inLanguage': 'cs',
                'mainEntityOfPage': A(path), 'publisher': {'@id': ORG}, 'about': persons_ld or [{'@type': 'Thing', 'name': 'Stolpersteine'}],
                'contentLocation': place_node(s), 'isPartOf': {'@id': A() + '#web'}}
@@ -311,22 +364,23 @@ def build(out):
                            crumbs=[('Místa a příběhy', A('mista/')), (s['title'], A(path))], og_image=s['photo']['src'] if s.get('photo') else None)
 
     # ------------------------------------------------------------------ jména
-    allp = [(p['name'], s, p['id']) for p, s in people] + [(n, s, None) for n, s in announced]
+    allp = [(p['name'], s['addr'], U(s['slug'] + '/') + '#' + p['id'], s, p['id']) for p, s in people]
+    allp += [(q['name'], x['addr'] + (' · ' + q['year'] if q['year'] else ''), (U(x['slug'] + '/') + '#dalsi') if x['existing'] else (U('mista/') + '#m-' + x['slug']), None, None) for x in SP for q in x['persons']]
     allp.sort(key=lambda x: (norm(surname(x[0])), norm(x[0])))
     groups = {}
-    for n, s, pid in allp: groups.setdefault(norm(surname(n))[0].upper(), []).append((n, s, pid))
+    for it in allp: groups.setdefault(norm(surname(it[0]))[0].upper(), []).append(it)
     letters = ''.join(f'<a href="#pismeno-{k}">{k}</a>' for k in groups)
     gh = ''
     for k, items in groups.items():
-        li = ''.join(f'<li data-item data-text="{e(norm(n + " " + s["title"] + " " + s["addr"]))}"><a href="{U(s["slug"] + "/")}{"#" + pid if pid else ""}">{e(surname(n))} {e(" ".join(n.split()[:-1]))}</a><span>{e(s["addr"])}{"" if pid else " · pokládka ohlášena"}</span></li>' for n, s, pid in items)
+        li = ''.join(f'<li data-item data-text="{e(norm(n + " " + ad))}"><a href="{h}">{e(surname(n))} {e(" ".join(n.split()[:-1]))}</a><span>{e(ad)}{"" if pid else " · příběh připravujeme"}</span></li>' for n, ad, h, s, pid in items)
         gh += f'<section class="letter" id="pismeno-{k}" data-group><h2>{k}</h2><ul>{li}</ul></section>'
-    jm = hub_head('jmena/', 'Rejstřík jmen', 'Jména A–Z', f'Lidé, které v Liberci připomínají Kameny zmizelých, abecedně podle příjmení. U každého jména najdete místo, kde leží jeho kámen.',
+    jm = hub_head('jmena/', 'Rejstřík jmen', 'Jména A–Z', f'Všichni lidé, které v Liberci připomínají Kameny zmizelých, abecedně podle příjmení. U každého jména najdete místo, kde leží jeho kámen, a u části z nich i životní příběh.',
                   'Např. Steiner, Rosenbach nebo Husova', 'Hledat jméno nebo ulici', f'{len(allp)} jmen', 'Jména A–Z')
     jm += f'<section class="sec sec--tight"><div class="wrap"><nav class="letters" aria-label="Písmena">{letters}</nav><div class="letters__grid" data-list>{gh}</div></div></section>{SUPPORT}'
     pages['jmena/'] = page('jmena/', 'Jména obětí na Kamenech zmizelých v Liberci (A–Z)',
         'Rejstřík jmen obětí nacismu, které v Liberci připomínají Kameny zmizelých (Stolpersteine). Abecedně, s adresou kamene a odkazem na příběh.',
         jm, [{'@type': 'CollectionPage', '@id': A('jmena/') + '#page', 'url': A('jmena/'), 'name': 'Jména A–Z', 'isPartOf': {'@id': A() + '#web'}, 'inLanguage': 'cs',
-              'mainEntity': {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'item': {'@type': 'Person', '@id': A(s['slug'] + '/') + '#' + pid, 'name': n, 'url': A(s['slug'] + '/') + '#' + pid}} for i, (n, s, pid) in enumerate(x for x in allp if x[2])]}}],
+              'mainEntity': {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'item': {'@type': 'Person', '@id': A(s['slug'] + '/') + '#' + pid, 'name': n, 'url': A(s['slug'] + '/') + '#' + pid}} for i, (n, ad, h, s, pid) in enumerate(x for x in allp if x[4])]}}],
         crumbs=[('Jména A–Z', A('jmena/'))])
 
     # ------------------------------------------------------------------ transporty
@@ -353,8 +407,9 @@ def build(out):
     # ------------------------------------------------------------------ o stolpersteinech
     FAQ = [
         ('Co jsou Kameny zmizelých?', 'Kameny zmizelých (německy Stolpersteine) jsou betonové kostky o velikosti 10 × 10 cm s mosaznou deskou se jménem a životními daty oběti nacistického pronásledování. Pokládají se do chodníku před dům, kde člověk naposledy svobodně žil.'),
+        ('Kdo kameny v Liberci pokládá?', 'Kameny v Liberci pokládá především Židovská obec Liberec, některé ve spolupráci s Katedrou historie Technické univerzity v Liberci a dalšími partnery. Memoriae Loci kameny mapuje, sbírá příběhy lidí, které připomínají, a soupis všech míst drží na jednom místě.'),
         ('Kdo je autorem projektu?', 'Německý umělec Gunter Demnig. První Stolperstein položil před radnici v Kolíně nad Rýnem v prosinci 1992.'),
-        ('Kde najdu Kameny zmizelých v Liberci?', f'V Liberci leží několik desítek kamenů – podle Českého rozhlasu jich bylo v listopadu 2021 celkem 52 a v listopadu 2022 přibyla další jména. Na webu zatím zveřejňujeme {n_places} míst s {n_people} jmény, všechna jsou na mapě v sekci Místa a příběhy; další doplňujeme.'),
+        ('Kde najdu Kameny zmizelých v Liberci?', f'Podle Židovské obce Liberec leželo v Liberci k srpnu 2026 celkem 88 kamenů a v roce 2026 přibyly další. Všechna místa, která evidujeme (nyní {n_allp} míst a {n_all} jmen), najdete na mapě v sekci Místa a příběhy.'),
         ('Koho kameny připomínají?', 'Většina Stolpersteine připomíná židovské oběti holocaustu. Jsou ale i kameny pro Sinti a Romy, homosexuály, tělesně nebo mentálně postižené, svědky Jehovovy, politické odpůrce a členy odboje.'),
     ]
     faq_html = ''.join(f'<details class="faq"><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in FAQ)
@@ -414,7 +469,7 @@ def build(out):
     if PROD:
         urls = ''.join(f'<url><loc>{A(p)}</loc></url>' for p in pages)
         open(os.path.join(out, 'sitemap.xml'), 'w').write(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>')
-    print(f'{len(pages)} stránek, {len(red)} přesměrování, {n_people} osob na {n_places} místech -> {out} ({"ostrý" if PROD else "noindex"})')
+    print(f'{len(pages)} stránek, {len(red)} přesměrování, {n_people} příběhů, {n_all} jmen na {n_allp} místech -> {out} ({"ostrý" if PROD else "noindex"})')
 
 
 if __name__ == '__main__':

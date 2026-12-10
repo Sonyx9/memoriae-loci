@@ -1,0 +1,948 @@
+{
+ "zdroj": "Soupis Hermes 2026-12-10, ověřeno proti kehila-liberec.cz (88 kamenů k 8/2026) a Visit Liberec",
+ "places": [
+  {
+   "slug": "1-maje",
+   "addr": "1. máje 79/18",
+   "existing": true,
+   "persons": [
+    {
+     "name": "Rudolf Kraus",
+     "year": "2023",
+     "text": "ZDE ŽIL Dr. RUDOLF KRAUS NAR. 1881 DEPORTOVÁN 1941 ZAVRAŽDĚN V LODŽI",
+     "photo": null,
+     "sources": [
+      "https://cs.wikipedia.org/wiki/Seznam_kamen%C5%AF_zmizel%C3%BDch_v_Libereck%C3%A9m_kraji#Liberec"
+     ],
+     "only_city": false
+    },
+    {
+     "name": "Gertruda Kraus",
+     "year": "2023",
+     "text": "ZDE ŽILA GERTRUDA KRAUS NAR. 1886 DEPORTOVÁNA 1941 ZAVRAŽDĚNA V LODŽI",
+     "photo": null,
+     "sources": [
+      "https://cs.wikipedia.org/wiki/Seznam_kamen%C5%AF_zmizel%C3%BDch_v_Libereck%C3%A9m_kraji#Liberec"
+     ],
+     "only_city": false
+    },
+    {
+     "name": "Walther Kraus",
+     "year": "2023",
+     "text": "ZDE ŽIL Dr. WALTER KRAUS NAR. 1914 DEPORTOVÁN ZAVRAŽDĚN V LODŽI",
+     "photo": null,
+     "sources": [
+      "https://cs.wikipedia.org/wiki/Seznam_kamen%C5%AF_zmizel%C3%BDch_v_Libereck%C3%A9m_kraji#Liberec"
+     ],
+     "only_city": false
+    },
+    {
+     "name": "Erna Kraus",
+     "year": "2023",
+     "text": "ZDE ŽILA ERNA KRAUS NAR. 1919 DEPORTOVÁNA ZAVRAŽDĚNA V LODŽI",
+     "photo": null,
+     "sources": [
+      "https://cs.wikipedia.org/wiki/Seznam_kamen%C5%AF_zmizel%C3%BDch_v_Libereck%C3%A9m_kraji#Liberec"
+     ],
+     "only_city": false
+    }
+   ],
+   "years": [
+    "2023"
+   ],
+   "title": "1. máje"
+  },
+  {
+   "slug": "bozeny-nemcove-22",
+   "addr": "Boženy Němcové 22",
+   "existing": false,
+   "persons": [
+    {
+     "name": "Kurt Pollak",
+     "year": "2026",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": true
+    },
+    {
+     "name": "Eva Pollak",
+     "year": "2026",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": true
+    },
+    {
+     "name": "Elisabeth Pollak",
+     "year": "2026",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": true
+    }
+   ],
+   "coords": [
+    50.7669604,
+    15.0594689
+   ],
+   "years": [
+    "2026"
+   ],
+   "title": "Boženy Němcové"
+  },
+  {
+   "slug": "dobrovskeho-423-10",
+   "addr": "Dobrovského 423/10",
+   "existing": false,
+   "persons": [
+    {
+     "name": "Otto Straschnov",
+     "year": "2023",
+     "text": "ZDE ŽIL OTTO STRASCHNOV NAR. 1880 DEPORTOVÁN 1945 OSVOBOZEN V TEREZÍNĚ",
+     "photo": null,
+     "sources": [
+      "https://cs.wikipedia.org/wiki/Seznam_kamen%C5%AF_zmizel%C3%BDch_v_Libereck%C3%A9m_kraji#Liberec"
+     ],
+     "only_city": false
+    }
+   ],
+   "coords": [
+    50.7720299,
+    15.0462113
+   ],
+   "years": [
+    "2023"
+   ],
+   "title": "Dobrovského"
+  },
+  {
+   "slug": "frydlantska-8",
+   "addr": "Frýdlantská 8",
+   "existing": false,
+   "persons": [
+    {
+     "name": "Friedrich Reich",
+     "year": "2025",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": false
+    },
+    {
+     "name": "Anna Reich",
+     "year": "2025",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": false
+    }
+   ],
+   "coords": [
+    50.7703683,
+    15.0574463
+   ],
+   "years": [
+    "2025"
+   ],
+   "title": "Frýdlantská"
+  },
+  {
+   "slug": "husova-87",
+   "addr": "Husova 87",
+   "existing": false,
+   "persons": [
+    {
+     "name": "Julius Hersch",
+     "year": "2024",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": false
+    }
+   ],
+   "coords": [
+    50.7728561,
+    15.0788061
+   ],
+   "years": [
+    "2024"
+   ],
+   "title": "Husova"
+  },
+  {
+   "slug": "janackova-846-12",
+   "addr": "Janáčkova 846/12",
+   "existing": false,
+   "persons": [
+    {
+     "name": "Artur Neustadtel",
+     "year": "2023",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": false
+    }
+   ],
+   "coords": [
+    50.7796729,
+    15.0736478
+   ],
+   "years": [
+    "2023"
+   ],
+   "title": "Janáčkova"
+  },
+  {
+   "slug": "masarykova-18",
+   "addr": "Masarykova 18",
+   "existing": false,
+   "persons": [
+    {
+     "name": "Gustav Glaessner",
+     "year": "2021",
+     "text": null,
+     "photo": "https://commons.wikimedia.org/wiki/File:Stolperstein_f%C3%BCr_Gustav_Glaessner_(Liberec).jpg",
+     "sources": [
+      "https://liberec.rozhlas.cz/obrazem-v-liberci-pribyly-dalsi-kameny-zmizelych-stolpersteine-maji-pripominat-8612353"
+     ],
+     "only_city": false
+    },
+    {
+     "name": "Marianne Glaessner",
+     "year": "2021",
+     "text": null,
+     "photo": "https://commons.wikimedia.org/wiki/File:Marianne_Glaessner.jpg",
+     "sources": [
+      "https://liberec.rozhlas.cz/obrazem-v-liberci-pribyly-dalsi-kameny-zmizelych-stolpersteine-maji-pripominat-8612353"
+     ],
+     "only_city": false
+    },
+    {
+     "name": "Wolfgang Glaessner",
+     "year": "2022",
+     "text": null,
+     "photo": "https://commons.wikimedia.org/wiki/File:Stolperstein_f%C3%BCr_Wolfgang_Glaessner.jpg",
+     "sources": [
+      "https://www.kraj-lbc.cz/aktuality/v-liberci-pribydou-dalsi-kameny-zmizelych-n551679.htm"
+     ],
+     "only_city": false
+    },
+    {
+     "name": "Herbert Glaessner",
+     "year": "2022",
+     "text": null,
+     "photo": "https://commons.wikimedia.org/wiki/File:Stolperstein_f%C3%BCr_Herbert_Glassner_(Liberec).jpg",
+     "sources": [
+      "https://www.kraj-lbc.cz/aktuality/v-liberci-pribydou-dalsi-kameny-zmizelych-n551679.htm"
+     ],
+     "only_city": false
+    }
+   ],
+   "coords": [
+    50.7741995,
+    15.0691707
+   ],
+   "years": [
+    "2021",
+    "2022"
+   ],
+   "title": "Masarykova"
+  },
+  {
+   "slug": "moskevska-50-22",
+   "addr": "Moskevská 50/22",
+   "existing": false,
+   "persons": [
+    {
+     "name": "Jan Edelstein",
+     "year": "2025",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": false
+    }
+   ],
+   "coords": [
+    50.767255,
+    15.0577638
+   ],
+   "years": [
+    "2025"
+   ],
+   "title": "Moskevská"
+  },
+  {
+   "slug": "na-okruhu-1185-35",
+   "addr": "Na Okruhu 1185/35",
+   "existing": false,
+   "persons": [
+    {
+     "name": "Maximilián Nettl",
+     "year": "2021",
+     "text": "ZDE ŽIL MAXIMILIAN NETTL NAR. 1870 DEPORTOVÁN 1942 ZAVRAŽDĚN V TREBLINCE",
+     "photo": "https://commons.wikimedia.org/wiki/File:Stolperstein_Maximilian_Nettl_(Liberec).jpg",
+     "sources": [
+      "https://liberec.rozhlas.cz/obrazem-v-liberci-pribyly-dalsi-kameny-zmizelych-stolpersteine-maji-pripominat-8612353"
+     ],
+     "only_city": false
+    },
+    {
+     "name": "Olga Nettlová",
+     "year": "2021",
+     "text": "ZDE ŽILA OLGA NETTLOVÁ NAR. 1873 DEPORTOVÁN 1942 ZAVRAŽDĚNA V TREBLINCE",
+     "photo": "https://commons.wikimedia.org/wiki/File:Stolperstein_Olga_Nettlova_(Liberec).jpg",
+     "sources": [
+      "https://liberec.rozhlas.cz/obrazem-v-liberci-pribyly-dalsi-kameny-zmizelych-stolpersteine-maji-pripominat-8612353"
+     ],
+     "only_city": false
+    }
+   ],
+   "coords": [
+    50.781111,
+    15.067778
+   ],
+   "years": [
+    "2021"
+   ],
+   "title": "Na Okruhu"
+  },
+  {
+   "slug": "nachodska-7",
+   "addr": "Náchodská 7",
+   "existing": false,
+   "persons": [
+    {
+     "name": "Siegfried Lissau",
+     "year": "2025",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": false
+    },
+    {
+     "name": "Berta Lissau",
+     "year": "2025",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": false
+    },
+    {
+     "name": "Inge Ruth Lissau",
+     "year": "2025",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": false
+    },
+    {
+     "name": "Marianne Lissau",
+     "year": "2025",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": false
+    }
+   ],
+   "coords": [
+    50.7634074,
+    15.0544367
+   ],
+   "approx": true,
+   "years": [
+    "2025"
+   ],
+   "title": "Náchodská"
+  },
+  {
+   "slug": "nam-dr-e-benese",
+   "addr": "nám. Dr. E. Beneše",
+   "existing": false,
+   "persons": [
+    {
+     "name": "Franz Bernhardt",
+     "year": null,
+     "text": null,
+     "photo": "https://commons.wikimedia.org/wiki/File:Stolperstein_f%C3%BCr_Franz_Bernhardt_(Liberec).jpg",
+     "sources": [
+      "https://www.vets.cz/vpm/44210-kameny-zmizelych-bernhardtovi-a-walter-schnurmacher/"
+     ],
+     "only_city": false
+    },
+    {
+     "name": "Adolf Bernhardt",
+     "year": null,
+     "text": null,
+     "photo": "https://commons.wikimedia.org/wiki/File:Stolperstein_f%C3%BCr_Adolf_Bernhardt_(Liberec).jpg",
+     "sources": [
+      "https://www.vets.cz/vpm/44210-kameny-zmizelych-bernhardtovi-a-walter-schnurmacher/"
+     ],
+     "only_city": false
+    }
+   ],
+   "coords": [
+    50.7690714,
+    15.0581964
+   ],
+   "approx": true,
+   "years": [],
+   "title": "nám. Dr. E. Beneše"
+  },
+  {
+   "slug": "nam-dr-e-benese-23",
+   "addr": "nám. Dr. E. Beneše 23",
+   "existing": false,
+   "persons": [
+    {
+     "name": "Anselm Freiberg",
+     "year": "2022",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.vets.cz/vpm/47553-kameny-zmizelych-otto-weiss-a-anselm-freiberg/"
+     ],
+     "only_city": false
+    },
+    {
+     "name": "Otto Weiss",
+     "year": "2022",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.vets.cz/vpm/47553-kameny-zmizelych-otto-weiss-a-anselm-freiberg/"
+     ],
+     "only_city": false
+    }
+   ],
+   "coords": [
+    50.7708637,
+    15.0594084
+   ],
+   "approx": true,
+   "years": [
+    "2022"
+   ],
+   "title": "nám. Dr. E. Beneše"
+  },
+  {
+   "slug": "palachova-5",
+   "addr": "Palachova 5",
+   "existing": false,
+   "persons": [
+    {
+     "name": "Stephanie Tarjan-Schütz",
+     "year": "2024",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": false
+    },
+    {
+     "name": "Walter Schütz",
+     "year": "2024",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": false
+    },
+    {
+     "name": "Gertrude Kaiser",
+     "year": "2024",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": false
+    },
+    {
+     "name": "Hugo Kaiser-Mandelbaum",
+     "year": "2024",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": false
+    }
+   ],
+   "coords": [
+    50.7694884,
+    15.0607669
+   ],
+   "years": [
+    "2024"
+   ],
+   "title": "Palachova"
+  },
+  {
+   "slug": "pekarkova-3",
+   "addr": "Pekárkova 3",
+   "existing": false,
+   "persons": [
+    {
+     "name": "Rudolf Freudenfeld",
+     "year": "2024",
+     "text": null,
+     "photo": "https://commons.wikimedia.org/wiki/File:Stolperstein_f%C3%BCr_Rudolf_Freudenfeld.jpg",
+     "sources": [
+      "https://stolpersteinecz.cz/rudolf-freudenfeld/"
+     ],
+     "only_city": false
+    }
+   ],
+   "coords": [
+    50.7735308,
+    15.0836656
+   ],
+   "years": [
+    "2024"
+   ],
+   "title": "Pekárkova"
+  },
+  {
+   "slug": "prazska-136-12",
+   "addr": "Pražská 136/12",
+   "existing": false,
+   "persons": [
+    {
+     "name": "Richard Rosen",
+     "year": "2026",
+     "text": null,
+     "photo": "https://commons.wikimedia.org/wiki/File:Pra%C5%BEsk%C3%A1_ul._13612,_Stolpersteine_in_Liberec;_HIER_WOHNTE_-_RICHARD_ROSEN_-_GEB._1882_-_DEPORTIERT_1942_-_NACH_TEREZINA_-_ERMORDET_20.4.1944.png",
+     "sources": [
+      "https://de.wikipedia.org/wiki/Liste_der_Gedenksteine_f%C3%BCr_NS-Opfer_in_Liberec"
+     ],
+     "only_city": false
+    },
+    {
+     "name": "Johanna Rosen",
+     "year": "2026",
+     "text": null,
+     "photo": "https://commons.wikimedia.org/wiki/File:Pra%C5%BEsk%C3%A1_ul._13612,_Stolpersteine_in_Liberec;_HIER_WOHNTE_-_JOHANNA_ROSEN_-_GEB._1892_-_DEPORTIERT_1942_-_NACH_TEREZINA_-_ERMORDET_21.10.1943.png",
+     "sources": [
+      "https://de.wikipedia.org/wiki/Liste_der_Gedenksteine_f%C3%BCr_NS-Opfer_in_Liberec"
+     ],
+     "only_city": false
+    }
+   ],
+   "coords": [
+    50.7686683,
+    15.056919
+   ],
+   "years": [
+    "2026"
+   ],
+   "title": "Pražská"
+  },
+  {
+   "slug": "prazska-25",
+   "addr": "Pražská 25",
+   "existing": false,
+   "persons": [
+    {
+     "name": "Viktor Kraus",
+     "year": "2024",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": false
+    }
+   ],
+   "coords": [
+    50.7675816,
+    15.0570619
+   ],
+   "years": [
+    "2024"
+   ],
+   "title": "Pražská"
+  },
+  {
+   "slug": "prazska-28",
+   "addr": "Pražská 28",
+   "existing": false,
+   "persons": [
+    {
+     "name": "Laura Schnabel",
+     "year": "2024",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": false
+    }
+   ],
+   "coords": [
+    50.7679357,
+    15.0567756
+   ],
+   "years": [
+    "2024"
+   ],
+   "title": "Pražská"
+  },
+  {
+   "slug": "puchmajerova-4",
+   "addr": "Puchmajerova 4",
+   "existing": false,
+   "persons": [
+    {
+     "name": "Leopold Langstein",
+     "year": "2023",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": false
+    },
+    {
+     "name": "Irma Langstein",
+     "year": "2023",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": false
+    }
+   ],
+   "coords": [
+    50.7696232,
+    15.0479102
+   ],
+   "years": [
+    "2023"
+   ],
+   "title": "Puchmajerova"
+  },
+  {
+   "slug": "sokolovske-nam-304-9",
+   "addr": "Sokolovské nám. 304/9",
+   "existing": false,
+   "persons": [
+    {
+     "name": "Moritz Sternklar",
+     "year": "2022",
+     "text": null,
+     "photo": "https://commons.wikimedia.org/wiki/File:Liberec_II-Nov%C3%A9_M%C4%9Bsto_-_stolpersteiny_p%C5%99ipom%C3%ADnaj%C3%ADc%C3%AD_rodinu_Sternklarov%C3%BDch_p%C5%99ed_domem_%C4%8Dp._304_na_Sokolovsk%C3%A9m_n%C3%A1m%C4%9Bst%C3%AD.jpg",
+     "sources": [
+      "https://www.vets.cz/vpm/47552-kameny-zmizelych-rodina-sternklarova/"
+     ],
+     "only_city": false
+    },
+    {
+     "name": "Marta Sternklar",
+     "year": "2022",
+     "text": null,
+     "photo": "https://commons.wikimedia.org/wiki/File:Liberec_II-Nov%C3%A9_M%C4%9Bsto_-_stolpersteiny_p%C5%99ipom%C3%ADnaj%C3%ADc%C3%AD_rodinu_Sternklarov%C3%BDch_p%C5%99ed_domem_%C4%8Dp._304_na_Sokolovsk%C3%A9m_n%C3%A1m%C4%9Bst%C3%AD.jpg",
+     "sources": [
+      "https://www.vets.cz/vpm/47552-kameny-zmizelych-rodina-sternklarova/"
+     ],
+     "only_city": false
+    },
+    {
+     "name": "Hans Sternklar",
+     "year": "2022",
+     "text": null,
+     "photo": "https://commons.wikimedia.org/wiki/File:Liberec_II-Nov%C3%A9_M%C4%9Bsto_-_stolpersteiny_p%C5%99ipom%C3%ADnaj%C3%ADc%C3%AD_rodinu_Sternklarov%C3%BDch_p%C5%99ed_domem_%C4%8Dp._304_na_Sokolovsk%C3%A9m_n%C3%A1m%C4%9Bst%C3%AD.jpg",
+     "sources": [
+      "https://www.vets.cz/vpm/47552-kameny-zmizelych-rodina-sternklarova/"
+     ],
+     "only_city": false
+    },
+    {
+     "name": "Hella Sternklar",
+     "year": "2022",
+     "text": null,
+     "photo": "https://commons.wikimedia.org/wiki/File:Liberec_II-Nov%C3%A9_M%C4%9Bsto_-_stolpersteiny_p%C5%99ipom%C3%ADnaj%C3%ADc%C3%AD_rodinu_Sternklarov%C3%BDch_p%C5%99ed_domem_%C4%8Dp._304_na_Sokolovsk%C3%A9m_n%C3%A1m%C4%9Bst%C3%AD.jpg",
+     "sources": [
+      "https://www.vets.cz/vpm/47552-kameny-zmizelych-rodina-sternklarova/"
+     ],
+     "only_city": false
+    }
+   ],
+   "coords": [
+    50.7703173,
+    15.0543418
+   ],
+   "years": [
+    "2022"
+   ],
+   "title": "Sokolovské nám."
+  },
+  {
+   "slug": "sokolovske-namesti-15",
+   "addr": "Sokolovské náměstí 15",
+   "existing": false,
+   "persons": [
+    {
+     "name": "Elisabeth Ostheim",
+     "year": "2026",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": true
+    },
+    {
+     "name": "Hilde Julie Ettrich",
+     "year": "2026",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": true
+    }
+   ],
+   "coords": [
+    50.7707935,
+    15.0550636
+   ],
+   "years": [
+    "2026"
+   ],
+   "title": "Sokolovské náměstí"
+  },
+  {
+   "slug": "soukenne-nam-1",
+   "addr": "Soukenné nám. 1",
+   "existing": false,
+   "persons": [
+    {
+     "name": "Paul Löbl",
+     "year": "2026",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": true
+    },
+    {
+     "name": "Irma Löbl",
+     "year": "2026",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": true
+    },
+    {
+     "name": "Susanne Löbl",
+     "year": "2026",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": true
+    }
+   ],
+   "coords": [
+    50.7666862,
+    15.0563331
+   ],
+   "years": [
+    "2026"
+   ],
+   "title": "Soukenné nám."
+  },
+  {
+   "slug": "soukenne-nam-26-7",
+   "addr": "Soukenné nám. 26/7",
+   "existing": false,
+   "persons": [
+    {
+     "name": "Max Bondy",
+     "year": "2023",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.vets.cz/vpm/52305-kameny-zmizelych-max-bondy/"
+     ],
+     "only_city": false
+    }
+   ],
+   "coords": [
+    50.7672982,
+    15.0552252
+   ],
+   "years": [
+    "2023"
+   ],
+   "title": "Soukenné nám."
+  },
+  {
+   "slug": "tyrsova-139-4",
+   "addr": "Tyršova 139/4",
+   "existing": false,
+   "persons": [
+    {
+     "name": "Hedwig Deutsch",
+     "year": "2025",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": false
+    },
+    {
+     "name": "Gustav Deutsch",
+     "year": "2025",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": false
+    },
+    {
+     "name": "Peter Deutsch",
+     "year": "2025",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": false
+    },
+    {
+     "name": "Heinrich Deutsch",
+     "year": "2025",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": false
+    },
+    {
+     "name": "Tommy Deutsch",
+     "year": "2025",
+     "text": null,
+     "photo": null,
+     "sources": [
+      "https://www.kehila-liberec.cz/NEW/pyStolpensteine.aspx"
+     ],
+     "only_city": false
+    }
+   ],
+   "coords": [
+    50.7675928,
+    15.0647712
+   ],
+   "years": [
+    "2025"
+   ],
+   "title": "Tyršova"
+  },
+  {
+   "slug": "udolni",
+   "addr": "Údolní 903/7",
+   "existing": true,
+   "persons": [
+    {
+     "name": "Elise Perlmann",
+     "year": "2019",
+     "text": "ZDE ŽILA ELISE PERLMANN NAR. 1882 DEPORTOVÁNA 1941 ZAVRAŽDĚNA 28.6.1942 V LODŽI",
+     "photo": "https://commons.wikimedia.org/wiki/File:Stolperstein_Elise_Perlmann_(Liberec).jpg",
+     "sources": [
+      "https://cs.wikipedia.org/wiki/Seznam_kamen%C5%AF_zmizel%C3%BDch_v_Libereck%C3%A9m_kraji#Liberec"
+     ],
+     "only_city": false
+    },
+    {
+     "name": "Gertrude Erika Perlmann",
+     "year": "2019",
+     "text": "ZDE ŽILA GERTRUDE ERIKA PERLMANN NAR. 1912 UPRCHLA 1937 DO DÁNSKA",
+     "photo": "https://commons.wikimedia.org/wiki/File:Stolperstein_Gertrude_Erika_Perlmann_(Liberec).jpg",
+     "sources": [
+      "https://cs.wikipedia.org/wiki/Seznam_kamen%C5%AF_zmizel%C3%BDch_v_Libereck%C3%A9m_kraji#Liberec"
+     ],
+     "only_city": false
+    },
+    {
+     "name": "Hans Peter Perlmann",
+     "year": "2019",
+     "text": "ZDE ŽIL HANS PETER PERLMANN NAR. 1919 UPRCHL 1940 DO ŠVÉDSKA",
+     "photo": "https://commons.wikimedia.org/wiki/File:Stolperstein_Hans_Peter_Perlmann_(Liberec).jpg",
+     "sources": [
+      "https://cs.wikipedia.org/wiki/Seznam_kamen%C5%AF_zmizel%C3%BDch_v_Libereck%C3%A9m_kraji#Liberec"
+     ],
+     "only_city": false
+    }
+   ],
+   "coords": [
+    50.779167,
+    15.070833
+   ],
+   "years": [
+    "2019"
+   ],
+   "title": "Údolní"
+  },
+  {
+   "slug": "vitezna",
+   "addr": "Vítězná 731/22",
+   "existing": true,
+   "persons": [
+    {
+     "name": "Wilhelm Schur",
+     "year": "2019",
+     "text": "ZDE ŽIL WILHELM SCHUR NAR. 1905 DEPORTOVÁN 1942 ZAVRAŽDĚN 6.9.1943 V OSVĚTIMI",
+     "photo": "https://commons.wikimedia.org/wiki/File:Stolperstein_Wilhelm_Schur_(Liberec).jpg",
+     "sources": [
+      "https://cs.wikipedia.org/wiki/Seznam_kamen%C5%AF_zmizel%C3%BDch_v_Libereck%C3%A9m_kraji#Liberec"
+     ],
+     "only_city": false
+    }
+   ],
+   "coords": [
+    50.775556,
+    15.066944
+   ],
+   "years": [
+    "2019"
+   ],
+   "title": "Vítězná"
+  }
+ ]
+}
