@@ -20,14 +20,14 @@ const links = [
     <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl">
       <p class="text-accent text-sm font-semibold uppercase tracking-wide mb-3">Chyba 404</p>
       <h1 class="text-4xl md:text-6xl font-bold text-slate-50 mb-6">Toto místo jsme nenašli</h1>
-      <p class="text-slate-300 text-lg max-w-2xl mb-12">
+      <p class="text-slate-200 text-lg max-w-2xl mb-12">
         Stránka neexistuje nebo se přestěhovala. Pokračujte na úvod nebo do některé z hlavních částí webu.
       </p>
       <div class="grid gap-4 md:grid-cols-3 mb-10">
         {links.map((l) => (
           <a href={l.href} class="group block rounded-lg border border-slate-800 bg-slate-900 p-6 hover:border-accent transition-colors">
             <span class="block text-lg font-semibold text-slate-50 group-hover:text-accent transition-colors mb-2">{l.title} →</span>
-            <span class="block text-sm text-slate-300">{l.text}</span>
+            <span class="block text-sm text-slate-200">{l.text}</span>
           </a>
         ))}
       </div>

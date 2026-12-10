@@ -12,9 +12,9 @@ const { backUrl = '/magazin' } = Astro.props;
       <!-- Logo -->
       <a href="/" class="flex items-center group">
         <img 
-          src="/images/logo.png" 
+          src="/images/logo-memoriae-loci-bile.svg" 
           alt="Memoriae Loci"
-          class="h-7 lg:h-8 brightness-0 invert transition-opacity group-hover:opacity-80"
+          class="h-7 lg:h-8 transition-opacity group-hover:opacity-80"
         />
       </a>
       
@@ -23,7 +23,7 @@ const { backUrl = '/magazin' } = Astro.props;
         <!-- Share Button -->
         <button 
           id="share-btn"
-          class="text-slate-300 hover:text-accent transition-colors p-2 -mr-2 focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-slate-950 rounded"
+          class="text-slate-200 hover:text-accent transition-colors p-2 -mr-2 focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-slate-950 rounded"
           aria-label="Sdílet článek"
         >
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -34,7 +34,7 @@ const { backUrl = '/magazin' } = Astro.props;
         <!-- Close/Back Button -->
         <a 
           href={backUrl}
-          class="text-slate-300 hover:text-accent transition-colors text-2xl leading-none w-8 h-8 flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-slate-950 rounded"
+          class="text-slate-200 hover:text-accent transition-colors text-2xl leading-none w-8 h-8 flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-slate-950 rounded"
           aria-label="Zpět na seznam článků"
         >
           ×
@@ -46,7 +46,7 @@ const { backUrl = '/magazin' } = Astro.props;
         <!-- Share Button (Mobile) -->
         <button 
           id="share-btn-mobile"
-          class="text-slate-300 hover:text-accent transition-colors p-2 focus:outline-none focus:ring-2 focus:ring-accent rounded"
+          class="text-slate-200 hover:text-accent transition-colors p-2 focus:outline-none focus:ring-2 focus:ring-accent rounded"
           aria-label="Sdílet článek"
         >
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -57,7 +57,7 @@ const { backUrl = '/magazin' } = Astro.props;
         <!-- Hamburger Menu (Mobile) -->
         <button 
           id="mobile-menu-btn"
-          class="text-slate-300 hover:text-accent transition-colors p-2 focus:outline-none focus:ring-2 focus:ring-accent rounded"
+          class="text-slate-200 hover:text-accent transition-colors p-2 focus:outline-none focus:ring-2 focus:ring-accent rounded"
           aria-label="Menu"
           aria-expanded="false"
         >
@@ -77,25 +77,25 @@ const { backUrl = '/magazin' } = Astro.props;
     <div class="container mx-auto px-4 py-4 space-y-1">
       <a 
         href={backUrl}
-        class="block px-4 py-3 text-slate-300 hover:text-accent hover:bg-slate-900/50 rounded transition-colors text-sm uppercase tracking-wide"
+        class="block px-4 py-3 text-slate-200 hover:text-accent hover:bg-slate-900/50 rounded transition-colors text-sm uppercase tracking-wide"
       >
         ← Zpět na magazín
       </a>
       <a 
         href="/"
-        class="block px-4 py-3 text-slate-300 hover:text-accent hover:bg-slate-900/50 rounded transition-colors text-sm uppercase tracking-wide"
+        class="block px-4 py-3 text-slate-200 hover:text-accent hover:bg-slate-900/50 rounded transition-colors text-sm uppercase tracking-wide"
       >
         Hlavní stránka
       </a>
       <a 
         href="/projekty"
-        class="block px-4 py-3 text-slate-300 hover:text-accent hover:bg-slate-900/50 rounded transition-colors text-sm uppercase tracking-wide"
+        class="block px-4 py-3 text-slate-200 hover:text-accent hover:bg-slate-900/50 rounded transition-colors text-sm uppercase tracking-wide"
       >
         Projekty
       </a>
       <a 
         href="/nase-vize"
-        class="block px-4 py-3 text-slate-300 hover:text-accent hover:bg-slate-900/50 rounded transition-colors text-sm uppercase tracking-wide"
+        class="block px-4 py-3 text-slate-200 hover:text-accent hover:bg-slate-900/50 rounded transition-colors text-sm uppercase tracking-wide"
       >
         Naše vize
       </a>

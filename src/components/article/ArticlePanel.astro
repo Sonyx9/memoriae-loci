@@ -27,14 +27,14 @@ const projectData = project ? projects.find(p => p.slug === project) : null;
     </h1>
     
     {excerpt && (
-      <p class="text-sm md:text-base lg:text-base text-slate-300 leading-snug mb-5 max-w-3xl font-light line-clamp-4 lg:line-clamp-5">
+      <p class="text-sm md:text-base lg:text-base text-slate-200 leading-snug mb-5 max-w-3xl font-normal line-clamp-4 lg:line-clamp-5">
         {excerpt}
       </p>
     )}
     
     <!-- Meta Info -->
     <div class="space-y-2 mb-6">
-      <div class="text-[11px] uppercase tracking-wider text-slate-400 font-light">
+      <div class="text-[11px] uppercase tracking-wider text-slate-300 font-normal">
         <time datetime={publishedAt}>{formatDate(publishedAt)}</time>
         {readingTime && (
           <>
@@ -45,14 +45,14 @@ const projectData = project ? projects.find(p => p.slug === project) : null;
       </div>
       
       {author && (
-        <div class="text-xs text-slate-300 font-light">
-          <span class="text-slate-400 mr-1.5">Autor:</span>
+        <div class="text-xs text-slate-200 font-normal">
+          <span class="text-slate-300 mr-1.5">Autor:</span>
           {author}
         </div>
       )}
       
       {projectData && (
-        <div class="text-[11px] uppercase tracking-wider text-slate-400 font-light">
+        <div class="text-[11px] uppercase tracking-wider text-slate-300 font-normal">
           <a 
             href={projectData.externalUrl?.startsWith('/') ? `${projectData.externalUrl.replace(/\/$/, '')}/` : `/projekty/${projectData.slug}/`}
             class="text-accent hover:text-accent-light transition-colors underline decoration-accent/30 hover:decoration-accent"
@@ -65,7 +65,7 @@ const projectData = project ? projects.find(p => p.slug === project) : null;
       {tags.length > 0 && (
         <div class="flex flex-wrap gap-1.5 pt-1.5">
           {tags.map(tag => (
-            <span class="px-2 py-1 bg-slate-800/30 border border-slate-700/50 text-slate-300 rounded text-[11px] uppercase tracking-wider font-light hover:border-slate-600 transition-colors">
+            <span class="px-2 py-1 bg-slate-800/30 border border-slate-700/50 text-slate-200 rounded text-[11px] uppercase tracking-wider font-normal hover:border-slate-600 transition-colors">
               {tag}
             </span>
           ))}
@@ -86,7 +86,7 @@ const projectData = project ? projects.find(p => p.slug === project) : null;
         </button>
         <a 
           href="#article-video-infographic-section" 
-          class="flex-1 text-center px-4 py-2.5 text-xs uppercase tracking-wider text-slate-300 border border-slate-700/50 hover:border-accent hover:text-accent transition-all font-light rounded-lg"
+          class="flex-1 text-center px-4 py-2.5 text-xs uppercase tracking-wider text-slate-200 border border-slate-700/50 hover:border-accent hover:text-accent transition-all font-normal rounded-lg"
         >
           Video souhrn
         </a>
@@ -94,13 +94,13 @@ const projectData = project ? projects.find(p => p.slug === project) : null;
       <div class="flex flex-col sm:flex-row gap-2">
         <a 
           href={debataLabel && debataLabel !== 'Debata' ? '#debata' : '#article-audio-block'}
-          class={`flex flex-1 items-center justify-center px-4 py-2.5 text-xs uppercase tracking-wider transition-all font-light rounded-lg ${debataLabel && debataLabel !== 'Debata' ? 'text-orange-400 border border-orange-500/70 hover:border-orange-400 hover:text-orange-300 bg-orange-500/10' : 'text-slate-300 border border-slate-700/50 hover:border-accent hover:text-accent'}`}
+          class={`flex flex-1 items-center justify-center px-4 py-2.5 text-xs uppercase tracking-wider transition-all font-normal rounded-lg ${debataLabel && debataLabel !== 'Debata' ? 'text-orange-400 border border-orange-500/70 hover:border-orange-400 hover:text-orange-300 bg-orange-500/10' : 'text-slate-200 border border-slate-700/50 hover:border-accent hover:text-accent'}`}
         >
           {debataLabel}
         </a>
         <a 
           href="#podporte-nas" 
-          class="flex-1 text-center px-4 py-2.5 text-xs uppercase tracking-wider text-slate-300 border border-slate-700/50 hover:border-accent hover:text-accent transition-all font-light rounded-lg"
+          class="flex-1 text-center px-4 py-2.5 text-xs uppercase tracking-wider text-slate-200 border border-slate-700/50 hover:border-accent hover:text-accent transition-all font-normal rounded-lg"
         >
           Podpořte nás
         </a>
@@ -114,7 +114,7 @@ const projectData = project ? projects.find(p => p.slug === project) : null;
       <h3 class="text-sm font-semibold text-slate-100 mb-2">Zdroje</h3>
       <ul class="space-y-1">
         {sources.map((source) => (
-          <li class="text-xs text-slate-300 font-light line-clamp-2">
+          <li class="text-xs text-slate-200 font-normal line-clamp-2">
             {source.includes('http://') || source.includes('https://') ? (
               <a 
                 href={source} 

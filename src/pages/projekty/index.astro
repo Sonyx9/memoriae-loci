@@ -90,7 +90,7 @@ const jsonLd = {
     <section class="bg-slate-900 py-12">
       <div class="container mx-auto px-4 sm:px-6 lg:px-8">
         <h1 class="text-4xl md:text-5xl font-bold text-slate-50 mb-4">Projekty</h1>
-        <p class="text-slate-300 text-lg max-w-2xl">
+        <p class="text-slate-200 text-lg max-w-2xl">
           Přehled našich projektů zaměřených na dokumentaci míst a jejich příběhů.
         </p>
       </div>
@@ -122,7 +122,7 @@ const jsonLd = {
               </div>
               <div class="absolute bottom-0 left-0 right-0 p-6">
                 <h2 class="text-2xl font-bold text-slate-50 mb-2">{project.name}</h2>
-                <p class="text-slate-300 text-sm line-clamp-2">{project.description}</p>
+                <p class="text-slate-200 text-sm line-clamp-2">{project.description}</p>
                 <span class="inline-block mt-4 text-accent font-semibold text-sm group-hover:underline">
                   {project.slug === 'zapomenuta-mista-liberec' ? 'Připravujeme' : 'Zjistit více →'}
                 </span>
@@ -154,19 +154,19 @@ const jsonLd = {
               <h3 class="text-2xl md:text-3xl font-bold text-slate-50 mb-4 group-hover:text-accent transition-colors">
                 Vaše podpora má smysl
               </h3>
-              <p class="text-slate-300 text-base mb-6 leading-relaxed">
+              <p class="text-slate-200 text-base mb-6 leading-relaxed">
                 Každý příspěvek pomáhá zachovat příběhy, které by jinak zmizely. Děkujeme, že jste s námi.
               </p>
               
               <!-- Bank Account Info -->
               <div class="space-y-4 mb-6">
                 <div>
-                  <div class="text-xs uppercase tracking-wide text-slate-400 mb-2">Č. účtu</div>
+                  <div class="text-xs uppercase tracking-wide text-slate-300 mb-2">Č. účtu</div>
                   <div class="flex items-center gap-3">
                     <code class="text-base font-mono text-slate-50 bg-slate-900/50 px-3 py-1.5 rounded border border-slate-700">384868895/0600</code>
                     <button 
                       id="copy-account-btn-projekty"
-                      class="text-slate-400 hover:text-accent transition-colors p-1.5"
+                      class="text-slate-300 hover:text-accent transition-colors p-1.5"
                       aria-label="Kopírovat číslo účtu"
                     >
                       <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -177,14 +177,14 @@ const jsonLd = {
                 </div>
                 
                 <div>
-                  <div class="text-xs uppercase tracking-wide text-slate-400 mb-2">IBAN</div>
+                  <div class="text-xs uppercase tracking-wide text-slate-300 mb-2">IBAN</div>
                   <div class="overflow-x-auto -mx-1 px-1">
                     <code class="inline-block text-sm sm:text-base font-mono text-slate-50 bg-slate-900/50 px-3 py-1.5 rounded border border-slate-700 whitespace-nowrap min-w-0">CZ84 0600 0000 0003 8486 8895</code>
                   </div>
                 </div>
                 
                 <div>
-                  <div class="text-xs uppercase tracking-wide text-slate-400 mb-2">BIC</div>
+                  <div class="text-xs uppercase tracking-wide text-slate-300 mb-2">BIC</div>
                   <code class="text-base font-mono text-slate-50 bg-slate-900/50 px-3 py-1.5 rounded border border-slate-700">AGBACZPP</code>
                 </div>
               </div>
@@ -197,13 +197,13 @@ const jsonLd = {
               </a>
             </div>
             <div class="p-8 flex flex-col justify-center items-center border-t md:border-t-0 md:border-l border-slate-700">
-              <div class="text-xs uppercase tracking-wide text-slate-400 mb-3 text-center">QR platba</div>
+              <div class="text-xs uppercase tracking-wide text-slate-300 mb-3 text-center">QR platba</div>
               <img 
                 src="/images/qr-platba.jpg" 
                 alt="QR platba"
                 class="w-48 h-48 bg-white p-2 rounded-lg"
               />
-              <p class="text-slate-400 text-xs text-center mt-3 max-w-[12rem]">Na vyžádání vystavíme potvrzení o daru</p>
+              <p class="text-slate-300 text-xs text-center mt-3 max-w-[12rem]">Na vyžádání vystavíme potvrzení o daru</p>
             </div>
           </div>
         </div>
@@ -226,9 +226,9 @@ const jsonLd = {
               class="hover:opacity-80 transition-opacity"
             >
               <img 
-                src="/images/logo-liberecky-kraj.png" 
+                src="/images/logo-liberecky-kraj-bile.svg" 
                 alt="Liberecký kraj"
-                class="h-12 brightness-0 invert opacity-80 hover:opacity-100 transition-opacity"
+                class="h-12"
               />
             </a>
             <!-- Krajská vědecká knihovna v Liberci logo -->
@@ -241,7 +241,7 @@ const jsonLd = {
               <img 
                 src="/images/logo-kvkli.svg" 
                 alt="Krajská vědecká knihovna v Liberci"
-                class="h-12 opacity-80 hover:opacity-100 transition-opacity"
+                class="h-12"
               />
             </a>
             <!-- FP TUL logo -->
@@ -252,9 +252,9 @@ const jsonLd = {
               class="hover:opacity-80 transition-opacity"
             >
               <img 
-                src="/images/logo-fp-tul.png" 
+                src="/images/logo-fp-tul-bile.svg" 
                 alt="Fakulta přírodovědně-humanitní a pedagogická TUL"
-                class="h-12 brightness-0 invert opacity-80 hover:opacity-100 transition-opacity"
+                class="h-12"
               />
             </a>
             <!-- Academia logo -->
@@ -267,20 +267,7 @@ const jsonLd = {
               <img 
                 src="https://www.academiaknihy.cz/public/dist/images/header-logo-cz--inverse.svg" 
                 alt="Nakladatelství Academia"
-                class="h-12 opacity-80 hover:opacity-100 transition-opacity"
-              />
-            </a>
-            <!-- Liberecký kraj logo (bílé) -->
-            <a 
-              href="https://www.kraj-lbc.cz" 
-              target="_blank"
-              rel="noopener noreferrer"
-              class="hover:opacity-80 transition-opacity"
-            >
-              <img 
-                src="/images/logo-liberecky-kraj-6-bile.png" 
-                alt="Liberecký kraj"
-                class="h-20 opacity-80 hover:opacity-100 transition-opacity"
+                class="h-12"
               />
             </a>
           </div>

@@ -129,8 +129,8 @@ const nextEvents = getUpcomingEvents().slice(0, 2);
           
           <!-- Right side - Date indicator (vykresluje se na klientu, aby byl vždy aktuální) -->
           <div id="hero-calendar" class="hidden lg:flex flex-col items-end space-y-4" style="margin-top: 20px;">
-            <div id="hero-calendar-month" class="text-slate-300 text-xs uppercase tracking-wide"></div>
-            <div id="hero-calendar-days" class="text-slate-400 text-sm font-mono space-y-2"></div>
+            <div id="hero-calendar-month" class="text-slate-200 text-xs uppercase tracking-wide"></div>
+            <div id="hero-calendar-days" class="text-slate-300 text-sm font-mono space-y-2"></div>
           </div>
           <script>
             (function () {
@@ -217,7 +217,7 @@ const nextEvents = getUpcomingEvents().slice(0, 2);
       {nextEvents.map((ev) => (
         <div class="relative bg-slate-800 rounded-lg overflow-hidden border border-slate-700 hover:border-accent/50 transition-all group" data-event-end={ev.end}>
           <img 
-            src="/images/logo-footer.png" 
+            src="/images/logo-znak-ml.svg" 
             alt="" 
             aria-hidden="true"
             class="absolute top-8 right-8 z-10 h-12 w-auto brightness-0 invert opacity-90 group-hover:brightness-100 group-hover:invert-0 transition-[filter,opacity] duration-300"
@@ -237,13 +237,13 @@ const nextEvents = getUpcomingEvents().slice(0, 2);
                   ? <>Akci <span class="font-semibold uppercase">pořádáme</span></>
                   : <>Tuto akci <span class="font-semibold uppercase">doporučujeme</span></>}
               </p>
-              <div class="text-xs text-slate-400 uppercase tracking-wide mb-3">
+              <div class="text-xs text-slate-300 uppercase tracking-wide mb-3">
                 <time datetime={ev.start}>{formatEventDate(ev.start)}</time>
               </div>
               <h3 class="text-2xl md:text-3xl font-bold text-slate-50 mb-4 group-hover:text-accent transition-colors">
                 {ev.title}
               </h3>
-              <p class="text-slate-300 text-base mb-6 leading-relaxed [@media(min-width:768px)_and_(max-width:1023px)_and_(orientation:portrait)]:hidden">
+              <p class="text-slate-200 text-base mb-6 leading-relaxed [@media(min-width:768px)_and_(max-width:1023px)_and_(orientation:portrait)]:hidden">
                 {ev.description}
               </p>
               <div class="flex flex-wrap gap-6">
@@ -251,7 +251,7 @@ const nextEvents = getUpcomingEvents().slice(0, 2);
                   href={googleCalendarUrl(ev)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="inline-flex items-center gap-2 px-4 py-2 rounded-md border border-slate-500 text-slate-300 text-sm font-medium hover:border-accent hover:text-accent transition-colors"
+                  class="inline-flex items-center gap-2 px-4 py-2 rounded-md border border-slate-500 text-slate-200 text-sm font-medium hover:border-accent hover:text-accent transition-colors"
                 >
                   <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
@@ -322,12 +322,12 @@ const nextEvents = getUpcomingEvents().slice(0, 2);
             )}
             <div class="relative z-10 p-6 md:p-8 lg:p-10">
               {project.subtitle && (
-                <div class="text-slate-300 text-xs md:text-sm mb-2 uppercase tracking-[0.2em]">{project.subtitle}</div>
+                <div class="text-slate-200 text-xs md:text-sm mb-2 uppercase tracking-[0.2em]">{project.subtitle}</div>
               )}
               <h3 class="text-3xl md:text-4xl font-bold text-slate-50 uppercase leading-tight mb-3">
                 {index === 0 ? 'Stolpersteine Liberec' : project.name}
               </h3>
-              <p class="text-slate-300 text-base leading-relaxed mb-5 line-clamp-2 max-w-xl">{project.description}</p>
+              <p class="text-slate-200 text-base leading-relaxed mb-5 line-clamp-2 max-w-xl">{project.description}</p>
               {!isUpcoming && (
                 <span class="inline-flex items-center gap-2 text-accent font-semibold text-base">
                   <span class="border-b border-accent/40 group-hover:border-accent pb-0.5 transition-colors">Zjistit více</span>
@@ -373,7 +373,7 @@ const nextEvents = getUpcomingEvents().slice(0, 2);
               <span class="border-b border-slate-50 pb-1 group-hover:border-accent transition-colors">Prozkoumat příběhy</span>
             </a>
             
-            <p class="text-slate-300 text-sm max-w-xl">
+            <p class="text-slate-200 text-sm max-w-xl">
               Objevte příběhy míst, která dokumentujeme. Každé místo má svou historii, která stojí za to vyprávět a zachovat pro budoucí generace.
             </p>
           </div>
@@ -400,7 +400,7 @@ const nextEvents = getUpcomingEvents().slice(0, 2);
                 />
                 <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent rounded-lg"></div>
                 <div class="absolute bottom-0 left-0 right-0 p-4">
-                  <div class="text-xs text-slate-300 mb-1">
+                  <div class="text-xs text-slate-200 mb-1">
                     {formatDate(article.publishedAt)}
                   </div>
                   <h3 class="text-sm font-bold text-slate-50 line-clamp-2 group-hover:text-accent transition-colors">
@@ -438,13 +438,13 @@ const nextEvents = getUpcomingEvents().slice(0, 2);
               />
             </div>
             <div class="p-6">
-              <div class="text-sm text-slate-400 mb-2">
+              <div class="text-sm text-slate-300 mb-2">
                 {formatDate(article.publishedAt)}
               </div>
               <h3 class="text-xl font-bold text-slate-50 mb-3 group-hover:text-accent transition-colors">
                 {article.title}
               </h3>
-              <p class="text-slate-300 text-sm line-clamp-3 [@media(min-width:768px)_and_(max-width:1023px)_and_(orientation:portrait)]:hidden">{article.excerpt}</p>
+              <p class="text-slate-200 text-sm line-clamp-3 [@media(min-width:768px)_and_(max-width:1023px)_and_(orientation:portrait)]:hidden">{article.excerpt}</p>
             </div>
           </a>
         ))}
@@ -479,9 +479,9 @@ const nextEvents = getUpcomingEvents().slice(0, 2);
             class="hover:opacity-80 transition-opacity"
           >
             <img 
-              src="/images/logo-liberecky-kraj.png" 
+              src="/images/logo-liberecky-kraj-bile.svg" 
               alt="Liberecký kraj"
-              class="h-12 brightness-0 invert opacity-80 hover:opacity-100 transition-opacity"
+              class="h-12"
             />
           </a>
           <!-- Krajská vědecká knihovna v Liberci logo -->
@@ -494,7 +494,7 @@ const nextEvents = getUpcomingEvents().slice(0, 2);
             <img 
               src="/images/logo-kvkli.svg" 
               alt="Krajská vědecká knihovna v Liberci"
-              class="h-12 opacity-80 hover:opacity-100 transition-opacity"
+              class="h-12"
             />
           </a>
           <!-- FP TUL logo -->
@@ -505,9 +505,9 @@ const nextEvents = getUpcomingEvents().slice(0, 2);
             class="hover:opacity-80 transition-opacity"
           >
             <img 
-              src="/images/logo-fp-tul.png" 
+              src="/images/logo-fp-tul-bile.svg" 
               alt="Fakulta přírodovědně-humanitní a pedagogická TUL"
-              class="h-12 brightness-0 invert opacity-80 hover:opacity-100 transition-opacity"
+              class="h-12"
             />
           </a>
           <!-- Academia logo -->
@@ -520,20 +520,7 @@ const nextEvents = getUpcomingEvents().slice(0, 2);
             <img 
               src="https://www.academiaknihy.cz/public/dist/images/header-logo-cz--inverse.svg" 
               alt="Nakladatelství Academia"
-              class="h-12 opacity-80 hover:opacity-100 transition-opacity"
-            />
-          </a>
-          <!-- Liberecký kraj logo (bílé) -->
-          <a 
-            href="https://www.kraj-lbc.cz" 
-            target="_blank"
-            rel="noopener noreferrer"
-            class="hover:opacity-80 transition-opacity"
-          >
-            <img 
-              src="/images/logo-liberecky-kraj-6-bile.png" 
-              alt="Liberecký kraj"
-              class="h-20 opacity-80 hover:opacity-100 transition-opacity"
+              class="h-12"
             />
           </a>
         </div>

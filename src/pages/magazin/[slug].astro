@@ -167,7 +167,7 @@ const articleJsonLd = {
         </div>
       )}
       <article class="article-body prose prose-invert prose-xl max-w-7xl mx-auto
-        prose-p:text-slate-200 prose-p:leading-relaxed prose-p:mb-8 prose-p:text-lg prose-p:text-justify
+        prose-p:text-slate-200 prose-p:leading-relaxed prose-p:mb-8 prose-p:text-lg prose-p:text-left
         prose-headings:font-serif prose-headings:text-slate-100 prose-headings:font-bold prose-headings:leading-tight
         prose-h1:text-5xl prose-h1:md:text-6xl prose-h1:mb-6 prose-h1:mt-10
         prose-h2:text-5xl prose-h2:md:text-6xl prose-h2:font-bold prose-h2:mb-6 prose-h2:mt-14 prose-h2:leading-tight
@@ -175,7 +175,7 @@ const articleJsonLd = {
         prose-a:text-accent prose-a:no-underline prose-a:border-b prose-a:border-accent/30 hover:prose-a:border-accent prose-a:transition-colors
         prose-strong:text-slate-100 prose-strong:font-semibold
         prose-li:text-slate-200 prose-li:leading-relaxed prose-li:text-lg
-        prose-blockquote:border-l-4 prose-blockquote:border-slate-600 prose-blockquote:pl-6 prose-blockquote:italic prose-blockquote:text-slate-300 prose-blockquote:text-lg prose-blockquote:my-12
+        prose-blockquote:border-l-4 prose-blockquote:border-slate-600 prose-blockquote:pl-6 prose-blockquote:italic prose-blockquote:text-slate-200 prose-blockquote:text-lg prose-blockquote:my-12
         prose-img:rounded-lg prose-img:my-10
         prose-code:text-accent prose-code:bg-slate-800/50 prose-code:px-1.5 prose-code:py-0.5 prose-code:rounded
         prose-pre:bg-slate-900 prose-pre:border prose-pre:border-slate-800
@@ -223,7 +223,7 @@ const articleJsonLd = {
           <div class="px-5 py-4 sm:px-6 sm:py-5 flex flex-col sm:flex-row sm:items-center gap-4">
             <div class="flex-shrink-0 sm:min-w-[200px]">
               <h3 class="text-lg font-semibold text-slate-50 leading-tight">Přehrát</h3>
-              <p class="text-sm text-slate-400 leading-tight mt-1">Zvuková stopa – přehrávání přímo na webu</p>
+              <p class="text-sm text-slate-300 leading-tight mt-1">Zvuková stopa – přehrávání přímo na webu</p>
             </div>
             <div class="flex-1 min-w-0">
               <audio 
@@ -267,7 +267,7 @@ const articleJsonLd = {
                   <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
                 </svg>
                 <p class="text-sm font-medium">Video z YouTube</p>
-                <p class="text-xs mt-1">Doplňte frontmatter <code class="text-slate-400 bg-slate-800 px-1 rounded">youtubeId</code></p>
+                <p class="text-xs mt-1">Doplňte frontmatter <code class="text-slate-300 bg-slate-800 px-1 rounded">youtubeId</code></p>
               </div>
             )}
           </div>
@@ -285,7 +285,7 @@ const articleJsonLd = {
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
                 </svg>
                 <p class="text-sm font-medium">Infografika</p>
-                <p class="text-xs mt-1">Doplňte frontmatter <code class="text-slate-400 bg-slate-800 px-1 rounded">infographic</code> (src, alt)</p>
+                <p class="text-xs mt-1">Doplňte frontmatter <code class="text-slate-300 bg-slate-800 px-1 rounded">infographic</code> (src, alt)</p>
               </div>
             )}
           </div>
@@ -321,9 +321,9 @@ const articleJsonLd = {
             class="hover:opacity-80 transition-opacity"
           >
             <img 
-              src="/images/logo-liberecky-kraj.png" 
+              src="/images/logo-liberecky-kraj-bile.svg" 
               alt="Liberecký kraj"
-              class="h-12 brightness-0 invert opacity-80 hover:opacity-100 transition-opacity"
+              class="h-12"
             />
           </a>
           <!-- Krajská vědecká knihovna v Liberci logo -->
@@ -336,7 +336,7 @@ const articleJsonLd = {
             <img 
               src="/images/logo-kvkli.svg" 
               alt="Krajská vědecká knihovna v Liberci"
-              class="h-12 opacity-80 hover:opacity-100 transition-opacity"
+              class="h-12"
             />
           </a>
           <!-- FP TUL logo -->
@@ -347,9 +347,9 @@ const articleJsonLd = {
             class="hover:opacity-80 transition-opacity"
           >
             <img 
-              src="/images/logo-fp-tul.png" 
+              src="/images/logo-fp-tul-bile.svg" 
               alt="Fakulta přírodovědně-humanitní a pedagogická TUL"
-              class="h-12 brightness-0 invert opacity-80 hover:opacity-100 transition-opacity"
+              class="h-12"
             />
           </a>
           <!-- Academia logo -->
@@ -362,20 +362,7 @@ const articleJsonLd = {
             <img 
               src="https://www.academiaknihy.cz/public/dist/images/header-logo-cz--inverse.svg" 
               alt="Nakladatelství Academia"
-              class="h-12 opacity-80 hover:opacity-100 transition-opacity"
-            />
-          </a>
-          <!-- Liberecký kraj logo (bílé) -->
-          <a 
-            href="https://www.kraj-lbc.cz" 
-            target="_blank"
-            rel="noopener noreferrer"
-            class="hover:opacity-80 transition-opacity"
-          >
-            <img 
-              src="/images/logo-liberecky-kraj-6-bile.png" 
-              alt="Liberecký kraj"
-              class="h-20 opacity-80 hover:opacity-100 transition-opacity"
+              class="h-12"
             />
           </a>
         </div>

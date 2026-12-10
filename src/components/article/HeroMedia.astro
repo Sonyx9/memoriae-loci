@@ -112,7 +112,7 @@ const allImages = coverSrc ? [{ src: coverSrc, alt: coverAlt }, ...(gallery || [
         
         // Close button
         const closeBtn = document.createElement('button');
-        closeBtn.className = 'absolute top-4 right-4 text-slate-300 hover:text-white text-3xl leading-none w-10 h-10 flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-accent rounded';
+        closeBtn.className = 'absolute top-4 right-4 text-slate-200 hover:text-white text-3xl leading-none w-10 h-10 flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-accent rounded';
         closeBtn.innerHTML = '×';
         closeBtn.setAttribute('aria-label', 'Zavřít');
         
@@ -122,20 +122,20 @@ const allImages = coverSrc ? [{ src: coverSrc, alt: coverAlt }, ...(gallery || [
         
         if (images.length > 1) {
           prevBtn = document.createElement('button');
-          prevBtn.className = 'absolute left-4 top-1/2 -translate-y-1/2 text-slate-300 hover:text-white text-2xl w-12 h-12 flex items-center justify-center bg-slate-900/50 hover:bg-slate-900/80 rounded-full transition-colors focus:outline-none focus:ring-2 focus:ring-accent';
+          prevBtn.className = 'absolute left-4 top-1/2 -translate-y-1/2 text-slate-200 hover:text-white text-2xl w-12 h-12 flex items-center justify-center bg-slate-900/50 hover:bg-slate-900/80 rounded-full transition-colors focus:outline-none focus:ring-2 focus:ring-accent';
           prevBtn.innerHTML = '←';
           prevBtn.setAttribute('aria-label', 'Předchozí obrázek');
           prevBtn.disabled = index === 0;
           
           nextBtn = document.createElement('button');
-          nextBtn.className = 'absolute right-4 top-1/2 -translate-y-1/2 text-slate-300 hover:text-white text-2xl w-12 h-12 flex items-center justify-center bg-slate-900/50 hover:bg-slate-900/80 rounded-full transition-colors focus:outline-none focus:ring-2 focus:ring-accent';
+          nextBtn.className = 'absolute right-4 top-1/2 -translate-y-1/2 text-slate-200 hover:text-white text-2xl w-12 h-12 flex items-center justify-center bg-slate-900/50 hover:bg-slate-900/80 rounded-full transition-colors focus:outline-none focus:ring-2 focus:ring-accent';
           nextBtn.innerHTML = '→';
           nextBtn.setAttribute('aria-label', 'Další obrázek');
           nextBtn.disabled = index === images.length - 1;
           
           // Counter
           const counter = document.createElement('div');
-          counter.className = 'absolute bottom-4 left-1/2 -translate-x-1/2 text-slate-300 text-sm bg-slate-900/50 px-4 py-2 rounded';
+          counter.className = 'absolute bottom-4 left-1/2 -translate-x-1/2 text-slate-200 text-sm bg-slate-900/50 px-4 py-2 rounded';
           counter.textContent = `${index + 1} / ${images.length}`;
           imgContainer.appendChild(counter);
         }
