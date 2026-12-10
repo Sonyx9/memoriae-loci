@@ -57,6 +57,17 @@ jobs:
         run: |
           test ! -e dist/ve-jmenu-lilie || { echo "dist/ve-jmenu-lilie už existuje – kolize s Astro stránkou"; exit 1; }
           python3 _lilie/build.py --out dist/ve-jmenu-lilie
+
+      # Kameny zmizelých v Liberci: mikroweb z kameny/build.py do dist/kameny-zmizelych/
+      - name: Build Kameny zmizelých
+        # Ostrý režim (indexace, sitemap.xml). Staging s noindex: PRODUCTION: ''
+        env:
+          HEAD_SNIPPET: ${{ github.workspace }}/lilie/head.html
+          BODY_SNIPPET: ${{ github.workspace }}/lilie/body.html
+          PRODUCTION: '1'
+        run: |
+          test ! -e dist/kameny-zmizelych || { echo "dist/kameny-zmizelych už existuje – kolize s Astro stránkou"; exit 1; }
+          python3 kameny/build.py --out dist/kameny-zmizelych
       
       - name: Setup Pages
         uses: actions/configure-pages@v4

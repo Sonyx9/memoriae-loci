@@ -1,0 +1,1284 @@
+{
+ "v": 2,
+ "streets": [
+  {
+   "slug": "1-maje",
+   "title": "1. máje",
+   "addr": "1. máje 79/18",
+   "coords": [
+    50.7659818,
+    15.0524332
+   ],
+   "photo": {
+    "src": "img/1-maje/misto.webp",
+    "w": 1400,
+    "h": 1076
+   },
+   "photo_sm": {
+    "src": "img/1-maje/misto-sm.webp",
+    "w": 700,
+    "h": 538
+   },
+   "videos": [],
+   "persons": [
+    {
+     "name": "Siegfried Freund",
+     "id": "siegfried-freund",
+     "text": [
+      "MUDr. Siegfried Freund, narozen 2. května 1869 v Novém Bydžově, pracoval jako praktický a ženský lékař v ulici 1. máje. V protokolu s uprchlíkem z pohraničí se označil za Čecha židovského vyznání, původně zaškrtnul českou národnost, která je však následně přeškrtnuta a tužkou doplněna německá národnost. V této situaci rovněž použil jméno Vítězslav místo Siegfried. Tento protokol byl sepsán 28. října 1938, kdy Siegfried s rodinou uprchl z Liberce, přičemž uvádí, že s sebou neměl žádný majetek.",
+      "Liberec opustil 25. září 1938 ze strachu z blížící se války. Necítil se bezpečně jakožto Čech židovského vyznání v oblasti, která mohla být obsazena Německem. Jedním z důvodů jeho obav byl i veřejný útok, který na něj v květnu 1938 podnikl krajský úřad SDP v Jablonci nad Nisou, kvůli pro-republikové aktivitě jeho syna. O přesunu do Prahy uvažoval již dříve, kde žily jeho dvě dcery, Charlotte a Marie, a syn Ludvík. V Praze žil z úspor a důchodu, lékařskou praxi zde neprovozoval a návrat do Liberce neplánoval. Siegfriedovi a jeho manželce bylo odebráno státní občanství Protektorátu Čechy a Morava.",
+      "Jeho poslední bydliště před deportací bylo v Praze XII, Hradešínská 31. Dne 22. prosince 1942 byl transportem Ck, číslo 15, deportován z Prahy do Terezína, spolu s více než tisícovkou osob, z nichž přežilo pouze 143. Siegfried Freund zemřel 16. listopadu 1943 v Terezíně."
+     ],
+     "coords": [
+      50.7659818,
+      15.0524332
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/1-maje/siegfried-freund.webp",
+      "w": 700,
+      "h": 653
+     },
+     "note": ""
+    },
+    {
+     "name": "Klara Freund",
+     "id": "klara-freund",
+     "text": [
+      "Klára Freundová, rozená Ledererová, se narodila 14. ledna 1878. Její poslední známá adresa před deportací byla v Praze XII, na Hradešínské ulici č. 31. Na konci prosince 1942 byla Klára Freundová deportována do Terezína transportem označeným Ck, číslo 16, což byl jiný transport než ten, kterým byl do Terezína převezen její manžel Siegfried Freund. Klára Freundová zemřela v Terezíně v polovině června 1944."
+     ],
+     "coords": [
+      50.7659818,
+      15.0524332
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/1-maje/klara-freund.webp",
+      "w": 700,
+      "h": 667
+     },
+     "note": ""
+    }
+   ],
+   "status": "polozen",
+   "published": "2024-11-06"
+  },
+  {
+   "slug": "bendlova-ulice",
+   "title": "Bendlova ulice",
+   "addr": "Bendlova 1130/15 a 1132/17",
+   "coords": [
+    50.7736966,
+    15.0784624
+   ],
+   "photo": {
+    "src": "img/bendlova-ulice/misto.webp",
+    "w": 1400,
+    "h": 763
+   },
+   "photo_sm": {
+    "src": "img/bendlova-ulice/misto-sm.webp",
+    "w": 700,
+    "h": 381
+   },
+   "videos": [],
+   "persons": [
+    {
+     "name": "Adele Königstein",
+     "id": "adele-konigstein",
+     "text": [
+      "Adele Königstein, rozená Schnitzerová se narodila 8. 8. 1892 ve Varnsdorfu. Byla dcerou továrníka Josefa Schitzera a jeho ženy Bedřišky. 17. ledna 1937 přišla rodina o manžela a otce JUDr. Rudolfa Königsteina. který se živil jako advokát a zastával funkci prvního viceprezidenta lóže Societé. Poslední kancelář před svou smrtí měl v paláci Dunaj. Rodina žila v Bendlově ulici čp. 15. Její mateřskou řečí byla Němčina, ale ovládala také francouzštinu a němčinu. Identifikovala se jako židovka izraelského vyznání. Na podzim 1938 opustila i s dcerou Liberec a v novém podnájmu v Praze pobývala od 29. 9. 1938. V liberecké bance měla údajně poukázky na 150 tis. Kč. Byla úřady 26. 4. 1939 shledána z mravního a politického hlediska jako nezávadná. Poslední známé místo bydliště před deportací byla Praha I, místo registrace v Protektorátu pak Praha VII, Veverkova 8. Deportovaná 24.10.1942 transportem Ca, č. 765, poté deportována do Osvětimi transportem pod označením By, č. 1678 (26. 10. 1942), zavražděna 26. 10. 1942 v Osvětimi."
+     ],
+     "coords": [
+      50.7736966,
+      15.0784624
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/bendlova-ulice/adele-konigstein.webp",
+      "w": 696,
+      "h": 700
+     },
+     "note": ""
+    },
+    {
+     "name": "Edith Königstein",
+     "id": "edith-konigstein",
+     "text": [
+      "Edith Königstein se narodila 6. dubna 1921. Do svého posledního dobrovolného bydliště v Praze I se přestěhovala s matkou 29. září 1938. V červnu 1939, ve svých osmnácti letech, studovala Edith českou školu užitých umění v Praze II. Před deportací do Terezína bydlela na adrese Praha VII, Veverkova 8. Dne 24. října 1942 byla deportována transportem Ca, č. 764, který zahrnoval 1004 osob, z nichž 888 válku nepřežilo.",
+      "O dva dny později, 26. října 1942, byla Edith transportována z Terezína do Osvětimi transportem By, č. 1677. Z celkového počtu 1867 deportovaných přežilo pouze 37 osob. Edith Königstein zemřela v koncentračním táboře ve věku pouhých 21 let."
+     ],
+     "coords": [
+      50.7736966,
+      15.0784624
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/bendlova-ulice/edith-konigstein.webp",
+      "w": 684,
+      "h": 700
+     },
+     "note": ""
+    },
+    {
+     "name": "Jaroslav Rosenbach",
+     "id": "jaroslav-rosenbach",
+     "text": [
+      "JUDr. Jaroslav Rosenbach působil jako právník v Reichenbergu, kde vedl advokátní kancelář na dnešním náměstí Dr. Edvarda Beneše, č.p. 23. Mimo svou právnickou činnost pracoval také jako přísežný tlumočník pro češtinu, němčinu a ruštinu.",
+      "V roce 1938, po zesílení antisemitských nálad v Liberci, se Jaroslav Rosenbach se svou rodinou uchýlil do obce Libníkovice v Královéhradeckém kraji. Odtud byli 25. července 1942 nuceně deportováni do ghetta v Terezíně, a to speciálním transportem Ez-St_31, č. 115, určeným výhradně pro členy rodiny Rosenbachových. Následoval další výjimečný transport 1. září 1942, kdy byli převezeni z Terezína do estonského Raasiku (transport Be, č. 2) – jediný transport z Terezína, který směřoval do Estonska. Po příjezdu do Raasiku byli všichni členové rodiny, s výjimkou dcery Anny, zavražděni při selekci."
+     ],
+     "coords": [
+      50.7737725,
+      15.0789789
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/bendlova-ulice/jaroslav-rosenbach.webp",
+      "w": 700,
+      "h": 686
+     },
+     "note": ""
+    },
+    {
+     "name": "Blanka Rosenbach",
+     "id": "blanka-rosenbach",
+     "text": [
+      "Blanka Rosenbachová, rozená 27. června 1896, byla manželkou Karla Rosenbacha a matkou tří dětí. Společně se svou rodinou prošla všemi nucenými transporty. Nejprve byli 25. července 1942 deportováni do ghetta v Terezíně a následně 1. září 1942 pokračovali z Terezína do estonského Raasiku v transportu Be, č. 2, což byl jediný transport z Terezína, který směřoval do Estonska. Po příjezdu do Raasiku byla Blanka Rosenbachová spolu s většinou své rodiny zavražděna nacisty."
+     ],
+     "coords": [
+      50.7737725,
+      15.0789789
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/bendlova-ulice/blanka-rosenbach.webp",
+      "w": 682,
+      "h": 700
+     },
+     "note": ""
+    },
+    {
+     "name": "Heřman Rosenbach",
+     "id": "herman-rosenbach",
+     "text": [
+      "Heřman Rosenbach, mladší syn rodiny Rosenbachových, byl deportován spolu s rodinou z Libníkovic. Na rozdíl od ostatních členů měl však v Protektorátu Čechy a Morava registrovanou odlišnou adresu – na Praze VIII, V Mezihoří 6. Spolu s rodinou prošel nejprve transportem do Terezína 25. července 1942 a poté 1. září 1942 transportem do estonského Raasiku, kde většina rodiny při příjezdu zahynula."
+     ],
+     "coords": [
+      50.7737725,
+      15.0789789
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/bendlova-ulice/herman-rosenbach.webp",
+      "w": 688,
+      "h": 700
+     },
+     "note": ""
+    },
+    {
+     "name": "Karel Rosenbach",
+     "id": "karel-rosenbach",
+     "text": [
+      "Karel Rosenbach, starší syn rodiny Rosenbachových, sdílel s rodinou těžkou cestu transportem na daleký severovýchod. Společně prošli deportací do ghetta v Terezíně, odkud byli 1. září 1942 posláni transportem do estonského Raasiku, jediným transportem z Terezína, který vedl do Estonska. Karel zemřel během selekce po příjezdu, společně s většinou své rodiny, ve věku pouhých 19 let."
+     ],
+     "coords": [
+      50.7737725,
+      15.0789789
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/bendlova-ulice/karel-rosenbach.webp",
+      "w": 681,
+      "h": 700
+     },
+     "note": ""
+    },
+    {
+     "name": "Anna Rosenbach",
+     "id": "anna-rosenbach",
+     "text": [
+      "Anna Rosenbachová byla jedinou členkou rodiny Rosenbachových, která přežila hrůzy holocaustu. Bylo jí pouhých 15 let, když byla společně s rodinou deportována. Po vraždě jejího otce, matky a obou bratrů v Estonsku ji čekala strastiplná cesta po dalších koncentračních táborech v Estonsku, Polsku a Německu. V táborech byla nucena pracovat v lesích, na polích, odklízet trosky po bombardování a pracovat v továrnách zbrojního průmyslu. Kromě nelidského zacházení a hladu musela čelit i krutým zimám a epidemii tyfu, které mnohé vězně připravily o život.",
+      "Ačkoliv Anna válku přežila, utrpěla nezměrné ztráty a prošla si nevýslovným utrpením. I proto jí dnes náleží vlastní Stolperstein (pamětní kámen), umístěný vedle kamenů připomínajících členy její rodiny, kteří se již domů nikdy nevrátili."
+     ],
+     "coords": [
+      50.7737725,
+      15.0789789
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/bendlova-ulice/anna-rosenbach.webp",
+      "w": 684,
+      "h": 700
+     },
+     "note": ""
+    }
+   ],
+   "status": "polozen",
+   "published": "2024-11-06"
+  },
+  {
+   "slug": "namesti-dr-edvarda-benese",
+   "title": "Náměstí Dr. Edvarda Beneše",
+   "addr": "nám. Dr. E. Beneše 2/10, 462/27 a 6/14",
+   "coords": [
+    50.7705216,
+    15.0584467
+   ],
+   "photo": {
+    "src": "img/namesti-dr-edvarda-benese/misto.webp",
+    "w": 1400,
+    "h": 966
+   },
+   "photo_sm": {
+    "src": "img/namesti-dr-edvarda-benese/misto-sm.webp",
+    "w": 700,
+    "h": 483
+   },
+   "videos": [],
+   "persons": [
+    {
+     "name": "Friedrich Sommer",
+     "id": "friedrich-sommer",
+     "text": [
+      "Friedrich Sommer, narozený 19. ledna 1875 poblíž Brna, studoval na pražské konzervatoři, kde byl doložen jako student v roce 1890. Profesní dráhu zahájil jako druhý dirigent v olomouckém Městském divadle (1899–1900), poté se stal prvním dirigentem opery (1900–1901). V říjnu 1905 se připojil k Městskému divadlu v Liberci (Reichenberg), kde působil jako dirigent až do roku 1922. Od roku 1906 zde společně s Karlem Krugem vedl divadlo a vytvořil úspěšný operní a dramatický program, který oslovoval široké publikum ochotné za kvalitní představení zaplatit. Pod jeho vedením se již před 1. světovou válkou uváděla Wagnerova díla jako Prsten Nibelungů a Tristan a Isolda.",
+      "Po smrti Karla Kruga v roce 1919 vedl divadlo společně s jeho vdovou Karolínou Krugovou. V roce 1920 založil vlastní hudební a divadelní agenturu, která se specializovala na koncerty, hostující představení a přednášky. V letech 1923–1925 a znovu 1929–1934 byl ředitelem libereckého divadla, kde v sezóně 1930/31 vystoupila jako Madame Butterfly japonská sopranistka Hat Hat Yuasa.",
+      "Po podepsání Mnichovské dohody v roce 1938 Sommer odešel z Liberce a uchýlil se do rodného Brna, kde žil u své sestry. Poslední známá adresa před deportací se také nacházela v Brně. Byl deportován transportem G s číslem 808, který 2. prosince 1941 vyrazil z Brna do Terezína a přepravil přes tisíc lidí. V roce 1943 byl následně z Terezína deportován do Osvětimi, kam dorazil těsně před Vánocemi."
+     ],
+     "coords": [
+      50.7705216,
+      15.0584467
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/namesti-dr-edvarda-benese/friedrich-sommer.webp",
+      "w": 684,
+      "h": 700
+     },
+     "note": ""
+    },
+    {
+     "name": "Oskar Basch",
+     "id": "oskar-basch",
+     "text": [
+      "Oskar Basch se narodil 7. listopadu 1879 v Linci. V roce 1934 se přestěhoval do Liberce z Karlových Varů a od roku 1936 zastával pozici ředitele libereckého městského divadla. Za jeho vedení byly na scénu uvedeny významné operní inscenace, včetně Smetanova *Dalibora* a Straussovy *Elektřy*. Jeho poslední známé bydliště před deportací byla Libnická 10, Praha XII.",
+      "Dne 12. února 1942 byl deportován transportem X s číslem 405 z Prahy do Terezína, který odvezl přes tisíc lidí, z nichž přežilo pouhých 86. Následně byl 11. března 1942 transportován pod označením Aa s číslem 339 do Izbice, kde byl zavražděn."
+     ],
+     "coords": [
+      50.7705117,
+      15.0586466
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/namesti-dr-edvarda-benese/oskar-basch.webp",
+      "w": 691,
+      "h": 700
+     },
+     "note": ""
+    },
+    {
+     "name": "Walter Schnürmacher",
+     "id": "walter-schnurmacher",
+     "text": [
+      "JUDr. Walter Schnürmacher se narodil 26. srpna 1905. Jeho otec Wilhelm, původem z Rakouska, se do Liberce přestěhoval v roce 1887 a působil zde na významných postech. V letech 1900 až 1911 vykonával funkci předsedy místní náboženské obce a v letech 1910 až 1916 zastával post zástupce náboženské obce v krajské školní radě a reprezentoval zemskou židovskou organizaci. Wilhelm Schnürmacher vlastnil vilu v dnešní Horově ulici a společně se synem Walterem vedli advokátní kancelář na náměstí Dr. E. Beneše.",
+      "Před deportací bylo jejich poslední známé bydliště v Praze XIII, třída Krále Jiřího 791. Dne 2. července 1942 byli oba deportováni transportem AAl z Prahy do Terezína a o 26 dní později z Terezína do Baranovič. Transport měl původně směřovat do Minsku, avšak kvůli masové vyhlazovací akci byl zastaven v Baranovičích. Lidé, kteří vystoupili, byli přesvědčeni, že na ně čeká přestávka s teplým jídlem. Část z nich byla na místě postřílena, jiní skončili v pojízdných plynových komorách. Z tisíce deportovaných nikdo nepřežil; JUDr. Walter Schnürmacher byl zavražděn spolu s ostatními dne 28. července 1942."
+     ],
+     "coords": [
+      50.768902,
+      15.0579551
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/namesti-dr-edvarda-benese/walter-schnurmacher.webp",
+      "w": 700,
+      "h": 695
+     },
+     "note": ""
+    },
+    {
+     "name": "Alfred Kraus",
+     "id": "alfred-kraus",
+     "text": [
+      "O Alfredu Krausovi je známo jen málo informací. Jeho jméno se objevuje v jedné básni, která poskytuje stručné svědectví o jeho životě. Víme, že byl Rom, a dosud (k roku 2019) zůstává jedinou romskou obětí v Liberci, která má svůj vlastní „Kámen zmizelých“."
+     ],
+     "coords": [
+      50.7690914,
+      15.0573367
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/namesti-dr-edvarda-benese/alfred-kraus.webp",
+      "w": 687,
+      "h": 700
+     },
+     "note": ""
+    }
+   ],
+   "status": "polozen",
+   "published": "2024-11-06"
+  },
+  {
+   "slug": "husova",
+   "title": "Husova ulice",
+   "addr": "Husova 986/89",
+   "coords": [
+    50.7730994,
+    15.0793605
+   ],
+   "photo": {
+    "src": "img/husova/misto.webp",
+    "w": 1400,
+    "h": 1056
+   },
+   "photo_sm": {
+    "src": "img/husova/misto-sm.webp",
+    "w": 700,
+    "h": 528
+   },
+   "videos": [
+    {
+     "id": "qjyWfqAE99w",
+     "title": "Stolpersteine na Husově ulici v Liberci: Příběh rodiny Steinerových📜"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Margharete Steiner",
+     "id": "margharete-steiner",
+     "text": [
+      "Margharete Steiner, rozená Guth, se narodila 21. června 1897 v Liberci. Její rodiče byli Friedrich Guth (narozený 7. května 1871) a Marie Králová (narozena 10. března 1871). Měla jednoho bratra jménem Johann, který se narodil 31. října 1898. Provdala se za Josefa Steinera (1885-1933) z Holešovic. Pár měl tři děti, Alice (nar. 1921), Suzanne (nar. 1924) a Peter (nar. 1926). Steinerovi žili z výdělků rodinné textilní firmy. Tato firma má své kořeny v roce 1894 kdy Filipp Kral založil firmu Philipp Kral a Comp. s mechanickou tkalcovnou v Horní Rokytnici, která se stala uznávanou obchodní firmou se suknem na Liberecku.",
+      "Roku 1916 Filipp Kral zemřel a firma připadla jeho švagrovi Friedrichu Guthovi, čili otci Margharety. Ten do firmy přibral svého syna Hanse a zetě Josefa Steinera a společně firmu značně rozšířili. O jejich zámožnosti svědčí vila 986/89 na dnešní Husově ulici, kde žily rodiny Hanse Gutha a Josefa Steinera. Poslední adresa rodiny před deportací byla v Praze VII. Poté byla Margharete deportována do koncentračního tábora v Terezíně, konkrétně 4. září 1942. O čtyři dny později byla Margharete deportována do vyhlazovacího tábora Malý Trostinec. Zde byla Margharete Steiner a její potomci zavražděni ve věku 16, 18 a 21 let. Její matka Matylda Baronová Guth (narozená 10. prosince 1869) byla deportována 15. října 1942 transportem Bv z Terezína do vyhlazovacího tábora Treblinka. Její bratr byl zavražděn v Osvětimi 3. července 1943. Její otec byl pravděpodobně také zavražděn. Osud její švagrové a jejího synovce Harryho Guth, který se narodil 22. června 1928, není jasný."
+     ],
+     "coords": [
+      50.7730994,
+      15.0793605
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/husova/margharete-steiner.webp",
+      "w": 700,
+      "h": 687
+     },
+     "note": ""
+    },
+    {
+     "name": "Alice Steiner",
+     "id": "alice-steiner",
+     "text": [
+      "Alice Steinerová, nejstarší dcera Margarety Steinerové, narozená 26. 3. 1921 byla během války deportována transportem nejdříve do Terezína, poté transportem Bk, č. 226 do Malého Trostince, kde byla 8. 9. 1942 zavražděna."
+     ],
+     "coords": [
+      50.7730994,
+      15.0793605
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/husova/alice-steiner.webp",
+      "w": 691,
+      "h": 700
+     },
+     "note": "Původní web odkazoval omylem na Pražskou ulici; opraveno na adresu rodiny (Husova)."
+    },
+    {
+     "name": "Suzanne Steiner",
+     "id": "suzanne-steiner",
+     "text": [
+      "Suzanne Steinerová se narodila 18. 7. 1924 a během války byla stejně jako její sourozenci deportována do Terezína, poté transportem Bk, č. 226 do Malého Trostince v Bělorusku, kde byla 8. 9. 1942 zavražděna."
+     ],
+     "coords": [
+      50.7730994,
+      15.0793605
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/husova/suzanne-steiner.webp",
+      "w": 684,
+      "h": 700
+     },
+     "note": "Původní web odkazoval omylem na Pražskou ulici; opraveno na adresu rodiny (Husova)."
+    },
+    {
+     "name": "Peter Steiner",
+     "id": "peter-steiner",
+     "text": [
+      "Peter Steiner se narodil 4. 2. 1926. Jeho rodiči byli Josef Steiner, který zemřel v roce 1933 a Margharete Guth. Měl dvě sestry, Alice (narozena 1921) a Suzanne (narozena 1924). Po převzetí moci národními socialisty musela rodina opustit Liberec. Poslední domovská adresa rodiny před deportací byla v Praze VII. Dne 10. 8. 1942 byl tehdy šestnáctiletý Peter Steiner deportován do Terezína. 4. 9. 1942 dorazily do tábora také jeho matka a dvě sestry. O čtyři dny později, 8. září 1942, byli všichni čtyři členové rodiny deportováni do vyhlazovacího tábora Malý Trostinec. Tam byl Peter Steiner, jeho matka i sestry, zavražděni nacisty."
+     ],
+     "coords": [
+      50.7730994,
+      15.0793605
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/husova/peter-steiner.webp",
+      "w": 696,
+      "h": 700
+     },
+     "note": "Původní web odkazoval omylem na Pražskou ulici; opraveno na adresu rodiny (Husova)."
+    }
+   ],
+   "status": "polozen",
+   "published": "2024-09-06"
+  },
+  {
+   "slug": "jablonecka",
+   "title": "Jablonecká ulice",
+   "addr": "Jablonecká 7/22",
+   "coords": [
+    50.7679926,
+    15.0640129
+   ],
+   "photo": {
+    "src": "img/jablonecka/misto.webp",
+    "w": 1400,
+    "h": 868
+   },
+   "photo_sm": {
+    "src": "img/jablonecka/misto-sm.webp",
+    "w": 700,
+    "h": 434
+   },
+   "videos": [
+    {
+     "id": "m0F-7sBPGOY",
+     "title": "Stolpersteine v Liberci: Osud Otty a Anny Goltzových 🕯️"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Otto Goltz",
+     "id": "otto-goltz",
+     "text": [
+      "Otto Goltz se narodil ve Vídni 5. 12. 1865. Následovně se přestěhoval na Moravu, kde se seznámil se svou ženou Annou. Ti se posléze společně přemístili do Liberce. Zde působil jako místopředseda Hlavního spolku německého průmyslu. Byl majitelem textilních firem Sigmund Goldsmied a Weigsdorfer Textilwerke AG, které se zaměřovali se na výrobu a export látek všeho druhu. Jistou dobu také působil jako člen Správní komise obchodní a průmyslové komory. V září 1938 utekl na Moravu, odkud pocházela jeho manželka. Následovně nějakou dobu působil v Praze, jelikož jeho poslední adresa v Protektorátu byla vedena na Praze XII, v ulici Římská číslo 35. Dne 9. 7. 1942 byl transportem AAp převezen z Prahy do Terezína, kde dne 4. 12. 1942 umírá."
+     ],
+     "coords": [
+      50.7679926,
+      15.0640129
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/jablonecka/otto-goltz.webp",
+      "w": 699,
+      "h": 700
+     },
+     "note": ""
+    },
+    {
+     "name": "Anna Goltz",
+     "id": "anna-goltz",
+     "text": [
+      "Anna Goltzová se narodila 1. 3. 1871. Byla manželkou Libereckého továrníka Otty Goltze. Její poslední adresa v Protektorátu byla vedena na Praze XII, v ulici Římská číslo 35. Byla transportována společně s manželem 9. 7. 1942 transportem AAp z Prahy do Terezína. Následovně byla již sama, 11 dní po smrti svého manžela, převezena 15. 12. 1943 transportem Dr do Osvětimi, kde 27. 12. 1943 zemřela."
+     ],
+     "coords": [
+      50.7679926,
+      15.0640129
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/jablonecka/anna-goltz.webp",
+      "w": 473,
+      "h": 493
+     },
+     "note": ""
+    }
+   ],
+   "status": "polozen",
+   "published": "2024-09-06"
+  },
+  {
+   "slug": "kozinova",
+   "title": "Kozinova ulice",
+   "addr": "Kozinova 693/10",
+   "coords": [
+    50.7764665,
+    15.0573732
+   ],
+   "photo": {
+    "src": "img/kozinova/misto.webp",
+    "w": 1400,
+    "h": 979
+   },
+   "photo_sm": {
+    "src": "img/kozinova/misto-sm.webp",
+    "w": 700,
+    "h": 489
+   },
+   "videos": [],
+   "persons": [
+    {
+     "name": "Františka Pokorná",
+     "id": "frantiska-pokorna",
+     "text": [
+      "Františka Sara Pokorná, rozená Karlsteinová se narodila 6. 10. 1879. Matka Františky Pokorné se jmenovala Magda Karlsteinová, narozena v roce 1858. Jejím posledním bydlištěm před deportací byl Nový Bydžov. Během války byla 13. 6. 1942 deportována s transportem označeným AAd, č. 307 z Kolína do Terezína. V tomto zařízení zůstala zhruba 4 měsíce a poté byla přesunuta transportem pod označením By, č. 680 z Terezína do Osvětimi – Birkenau, konkrétně 26.10.1942. Zde byla nacisty zavražděna. Stejnými transporty byla deportována i její matka Magda Karlsteinová.",
+      "Tato informace je založena na seznamu vězňů tábora Terezín, který se nachází v Terezínské památné knize."
+     ],
+     "coords": [
+      50.7764665,
+      15.0573732
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/kozinova/frantiska-pokorna.webp",
+      "w": 684,
+      "h": 700
+     },
+     "note": ""
+    }
+   ],
+   "status": "polozen",
+   "published": "2024-09-06"
+  },
+  {
+   "slug": "masarykova",
+   "title": "Masarykova ulice",
+   "addr": "Masarykova 522/15",
+   "coords": [
+    50.7734593,
+    15.0663285
+   ],
+   "photo": {
+    "src": "img/masarykova/misto.webp",
+    "w": 1400,
+    "h": 961
+   },
+   "photo_sm": {
+    "src": "img/masarykova/misto-sm.webp",
+    "w": 700,
+    "h": 481
+   },
+   "videos": [],
+   "persons": [
+    {
+     "name": "Berta Soyková",
+     "id": "berta-soykova",
+     "text": [
+      "Berta Soyková, rozená Kohnová se narodila 1. 1. 1864 v Praze. Zde také na Praze I. bydlela, a to na Dlouhé třídě č.p. 922. Posledním známým bydlištěm před deportací je Praha XII a také Praha I – Na Perštýně č. 2. Berta Soyková byla deportována transportem AAs, č. 289 20. 7. 1942 z Prahy do Terezína. V polovině prosince následujícího roku jí transport Dr, č. 1902 dopravil do Osvětimi, kde Berta Soyková zavražděna 27. 12. 1943. Stolperstein Berty Soykové lze najít i v Praze."
+     ],
+     "coords": [
+      50.7734593,
+      15.0663285
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/masarykova/berta-soykova.webp",
+      "w": 700,
+      "h": 700
+     },
+     "note": ""
+    },
+    {
+     "name": "Ludvík Soyka",
+     "id": "ludvik-soyka",
+     "text": [
+      "Ludvík Soyka se narodil 9. 5. 1867 v Liberci. Jeho rodina však pocházela ze západních Čech. Rodina se živila výrobou a prodejem destilátů a vín již od roku 1854, kdy otec Ludvíka Soyky (Eduard Soyka) založil v Barvířské ulici čp. 15 rodinný velkoobchod s vínem a destiláty.",
+      "Ludvík Soyka bydlel také v Praze v ulici Dlouhá č.p 11. Ludvík Soyka si vzal za manželku Melanii rozenou Bergmannovou. Během války pracoval jako náměstek ředitele banky. Ludvíka Soyku přesunuli z Prahy do Terezína transportem AAs 20. 7. 1942. Posléze byl 25. 8. 1942 deportován transportem označeným Bc do Malého Trostince na území Běloruska. Zde byl nacisty zavražděn."
+     ],
+     "coords": [
+      50.7734593,
+      15.0663285
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/masarykova/ludvik-soyka.webp",
+      "w": 700,
+      "h": 700
+     },
+     "note": ""
+    },
+    {
+     "name": "Melania Soyková",
+     "id": "melania-soykova",
+     "text": [
+      "Melania Soyková, rozená Bergmannová se narodila 23. 4. 1879. Posledním známým bydlištěm byla Praha I, ulice Dlouhá č. p. 7. Nejdříve byla deportována transportem AAs, č. 291 20. 7. 1942 z Prahy do Terezína. Po více než měsíci (25. 8. 1942) byla deportována s transportem Bc, č. 606 do Malého Trostince, kde byla zavražděna."
+     ],
+     "coords": [
+      50.7734593,
+      15.0663285
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/masarykova/melania-soykova.webp",
+      "w": 682,
+      "h": 700
+     },
+     "note": ""
+    }
+   ],
+   "status": "polozen",
+   "published": "2024-09-06"
+  },
+  {
+   "slug": "na-ladech",
+   "title": "Na Ladech",
+   "addr": "Na Ladech 526/31",
+   "coords": [
+    50.7703608,
+    15.0531625
+   ],
+   "photo": {
+    "src": "img/na-ladech/misto.webp",
+    "w": 1400,
+    "h": 1145
+   },
+   "photo_sm": {
+    "src": "img/na-ladech/misto-sm.webp",
+    "w": 700,
+    "h": 572
+   },
+   "videos": [],
+   "persons": [
+    {
+     "name": "Ester Fischler",
+     "id": "ester-fischler",
+     "text": [
+      "Ester Fischler se narodila v polském Przemyslu 10. 3. 1864. Byla hospodyní a později se provdala za muže jménem Eliezer. Před 2. světovou válkou žila v Liberci a za války v Poděbradech. Poděbrady byly také jejím posledním bydlištěm před deportací, která proběhla 9. 6. 1942 transportem AAc, který putoval z Kolína do Terezína. Posléze byla ještě deportována 15. 12. 1943 transportem pod označením Dr do Osvětimi, kde byla následně zavražděna 1. 2. 1943.",
+      "Tato informace je založena na stránce výpovědi předložené jejím vnukem Yaakovem Vakhtelem Wachtelem."
+     ],
+     "coords": [
+      50.7703608,
+      15.0531625
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/na-ladech/ester-fischler.webp",
+      "w": 700,
+      "h": 700
+     },
+     "note": ""
+    }
+   ],
+   "status": "polozen",
+   "published": "2024-09-06"
+  },
+  {
+   "slug": "prazska",
+   "title": "Pražská ulice",
+   "addr": "Pražská 36/152",
+   "coords": [
+    50.7674174,
+    15.0562242
+   ],
+   "photo": {
+    "src": "img/prazska/misto.webp",
+    "w": 1400,
+    "h": 1208
+   },
+   "photo_sm": {
+    "src": "img/prazska/misto-sm.webp",
+    "w": 700,
+    "h": 604
+   },
+   "videos": [],
+   "persons": [
+    {
+     "name": "Josef Treulich",
+     "id": "josef-treulich",
+     "text": [
+      "Josef Treulich se narodil v Čechách 24. 8. 1879. Byl manažerem banky a oženil se s Hedwigou, rozenou Taussigovou. Před 2. světovou válkou žil v Liberci v Československu kam přišel již v roce 1918. Byl také posledním předsedou náboženské obce a bydlel v ulici Pražská, č.p. 36. Během války žil v Praze, konkrétně na Praze XII, v ulici Korunní 34. Byl deportován transportem AAv 30. 7. 1942 z Prahy do Terezína. Poté byl deportován transportem Eq 12. 10. 1944 z Terezína do Osvětimi, kde byl 16. 10. 1944 zavražděn."
+     ],
+     "coords": [
+      50.7674174,
+      15.0562242
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/prazska/josef-treulich.webp",
+      "w": 700,
+      "h": 700
+     },
+     "note": ""
+    },
+    {
+     "name": "Hedwiga Treulichová",
+     "id": "hedwiga-treulichova",
+     "text": [
+      "Hedwiga Treulichová, rozená Taussigová se narodila 19. 6. 1886 a její poslední známé bydliště před deportací byla Praha XII, Korunní 34. Hedwiga byla transportována, stejně jako její dcera a manžel, transportem AAv 30. 7. 1942 z Prahy do Terezína a poté deportována transportem Eq 12. 10. 1944 do Osvětimi. V ten samý den zde byla zavražděna nacisty."
+     ],
+     "coords": [
+      50.7674174,
+      15.0562242
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/prazska/hedwiga-treulichova.webp",
+      "w": 689,
+      "h": 700
+     },
+     "note": ""
+    },
+    {
+     "name": "Hannah Luise Treulich",
+     "id": "hannah-luise-treulich",
+     "text": [
+      "Hannah Luise Treulich se narodila v Liberci v Československu Josefovi a Hedwice Treulichovým 11. 12. 1917. Byla samostatně výdělečně činná a svobodná. Před 2. světovou válkou žila v Liberci. Poslední známou adresou v Protektorátu byla Praha XII, Korunní 34. Následně byla deportována do Terezína z Prahy, stejně jako její rodiče. Transportem označeným Eq se v první polovině října 1944 dostala do Osvětimi, kde byla v den příjezdu zavražděna."
+     ],
+     "coords": [
+      50.7674174,
+      15.0562242
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/prazska/hannah-luise-treulich.webp",
+      "w": 697,
+      "h": 700
+     },
+     "note": ""
+    }
+   ],
+   "status": "polozen",
+   "published": "2024-09-03"
+  },
+  {
+   "slug": "gutenbergova",
+   "title": "Gutenbergova ulice",
+   "addr": "Gutenbergova 272/5",
+   "coords": [
+    50.7687072,
+    15.062023
+   ],
+   "approx": false,
+   "photo": {
+    "src": "img/gutenbergova/misto.webp",
+    "w": 1400,
+    "h": 864
+   },
+   "photo_sm": {
+    "src": "img/gutenbergova/misto-sm.webp",
+    "w": 700,
+    "h": 432
+   },
+   "videos": [],
+   "persons": [
+    {
+     "name": "Alois Soudek",
+     "id": "alois-soudek",
+     "text": [
+      "Alois Soudek se narodil 3. 3. 1860 v Hroubovicích u Chrudimi. V dokumentech označován za \"majetného\". Mimo jiné bydlel také v Praze, konkrétně v roce 1941 a to ve Schwerinově ulici 132. Alois byl transportován z Prahy do Terezína transportem AAs, pod číslem 286 dne 20. 7. 1942, poté do Treblinky 19. 10. stejného rok. V tomto koncentračním táboře byl nakonec zavražděn."
+     ],
+     "coords": [
+      50.7687072,
+      15.062023
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/gutenbergova/alois-soudek.webp",
+      "w": 700,
+      "h": 688
+     },
+     "note": ""
+    },
+    {
+     "name": "Berta Soudková",
+     "id": "berta-soudkova",
+     "text": [
+      "Berta Soudková se narodila 6. 4. 1866. Její poslední známou adresou před deportací byla Praha XI, Schwerinova 139. Deportována byla stejným transportem jako její manžel pod označením Bw dne 19. 10. 1942 z Terezína do Treblinky. Zde byla v ten samý den zavražděna."
+     ],
+     "coords": [
+      50.7687072,
+      15.062023
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/gutenbergova/berta-soudkova.webp",
+      "w": 692,
+      "h": 700
+     },
+     "note": ""
+    }
+   ],
+   "status": "polozen",
+   "announced": [],
+   "published": null
+  },
+  {
+   "slug": "holeho",
+   "title": "Holého ulice",
+   "addr": "Holého 843/8",
+   "coords": [
+    50.7784757,
+    15.0670291
+   ],
+   "approx": false,
+   "photo": {
+    "src": "img/holeho/misto.webp",
+    "w": 1050,
+    "h": 1400
+   },
+   "photo_sm": {
+    "src": "img/holeho/misto-sm.webp",
+    "w": 525,
+    "h": 700
+   },
+   "videos": [],
+   "persons": [
+    {
+     "name": "Josefína Ledererová",
+     "id": "josefina-ledererova",
+     "text": [
+      "Josefína Ledererová, rozená Bendová se narodila 28. 11. 1876. Dcera Salomona a Rosy (Růženy) Bendových, manželka Josefa Lederera. Josefína měla 7 sourozenců. Posledním známým bydlištěm před deportací byla Sázava, přičemž místo registrace v Protektorátu byly Uhlířské Janovice. Deportována byla transportem AAd, č. 257 v polovině června 1942, který směřoval z Kolína do Terezína. V tomto transportě bylo deportováno přes 700 osob, přičemž jich přežilo pouze 63. Následně byla přesunuta transportem Bx, č. 1097 do Treblinky, kde byla 22. 10. 1942 zavražděna. Tento transport nepřežil z více než dvou tisíc lidí nikdo."
+     ],
+     "coords": [
+      50.7784757,
+      15.0670291
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/holeho/josefina-ledererova.webp",
+      "w": 697,
+      "h": 700
+     },
+     "note": ""
+    }
+   ],
+   "status": "polozen",
+   "announced": [],
+   "published": null
+  },
+  {
+   "slug": "na-okruhu",
+   "title": "Na Okruhu",
+   "addr": "Na Okruhu 907/13 a 937/15",
+   "coords": [
+    50.7786751,
+    15.0679963
+   ],
+   "approx": false,
+   "photo": {
+    "src": "img/na-okruhu/misto.webp",
+    "w": 1400,
+    "h": 927
+   },
+   "photo_sm": {
+    "src": "img/na-okruhu/misto-sm.webp",
+    "w": 700,
+    "h": 463
+   },
+   "videos": [],
+   "persons": [
+    {
+     "name": "Robert Benda",
+     "id": "robert-benda",
+     "text": [
+      "Robert Benda, Čech židovského vyznání, působil v Liberci jako spolumajitel firmy Bratří Bendů, která vyráběla blůzy, zástěry, sukně, dětské oděvy a prádlo z tkanin všeho druhu. Robert Benda se narodil 15. 11. 1885 v Dymokurech. Jeho rodiči byli Salomon Benda (1843-1890) a jeho manželka Rosa, rozená Putzker (narozena 1852 v Hořicích). Měl šest sester a bratra Richarda. Otec zemřel velmi brzy. V roce 1900 se vdova Bendova se svými dětmi přestěhovala do Reichenbachu, kde se její dcera Ida oženila s rozšířenou rodinou Ledererů z Bukoviny. V roce 1911 založili bratři na Bahnhofstrasse obchod s oblečením a galanterií, který nazvali Bratři Bendové. Robert Benda se oženil s Else Frank (narozena 1893). Oba bratři také vlastnili domy sousedící s obchodním domem na Hradzenské ulici 18/99. Robert Benda a manželka žili v krásné vile v ulici Na 907/13.",
+      "Firma musela své působení v Liberci zrušit v květnu 1938 z politických důvodů a byla přesunuta do Prahy. V červenci 1938 oba bratři opustili Liberec i se svými rodinami. Robert Benda měl 2 syny, Jindřicha narozeného 28. října 1919 a Jindřicha narozeného 14. ledna 1914, který působil jako četař aspirant u 22. pěšího pluku. Z Liberce si rodina přivezla bytové zařízení, tovární zařízení a zásoby zboží. Liberec opustil pro svoje vlastenecké smýšlení, neboť zaměstnával téměř výhradně české zaměstnance a účastnil se veřejně prvorepublikových akcí. Uvádí, že byl pronásledován a že jeho setrvání v Liberci by pro něj a jeho rodinu znamenalo ohrožení na životech. Na podzim roku 1938 při příležitosti anexe tzv. Sudetenlandu nacistickým Německem utekli bratři i se svými manželkami z Liberce. Veškerý jejich majetek byl vyvlastněn. Do jejich vily se nastěhoval Reichsgauleiter, poslanec Reichstagu a SS-Standartenführer Rudolf Schicketanz.",
+      "2. ledna 1938 bylo povoleno přesunout textilní výrobu firmy Bratří Bendů do Lysé nad Labem a zřízení prodení skladu a kanceláře na Praze II. Žádost byla podána již 15. září 1938. Podmínkou pro povolení výroby bylo zaměstnávat výhradně občany české národnosti a zároveň vedení firmy měli obstarávat rovněž češi. Ve vedení firmy pokračoval se svým bratrem a v firma zaměstnávala na konci února 1939 350 zaměstnanců. Robert Benda se pomocí argumentace o významu své firmy snažil nabýt povolení k pobytu v hlavním městě.",
+      "Poslední domovská adresa dvojice Bendů byla před deportací na Praze XII, Grimmova 6. 26. 10. 1941 byli Else a Robert Benda deportováni transportem C z Prahy do ghetta v Lodži. Celkem bylo tímto transportem deportováno 1000 osob z nichž 935 zahynulo. Následující rok byli oba nacistickým režimem zavražděni tam nebo v nedalekém vyhlazovacím táboře.",
+      "Sestra Roberta Bendy - Ida, její manžel Emil Lederer, jejich pět dětí, sestra Mathilda a tři děti sestry Emilie byly zavražděni v Osvětimi, Izbici, Mauthausenu, Trawniki a v Ujazdow u Lublinu. Rodina Richarda Bendy, přežila Šoa včetně manželky a syna."
+     ],
+     "coords": [
+      50.7786751,
+      15.0679963
+     ],
+     "addr": "Na Okruhu 907/13",
+     "sources_note": [],
+     "image": {
+      "src": "img/na-okruhu/robert-benda.webp",
+      "w": 699,
+      "h": 700
+     },
+     "note": ""
+    },
+    {
+     "name": "Else Bendová",
+     "id": "else-bendova",
+     "text": [
+      "Else Bendová, rozená Frank se narodila 3. 11. 1893. Její křestní jméno je také někdy uváděno jako Elisabeta nebo Lisa. Oženila se s majitelem firmy Robertem Bendou a stala se hospodyní. Poslední domovská adresa páru Bendů před deportací byla na Praze XII, Grimmova 6. Dne 26. října 1941 byli Elsa a Robert Benda deportováni transportem C z Prahy do lodžského ghetta. Jeho přepravní číslo bylo 700 z 1000. Následující rok byli oba nacistickým režimem zavražděni v Lodži či v nedalekém vyhlazovacím táboře."
+     ],
+     "coords": [
+      50.7786751,
+      15.0679963
+     ],
+     "addr": "Na Okruhu 907/13",
+     "sources_note": [],
+     "image": {
+      "src": "img/na-okruhu/else-bendova.webp",
+      "w": 700,
+      "h": 685
+     },
+     "note": ""
+    },
+    {
+     "name": "Paul Fischl",
+     "id": "paul-fischl",
+     "text": [
+      "Paul Fischl byl syn obchodníka s kovovým zbožím Wilhelma Fishla, který společně se svým bratrancem Edmundem Roubitschkem provozoval firmu Roubitschek a Fischl. Wilhelm zemřel roku 1922 a jeho podíl ve firmě připadl jeho synovi Waltrovi. Waltrův osud byl přívětivější než osud jeho bratra, neboť se mu povedlo uprchnout do USA a zde umírá pod jménem Walter Jack Fishell v roce 1975. Paul Fischl se živil jako chemik a provozoval technickou kancelář. Patřila mu vila Na Okruhu 937/15. Poté se nejspíše pokusil spolu s rodinou vyhnout německé okupaci útěkem do Jugoslávie. Zde jej i s celou rodinou potkal neblahý osud, kdy celá rodina zahynula během leteckých útoků Luftwaffe, které byly součástí tzv. Dubnové války."
+     ],
+     "coords": [
+      50.7788221,
+      15.0677293
+     ],
+     "addr": "Na Okruhu 937/15",
+     "sources_note": [],
+     "image": {
+      "src": "img/na-okruhu/paul-fischl.webp",
+      "w": 696,
+      "h": 700
+     },
+     "note": ""
+    },
+    {
+     "name": "Gertrude Fischlová",
+     "id": "gertrude-fischlova",
+     "text": [
+      "Gertrude Fischlová, rozená Lillingová se narodila 3.srpna 1899 a zemřela na útěku při náletu německého letectva v roce 1941."
+     ],
+     "coords": [
+      50.7788221,
+      15.0677293
+     ],
+     "addr": "Na Okruhu 937/15",
+     "sources_note": [],
+     "image": {
+      "src": "img/na-okruhu/gertrude-fischlova.webp",
+      "w": 700,
+      "h": 697
+     },
+     "note": ""
+    },
+    {
+     "name": "Liese Fischlová",
+     "id": "liese-fischlova",
+     "text": [
+      "Liese Fischlová se narodila 19.9. 1921 a zemřela stejným způsobem jako Gertruda Fischlová a Paul Fischl - na útěku v roce 1941 při náletu německého letectva."
+     ],
+     "coords": [
+      50.7788221,
+      15.0677293
+     ],
+     "addr": "Na Okruhu 937/15",
+     "sources_note": [],
+     "image": {
+      "src": "img/na-okruhu/liese-fischlova.webp",
+      "w": 700,
+      "h": 692
+     },
+     "note": ""
+    }
+   ],
+   "status": "polozen",
+   "announced": [],
+   "published": null
+  },
+  {
+   "slug": "u-vody",
+   "title": "U Vody",
+   "addr": "U Vody 4 (dům byl zbořen)",
+   "coords": [
+    50.767116,
+    15.0500692
+   ],
+   "approx": true,
+   "photo": {
+    "src": "img/u-vody/misto.webp",
+    "w": 1400,
+    "h": 532
+   },
+   "photo_sm": {
+    "src": "img/u-vody/misto-sm.webp",
+    "w": 700,
+    "h": 266
+   },
+   "videos": [],
+   "persons": [
+    {
+     "name": "Tila Lieberová",
+     "id": "tila-lieberova",
+     "text": [
+      "Tila Lieberová se narodila roku 1897. Jejím posledním známým bydlištěm byly Poděbrady. Tila Lieberová byla deportována transportem AAc, č. 201 v červnu 1942, který směřoval z Kolína do Terezína. V něm bylo deportováno přes 700 osob, z nichž přežilo jen 29. Poté byla přemístěna transportem Cs, č. 205 v lednu 1943 z Terezína do Osvětimi. Zavražděna byla v polovině prosince 1943 v Osvětimi."
+     ],
+     "coords": [
+      50.767116,
+      15.0500692
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/u-vody/tila-lieberova.webp",
+      "w": 697,
+      "h": 700
+     },
+     "note": ""
+    },
+    {
+     "name": "Josef Fischler",
+     "id": "josef-fischler",
+     "text": [
+      "Josef Fischler se narodil v roce 1892. Během války byl dne 1. 2. 1942 deportován transportem Cu z Terezína do Osvětimi Birkenau, kde byl 15. 12. 1942 zavražděn."
+     ],
+     "coords": [
+      50.767116,
+      15.0500692
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/u-vody/josef-fischler.webp",
+      "w": 685,
+      "h": 700
+     },
+     "note": ""
+    },
+    {
+     "name": "Hermann Fischler",
+     "id": "hermann-fischler",
+     "text": [
+      "Hermann Fischler se narodil v roce 1898 v Polsku. Syn obchodníka se suknem a střižným zbožím Lazara Fischlera. Za války pobýval v Rakousku. Transportován byl však z Polska do koncentračního tábora Dachau, kde je v roce 1941 zavražděn."
+     ],
+     "coords": [
+      50.767116,
+      15.0500692
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/u-vody/hermann-fischler.webp",
+      "w": 700,
+      "h": 700
+     },
+     "note": ""
+    },
+    {
+     "name": "Hana Fischlerová",
+     "id": "hana-fischlerova",
+     "text": [
+      "Hana Fischlerová se narodila 8. 6. 1903. Jejím posledním známým bydlištěm byla Praha, ulice Mánesova č.p. 74. Hana Fischlerová byla deportována 3. 8. 1942 transportem označeným AAw. č. 471 z Prahy do Terezína a poté do Osvětimi, kde byla 1. 2. 1943 nacisty zavražděna."
+     ],
+     "coords": [
+      50.767116,
+      15.0500692
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/u-vody/hana-fischlerova.webp",
+      "w": 688,
+      "h": 700
+     },
+     "note": ""
+    }
+   ],
+   "status": "polozen",
+   "announced": [],
+   "published": null,
+   "note": "Ester Fischlerová je v seznamu u této adresy i v ulici Na Ladech – ověřujeme, zda jde o jednu osobu."
+  },
+  {
+   "slug": "udolni",
+   "title": "Údolní ulice",
+   "addr": "Údolní 903/7",
+   "coords": [
+    50.7791668,
+    15.0705751
+   ],
+   "approx": false,
+   "photo": null,
+   "photo_sm": null,
+   "videos": [],
+   "persons": [],
+   "status": "nejasne",
+   "announced": [
+    "Elise Perlmannová",
+    "Gertrude Erika Perlmannová",
+    "Hans Peter Perlmann"
+   ],
+   "published": null,
+   "note": "Pokládka byla ohlášena na podzim 2019. Ověřujeme, zda kameny leží."
+  },
+  {
+   "slug": "vitezna",
+   "title": "Vítězná ulice",
+   "addr": "Vítězná 731/22",
+   "coords": [
+    50.7754207,
+    15.0673033
+   ],
+   "approx": false,
+   "photo": null,
+   "photo_sm": null,
+   "videos": [],
+   "persons": [],
+   "status": "nejasne",
+   "announced": [
+    "Wilhelm Schur"
+   ],
+   "published": null,
+   "note": "Pokládka byla ohlášena na podzim 2019. Ověřujeme, zda kameny leží."
+  },
+  {
+   "slug": "zakopnicka",
+   "title": "Zákopnická ulice",
+   "addr": "Zákopnická 360/13",
+   "coords": [
+    50.7840726,
+    15.0631453
+   ],
+   "approx": false,
+   "photo": {
+    "src": "img/zakopnicka/misto.webp",
+    "w": 1400,
+    "h": 1072
+   },
+   "photo_sm": {
+    "src": "img/zakopnicka/misto-sm.webp",
+    "w": 700,
+    "h": 536
+   },
+   "videos": [],
+   "persons": [
+    {
+     "name": "Fritz Taussig",
+     "id": "fritz-taussig",
+     "text": [
+      "Fritz Taussig se narodil 19. 4. 1900. Před deportací bydlel v Lysé nad Labem. Posledním známým dobrovolným bydlištěm byly Benátky nad Jizerou. Fritz Taussig byl deportován z Prahy do Terezína transportem Cz. Poté byl transportován do Osvětimi, konkrétně 30. 4. 1943. V Osvětimi byl Fritz Taussig 6. 9. 1943 nacisty zavražděn."
+     ],
+     "coords": [
+      50.7840726,
+      15.0631453
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/zakopnicka/fritz-taussig.webp",
+      "w": 700,
+      "h": 685
+     },
+     "note": ""
+    },
+    {
+     "name": "Marie Taussigová",
+     "id": "marie-taussigova",
+     "text": [
+      "Marie Taussigová, rozená Ledererová se narodila 7. 10. 1909. Poslední známé místo bydliště před deportací bylo město Lysá nad Labem. Místo registrace v Protektorátu byly Benátky nad Jizerou. První transport pod označením Cm Marii přesunul z Mladé Boleslavi do Terezína 16. 1. 1943. Marie Taussingerová byla dále deportována z Terezína do Osvětimi 16. 4. 1943. Zavražděna byla zde 6. 9. 1943."
+     ],
+     "coords": [
+      50.7840726,
+      15.0631453
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/zakopnicka/marie-taussigova.webp",
+      "w": 700,
+      "h": 681
+     },
+     "note": ""
+    },
+    {
+     "name": "Hanna Taussigová",
+     "id": "hanna-taussigova",
+     "text": [
+      "Hanna Taussigová se narodila 31. 3. 1934, dcera Marie Taussigové. Posledním známým bydlištěm před deportací bylo město Lysá nad Labem, poté byla registrována v Benátkách nad Jizerou. Hanna byla deportována transportem 16. 1. 1943 z Mladé Boleslavi do Terezína a posléze transportem pod označením Dm, číslo 494, dne 16. 4. 1943 z Terezína do Osvětimi Birkenau. Zde byla nacisty zavražděna."
+     ],
+     "coords": [
+      50.7840726,
+      15.0631453
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/zakopnicka/hanna-taussigova.webp",
+      "w": 700,
+      "h": 685
+     },
+     "note": ""
+    }
+   ],
+   "status": "polozen",
+   "announced": [],
+   "published": null
+  },
+  {
+   "slug": "zborovska",
+   "title": "Zborovská ulice",
+   "addr": "Zborovská 839/8",
+   "coords": [
+    50.7773306,
+    15.0692875
+   ],
+   "approx": false,
+   "photo": {
+    "src": "img/zborovska/misto.webp",
+    "w": 1400,
+    "h": 973
+   },
+   "photo_sm": {
+    "src": "img/zborovska/misto-sm.webp",
+    "w": 700,
+    "h": 486
+   },
+   "videos": [],
+   "persons": [
+    {
+     "name": "Emil Lederer",
+     "id": "emil-lederer",
+     "text": [
+      "Emil Lederer se narodil 22. 9. 1878 v Bukovině na Pardubicku. Zajímavostí je, že za první republiky byl členem Masarykovi letecké ligy.",
+      "Posledním známým místem, které bydlel před deportací byla Praha XIII, přesněji adresa V Olšinách 1328. Za první republiky vedl s manželkou obchod v Liberci, ovšem poslední roky jeho života obchod neprosperoval. Sám Emil Lederer to dával za vinu bojkotu nákupu u židovských obyvatel, jelikož se sám identifikoval jako český Žid. Leder se rozhodl 1. 7. 1938 opustit Liberec. Podal výpověď z nájmu a odhlásil se z trvalého bydliště. V době protektorátu neprovozoval žádnou živnost a žil z úspor. Uvedl, že se nehodlal vrátit do svého původního bydliště v Liberci, jelikož se měl bát možnosti, že návrat do Liberce by pro něj znamenalo přinejmenším vězení. Emil Lederer byl deportován transportem pod označením AAh, č. 206 10.6. 1942, který odvážel okolo jednoho tisíce osob z Prahy do Ujazdowa. Tento transport přežili pouze tři osoby. Během cesty byl jednou z obětí také Emil Lederer."
+     ],
+     "coords": [
+      50.7773306,
+      15.0692875
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/zborovska/emil-lederer.webp",
+      "w": 686,
+      "h": 700
+     },
+     "note": ""
+    },
+    {
+     "name": "Ida Ledererová",
+     "id": "ida-ledererova",
+     "text": [
+      "Ida Ledererová, rozená Bendová se narodila 7. 1. 1883 v Dymokurech na Poděbradsku. Byla Češka židovského vyznání stejně jako její manžel. Jejími sourozenci byli Robert a Richard Bendovi. Ida bydlela v obytném domě č. 13/171 v ulici 5. května v Liberci, kde měla obchod s módním a konfekčním zbožím. V roce 1938, konkrétně 29. 10., uprchla z Liberce do bydliště manžela (Bukovina v okresu Pardubice). Sem si také převezli manželé nábytek do dvou pokojů a kuchyně. Obchod, který do té doby Lederovi provozovali v Liberci, fungoval 19 let. Před 2. světovou válkou podpořili s manželem obranu ČSR koupí dluhopisů. V roce 1941 si vyžádalo policejní ředitelství v Praze překontrolování označení občanského průkazu Idy písmenem J (Jude). Ida byla poté s manželem přesídlena do Prahy XIII. Odvezena byla transportem pod označením AAh, č. 205 a to 10. 6. 1942 z Prahy do Ujazdowa. Ida Lederová během transportu spolu s manželem i mnoha dalšími lidmi zahynula."
+     ],
+     "coords": [
+      50.7773306,
+      15.0692875
+     ],
+     "addr": "",
+     "sources_note": [],
+     "image": {
+      "src": "img/zborovska/ida-ledererova.webp",
+      "w": 689,
+      "h": 700
+     },
+     "note": ""
+    }
+   ],
+   "status": "polozen",
+   "announced": [],
+   "published": null
+  }
+ ]
+}

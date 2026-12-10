@@ -8,6 +8,7 @@ export default defineConfig({
   output: 'static',
   redirects: {
     '/projekty/pribehy-mest': '/ve-jmenu-lilie/',
+    '/projekty/kameny-zmizelych': '/kameny-zmizelych/',
   },
   build: {
     assets: '_assets'

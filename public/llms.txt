@@ -58,7 +58,7 @@ projects_overview = "https://memoriaeloci.cz/projekty"
 past_events = "https://memoriaeloci.cz/probehle-akce"
 privacy_policy = "https://memoriaeloci.cz/zasady-ochrany-osobnich-udaju"
 
-project_stolpersteine = "https://memoriaeloci.cz/projekty/kameny-zmizelych/"
+project_stolpersteine = "https://memoriaeloci.cz/kameny-zmizelych/"
 project_ve_jmenu_lilie = "https://memoriaeloci.cz/ve-jmenu-lilie/"
 project_liberecke_pribehy = "https://memoriaeloci.cz/projekty/liberecke-pribehy"
 project_zapomenuta_mista = "https://memoriaeloci.cz/projekty/zapomenuta-mista-liberec"

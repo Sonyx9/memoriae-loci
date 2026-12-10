@@ -11,6 +11,8 @@ export const projects: Project[] = [
     heroImageDescription: 'Historická fotografie vstupní brány bývalého koncentračního tábora Auschwitz s nápisem ‚Arbeit macht frei‘, symbolu nacistické perzekuce a genocidy.',
     longDescription: 'Jedním z klíčových center pohraničí bylo město Liberec, které před okupací nacionálně socialistickým Německem patřilo mezi nejvýznamnější centra českých Němců.',
     subtitle: 'Kameny zmizelých',
+    // mikroweb z kameny/build.py, sestavuje ho .github/workflows/deploy.yml
+    externalUrl: '/kameny-zmizelych/',
   },
   {
     slug: 'pribehy-mest',

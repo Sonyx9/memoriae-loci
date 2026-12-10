@@ -33,6 +33,10 @@ export async function GET() {
     <loc>${site}/ve-jmenu-lilie/sitemap.xml</loc>
     <lastmod>${now}</lastmod>
   </sitemap>
+  <sitemap>
+    <loc>${site}/kameny-zmizelych/sitemap.xml</loc>
+    <lastmod>${now}</lastmod>
+  </sitemap>
 ${videoSitemapEntry}</sitemapindex>`;
 
   return new Response(xml, {

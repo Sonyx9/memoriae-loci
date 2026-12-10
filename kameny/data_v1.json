@@ -1,0 +1,659 @@
+{
+ "streets": [
+  {
+   "slug": "prazska",
+   "title": "Pražská ulice",
+   "published": "2024-09-03",
+   "videos": [],
+   "persons": [
+    {
+     "name": "Josef Treulich",
+     "text": [
+      "Josef Treulich se narodil v Čechách 24. 8. 1879. Byl manažerem banky a oženil se s Hedwigou, rozenou Taussigovou. Před 2. světovou válkou žil v Liberci v Československu kam přišel již v roce 1918. Byl také posledním předsedou náboženské obce a bydlel v ulici Pražská, č.p. 36. Během války žil v Praze, konkrétně na Praze XII, v ulici Korunní 34. Byl deportován transportem AAv 30. 7. 1942 z Prahy do Terezína. Poté byl deportován transportem Eq 12. 10. 1944 z Terezína do Osvětimi, kde byl 16. 10. 1944 zavražděn."
+     ],
+     "maps": "https://maps.app.goo.gl/7ot7RKRGX56sxM7N7",
+     "old_images": [
+      "2024/09/Josef-Treulich.jpeg"
+     ],
+     "coords": [
+      50.7674174,
+      15.0562242
+     ]
+    },
+    {
+     "name": "Hedwiga Treulichová",
+     "text": [
+      "Hedwiga Treulichová, rozená Taussigová se narodila 19. 6. 1886 a její poslední známé bydliště před deportací byla Praha XII, Korunní 34. Hedwiga byla transportována, stejně jako její dcera a manžel, transportem AAv 30. 7. 1942 z Prahy do Terezína a poté deportována transportem Eq 12. 10. 1944 do Osvětimi. V ten samý den zde byla zavražděna nacisty."
+     ],
+     "maps": "https://maps.app.goo.gl/7ot7RKRGX56sxM7N7",
+     "old_images": [
+      "2024/09/Josef-Treulich.jpeg"
+     ],
+     "coords": [
+      50.7674174,
+      15.0562242
+     ]
+    },
+    {
+     "name": "Hannah Luise Treulich",
+     "text": [
+      "Hannah Luise Treulich se narodila v Liberci v Československu Josefovi a Hedwice Treulichovým 11. 12. 1917. Byla samostatně výdělečně činná a svobodná. Před 2. světovou válkou žila v Liberci. Poslední známou adresou v Protektorátu byla Praha XII, Korunní 34. Následně byla deportována do Terezína z Prahy, stejně jako její rodiče. Transportem označeným Eq se v první polovině října 1944 dostala do Osvětimi, kde byla v den příjezdu zavražděna."
+     ],
+     "maps": "https://maps.app.goo.gl/7ot7RKRGX56sxM7N7",
+     "old_images": [
+      "2024/09/Josef-Treulich.jpeg"
+     ],
+     "coords": [
+      50.7674174,
+      15.0562242
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "husova",
+   "title": "Husova ulice",
+   "published": "2024-09-06",
+   "videos": [
+    {
+     "id": "qjyWfqAE99w",
+     "title": "Stolpersteine na Husově ulici v Liberci: Příběh rodiny Steinerových📜"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Margharete Steiner",
+     "text": [
+      "Margharete Steiner, rozená Guth, se narodila 21. června 1897 v Liberci. Její rodiče byli Friedrich Guth (narozený 7. května 1871) a Marie Králová (narozena 10. března 1871). Měla jednoho bratra jménem Johann, který se narodil 31. října 1898. Provdala se za Josefa Steinera (1885-1933) z Holešovic. Pár měl tři děti, Alice (nar. 1921), Suzanne (nar. 1924) a Peter (nar. 1926). Steinerovi žili z výdělků rodinné textilní firmy. Tato firma má své kořeny v roce 1894 kdy Filipp Kral založil firmu Philipp Kral a Comp. s mechanickou tkalcovnou v Horní Rokytnici, která se stala uznávanou obchodní firmou se suknem na Liberecku.",
+      "Roku 1916 Filipp Kral zemřel a firma připadla jeho švagrovi Friedrichu Guthovi, čili otci Margharety. Ten do firmy přibral svého syna Hanse a zetě Josefa Steinera a společně firmu značně rozšířili. O jejich zámožnosti svědčí vila 986/89 na dnešní Husově ulici, kde žily rodiny Hanse Gutha a Josefa Steinera. Poslední adresa rodiny před deportací byla v Praze VII. Poté byla Margharete deportována do koncentračního tábora v Terezíně, konkrétně 4. září 1942. O čtyři dny později byla Margharete deportována do vyhlazovacího tábora Malý Trostinec. Zde byla Margharete Steiner a její potomci zavražděni ve věku 16, 18 a 21 let. Její matka Matylda Baronová Guth (narozená 10. prosince 1869) byla deportována 15. října 1942 transportem Bv z Terezína do vyhlazovacího tábora Treblinka. Její bratr byl zavražděn v Osvětimi 3. července 1943. Její otec byl pravděpodobně také zavražděn. Osud její švagrové a jejího synovce Harryho Guth, který se narodil 22. června 1928, není jasný."
+     ],
+     "maps": "https://maps.app.goo.gl/KYthdLxbSgn1qgA19",
+     "old_images": [
+      "2024/09/M_Steiner-1.jpeg"
+     ],
+     "coords": [
+      50.7730994,
+      15.0793605
+     ]
+    },
+    {
+     "name": "Alice Steiner",
+     "text": [
+      "Alice Steinerová, nejstarší dcera Margarety Steinerové, narozená 26. 3. 1921 byla během války deportována transportem nejdříve do Terezína, poté transportem Bk, č. 226 do Malého Trostince, kde byla 8. 9. 1942 zavražděna."
+     ],
+     "maps": "https://maps.app.goo.gl/KYthdLxbSgn1qgA19",
+     "old_images": [
+      "2024/09/Alice_Steiner.jpeg"
+     ],
+     "coords": [
+      50.7730994,
+      15.0793605
+     ],
+     "note": "Původní web odkazoval omylem na Pražskou ulici; opraveno na adresu rodiny (Husova)."
+    },
+    {
+     "name": "Suzanne Steiner",
+     "text": [
+      "Suzanne Steinerová se narodila 18. 7. 1924 a během války byla stejně jako její sourozenci deportována do Terezína, poté transportem Bk, č. 226 do Malého Trostince v Bělorusku, kde byla 8. 9. 1942 zavražděna."
+     ],
+     "maps": "https://maps.app.goo.gl/KYthdLxbSgn1qgA19",
+     "old_images": [
+      "2024/09/Suzanne_Steiner.jpeg"
+     ],
+     "coords": [
+      50.7730994,
+      15.0793605
+     ],
+     "note": "Původní web odkazoval omylem na Pražskou ulici; opraveno na adresu rodiny (Husova)."
+    },
+    {
+     "name": "Peter Steiner",
+     "text": [
+      "Peter Steiner se narodil 4. 2. 1926. Jeho rodiči byli Josef Steiner, který zemřel v roce 1933 a Margharete Guth. Měl dvě sestry, Alice (narozena 1921) a Suzanne (narozena 1924). Po převzetí moci národními socialisty musela rodina opustit Liberec. Poslední domovská adresa rodiny před deportací byla v Praze VII. Dne 10. 8. 1942 byl tehdy šestnáctiletý Peter Steiner deportován do Terezína. 4. 9. 1942 dorazily do tábora také jeho matka a dvě sestry. O čtyři dny později, 8. září 1942, byli všichni čtyři členové rodiny deportováni do vyhlazovacího tábora Malý Trostinec. Tam byl Peter Steiner, jeho matka i sestry, zavražděni nacisty."
+     ],
+     "maps": "https://maps.app.goo.gl/KYthdLxbSgn1qgA19",
+     "old_images": [
+      "2024/09/Petr_Steiner.jpeg"
+     ],
+     "coords": [
+      50.7730994,
+      15.0793605
+     ],
+     "note": "Původní web odkazoval omylem na Pražskou ulici; opraveno na adresu rodiny (Husova)."
+    }
+   ]
+  },
+  {
+   "slug": "jablonecka",
+   "title": "Jablonecká ulice",
+   "published": "2024-09-06",
+   "videos": [
+    {
+     "id": "m0F-7sBPGOY",
+     "title": "Stolpersteine v Liberci: Osud Otty a Anny Goltzových 🕯️"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Otto Goltz",
+     "text": [
+      "Otto Goltz se narodil ve Vídni 5. 12. 1865. Následovně se přestěhoval na Moravu, kde se seznámil se svou ženou Annou. Ti se posléze společně přemístili do Liberce. Zde působil jako místopředseda Hlavního spolku německého průmyslu. Byl majitelem textilních firem Sigmund Goldsmied a Weigsdorfer Textilwerke AG, které se zaměřovali se na výrobu a export látek všeho druhu. Jistou dobu také působil jako člen Správní komise obchodní a průmyslové komory. V září 1938 utekl na Moravu, odkud pocházela jeho manželka. Následovně nějakou dobu působil v Praze, jelikož jeho poslední adresa v Protektorátu byla vedena na Praze XII, v ulici Římská číslo 35. Dne 9. 7. 1942 byl transportem AAp převezen z Prahy do Terezína, kde dne 4. 12. 1942 umírá."
+     ],
+     "maps": "https://maps.app.goo.gl/CHzSoH65F2Lv9KUQ8",
+     "old_images": [
+      "2024/09/Otto_Goltz.jpeg"
+     ],
+     "coords": [
+      50.7679926,
+      15.0640129
+     ]
+    },
+    {
+     "name": "Anna Goltz",
+     "text": [
+      "Anna Goltzová se narodila 1. 3. 1871. Byla manželkou Libereckého továrníka Otty Goltze. Její poslední adresa v Protektorátu byla vedena na Praze XII, v ulici Římská číslo 35. Byla transportována společně s manželem 9. 7. 1942 transportem AAp z Prahy do Terezína. Následovně byla již sama, 11 dní po smrti svého manžela, převezena 15. 12. 1943 transportem Dr do Osvětimi, kde 27. 12. 1943 zemřela."
+     ],
+     "maps": "https://maps.app.goo.gl/CHzSoH65F2Lv9KUQ8",
+     "old_images": [
+      "2024/09/Anna_Goltz1.png"
+     ],
+     "coords": [
+      50.7679926,
+      15.0640129
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "kozinova",
+   "title": "Kozinova ulice",
+   "published": "2024-09-06",
+   "videos": [],
+   "persons": [
+    {
+     "name": "Františka Pokorná",
+     "text": [
+      "Františka Sara Pokorná, rozená Karlsteinová se narodila 6. 10. 1879. Matka Františky Pokorné se jmenovala Magda Karlsteinová, narozena v roce 1858. Jejím posledním bydlištěm před deportací byl Nový Bydžov. Během války byla 13. 6. 1942 deportována s transportem označeným AAd, č. 307 z Kolína do Terezína. V tomto zařízení zůstala zhruba 4 měsíce a poté byla přesunuta transportem pod označením By, č. 680 z Terezína do Osvětimi – Birkenau, konkrétně 26.10.1942. Zde byla nacisty zavražděna. Stejnými transporty byla deportována i její matka Magda Karlsteinová.",
+      "Tato informace je založena na seznamu vězňů tábora Terezín, který se nachází v Terezínské památné knize."
+     ],
+     "maps": "https://maps.app.goo.gl/zfb13NNUF1W5EDzU9",
+     "old_images": [
+      "2024/09/Frantiska-Pokorna.jpeg"
+     ],
+     "coords": [
+      50.7764665,
+      15.0573732
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "masarykova",
+   "title": "Masarykova ulice",
+   "published": "2024-09-06",
+   "videos": [],
+   "persons": [
+    {
+     "name": "Berta Soyková",
+     "text": [
+      "Berta Soyková, rozená Kohnová se narodila 1. 1. 1864 v Praze. Zde také na Praze I. bydlela, a to na Dlouhé třídě č.p. 922. Posledním známým bydlištěm před deportací je Praha XII a také Praha I – Na Perštýně č. 2. Berta Soyková byla deportována transportem AAs, č. 289 20. 7. 1942 z Prahy do Terezína. V polovině prosince následujícího roku jí transport Dr, č. 1902 dopravil do Osvětimi, kde Berta Soyková zavražděna 27. 12. 1943. Stolperstein Berty Soykové lze najít i v Praze."
+     ],
+     "maps": "https://maps.app.goo.gl/5i4LXrd18cmHuijE9",
+     "old_images": [
+      "2024/09/Berta-Soykova.jpeg"
+     ],
+     "coords": [
+      50.7734593,
+      15.0663285
+     ]
+    },
+    {
+     "name": "Ludvík Soyka",
+     "text": [
+      "Ludvík Soyka se narodil 9. 5. 1867 v Liberci. Jeho rodina však pocházela ze západních Čech. Rodina se živila výrobou a prodejem destilátů a vín již od roku 1854, kdy otec Ludvíka Soyky (Eduard Soyka) založil v Barvířské ulici čp. 15 rodinný velkoobchod s vínem a destiláty.",
+      "Ludvík Soyka bydlel také v Praze v ulici Dlouhá č.p 11. Ludvík Soyka si vzal za manželku Melanii rozenou Bergmannovou. Během války pracoval jako náměstek ředitele banky. Ludvíka Soyku přesunuli z Prahy do Terezína transportem AAs 20. 7. 1942. Posléze byl 25. 8. 1942 deportován transportem označeným Bc do Malého Trostince na území Běloruska. Zde byl nacisty zavražděn."
+     ],
+     "maps": "https://maps.app.goo.gl/5i4LXrd18cmHuijE9",
+     "old_images": [
+      "2024/09/Ludvik-Soyka.jpeg"
+     ],
+     "coords": [
+      50.7734593,
+      15.0663285
+     ]
+    },
+    {
+     "name": "Melania Soyková",
+     "text": [
+      "Melania Soyková, rozená Bergmannová se narodila 23. 4. 1879. Posledním známým bydlištěm byla Praha I, ulice Dlouhá č. p. 7. Nejdříve byla deportována transportem AAs, č. 291 20. 7. 1942 z Prahy do Terezína. Po více než měsíci (25. 8. 1942) byla deportována s transportem Bc, č. 606 do Malého Trostince, kde byla zavražděna."
+     ],
+     "maps": "https://maps.app.goo.gl/5i4LXrd18cmHuijE9",
+     "old_images": [
+      "2024/09/Melanie-Soykova.jpeg"
+     ],
+     "coords": [
+      50.7734593,
+      15.0663285
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "na-ladech",
+   "title": "Na Ladech",
+   "published": "2024-09-06",
+   "videos": [],
+   "persons": [
+    {
+     "name": "Ester Fischler",
+     "text": [
+      "Ester Fischler se narodila v polském Przemyslu 10. 3. 1864. Byla hospodyní a později se provdala za muže jménem Eliezer. Před 2. světovou válkou žila v Liberci a za války v Poděbradech. Poděbrady byly také jejím posledním bydlištěm před deportací, která proběhla 9. 6. 1942 transportem AAc, který putoval z Kolína do Terezína. Posléze byla ještě deportována 15. 12. 1943 transportem pod označením Dr do Osvětimi, kde byla následně zavražděna 1. 2. 1943.",
+      "Tato informace je založena na stránce výpovědi předložené jejím vnukem Yaakovem Vakhtelem Wachtelem."
+     ],
+     "maps": "https://maps.app.goo.gl/Cd6j1G56qkYo3a8Z7",
+     "old_images": [
+      "2024/09/Ester-Fischlerova.jpeg"
+     ],
+     "coords": [
+      50.7703608,
+      15.0531625
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "1-maje",
+   "title": "1. máje",
+   "published": "2024-11-06",
+   "videos": [],
+   "persons": [
+    {
+     "name": "Siegfried Freund",
+     "text": [
+      "MUDr. Siegfried Freund, narozen 2. května 1869 v Novém Bydžově, pracoval jako praktický a ženský lékař v ulici 1. máje. V protokolu s uprchlíkem z pohraničí se označil za Čecha židovského vyznání, původně zaškrtnul českou národnost, která je však následně přeškrtnuta a tužkou doplněna německá národnost. V této situaci rovněž použil jméno Vítězslav místo Siegfried. Tento protokol byl sepsán 28. října 1938, kdy Siegfried s rodinou uprchl z Liberce, přičemž uvádí, že s sebou neměl žádný majetek.",
+      "Liberec opustil 25. září 1938 ze strachu z blížící se války. Necítil se bezpečně jakožto Čech židovského vyznání v oblasti, která mohla být obsazena Německem. Jedním z důvodů jeho obav byl i veřejný útok, který na něj v květnu 1938 podnikl krajský úřad SDP v Jablonci nad Nisou, kvůli pro-republikové aktivitě jeho syna. O přesunu do Prahy uvažoval již dříve, kde žily jeho dvě dcery, Charlotte a Marie, a syn Ludvík. V Praze žil z úspor a důchodu, lékařskou praxi zde neprovozoval a návrat do Liberce neplánoval. Siegfriedovi a jeho manželce bylo odebráno státní občanství Protektorátu Čechy a Morava.",
+      "Jeho poslední bydliště před deportací bylo v Praze XII, Hradešínská 31. Dne 22. prosince 1942 byl transportem Ck, číslo 15, deportován z Prahy do Terezína, spolu s více než tisícovkou osob, z nichž přežilo pouze 143. Siegfried Freund zemřel 16. listopadu 1943 v Terezíně."
+     ],
+     "maps": "https://maps.app.goo.gl/ZoxbqfzeKr7vUSNw9",
+     "old_images": [
+      "2024/11/freud.webp"
+     ],
+     "coords": [
+      50.7659818,
+      15.0524332
+     ]
+    },
+    {
+     "name": "Klara Freund",
+     "text": [
+      "Klára Freundová, rozená Ledererová, se narodila 14. ledna 1878. Její poslední známá adresa před deportací byla v Praze XII, na Hradešínské ulici č. 31. Na konci prosince 1942 byla Klára Freundová deportována do Terezína transportem označeným Ck, číslo 16, což byl jiný transport než ten, kterým byl do Terezína převezen její manžel Siegfried Freund. Klára Freundová zemřela v Terezíně v polovině června 1944."
+     ],
+     "maps": "https://maps.app.goo.gl/ZoxbqfzeKr7vUSNw9",
+     "old_images": [
+      "2024/11/klara-freund.webp"
+     ],
+     "coords": [
+      50.7659818,
+      15.0524332
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bendlova-ulice",
+   "title": "Bendlova ulice",
+   "published": "2024-11-06",
+   "videos": [],
+   "persons": [
+    {
+     "name": "Adele Königstein",
+     "text": [
+      "Adele Königstein, rozená Schnitzerová se narodila 8. 8. 1892 ve Varnsdorfu. Byla dcerou továrníka Josefa Schitzera a jeho ženy Bedřišky. 17. ledna 1937 přišla rodina o manžela a otce JUDr. Rudolfa Königsteina. který se živil jako advokát a zastával funkci prvního viceprezidenta lóže Societé. Poslední kancelář před svou smrtí měl v paláci Dunaj. Rodina žila v Bendlově ulici čp. 15. Její mateřskou řečí byla Němčina, ale ovládala také francouzštinu a němčinu. Identifikovala se jako židovka izraelského vyznání. Na podzim 1938 opustila i s dcerou Liberec a v novém podnájmu v Praze pobývala od 29. 9. 1938. V liberecké bance měla údajně poukázky na 150 tis. Kč. Byla úřady 26. 4. 1939 shledána z mravního a politického hlediska jako nezávadná. Poslední známé místo bydliště před deportací byla Praha I, místo registrace v Protektorátu pak Praha VII, Veverkova 8. Deportovaná 24.10.1942 transportem Ca, č. 765, poté deportována do Osvětimi transportem pod označením By, č. 1678 (26. 10. 1942), zavražděna 26. 10. 1942 v Osvětimi."
+     ],
+     "maps": "https://maps.app.goo.gl/1W4MadKvZGQU81rp6",
+     "old_images": [
+      "2024/11/adele.webp"
+     ],
+     "coords": [
+      50.7736966,
+      15.0784624
+     ]
+    },
+    {
+     "name": "Edith Königstein",
+     "text": [
+      "Edith Königstein se narodila 6. dubna 1921. Do svého posledního dobrovolného bydliště v Praze I se přestěhovala s matkou 29. září 1938. V červnu 1939, ve svých osmnácti letech, studovala Edith českou školu užitých umění v Praze II. Před deportací do Terezína bydlela na adrese Praha VII, Veverkova 8. Dne 24. října 1942 byla deportována transportem Ca, č. 764, který zahrnoval 1004 osob, z nichž 888 válku nepřežilo.",
+      "O dva dny později, 26. října 1942, byla Edith transportována z Terezína do Osvětimi transportem By, č. 1677. Z celkového počtu 1867 deportovaných přežilo pouze 37 osob. Edith Königstein zemřela v koncentračním táboře ve věku pouhých 21 let."
+     ],
+     "maps": "https://maps.app.goo.gl/1W4MadKvZGQU81rp6",
+     "old_images": [
+      "2024/11/edith.webp"
+     ],
+     "coords": [
+      50.7736966,
+      15.0784624
+     ]
+    },
+    {
+     "name": "Jaroslav Rosenbach",
+     "text": [
+      "JUDr. Jaroslav Rosenbach působil jako právník v Reichenbergu, kde vedl advokátní kancelář na dnešním náměstí Dr. Edvarda Beneše, č.p. 23. Mimo svou právnickou činnost pracoval také jako přísežný tlumočník pro češtinu, němčinu a ruštinu.",
+      "V roce 1938, po zesílení antisemitských nálad v Liberci, se Jaroslav Rosenbach se svou rodinou uchýlil do obce Libníkovice v Královéhradeckém kraji. Odtud byli 25. července 1942 nuceně deportováni do ghetta v Terezíně, a to speciálním transportem Ez-St_31, č. 115, určeným výhradně pro členy rodiny Rosenbachových. Následoval další výjimečný transport 1. září 1942, kdy byli převezeni z Terezína do estonského Raasiku (transport Be, č. 2) – jediný transport z Terezína, který směřoval do Estonska. Po příjezdu do Raasiku byli všichni členové rodiny, s výjimkou dcery Anny, zavražděni při selekci."
+     ],
+     "maps": "https://maps.app.goo.gl/Lac1iuoYNLpWnVss7",
+     "old_images": [
+      "2024/11/J_Rosenbach.webp"
+     ],
+     "coords": [
+      50.7737725,
+      15.0789789
+     ]
+    },
+    {
+     "name": "Blanka Rosenbach",
+     "text": [
+      "Blanka Rosenbachová, rozená 27. června 1896, byla manželkou Karla Rosenbacha a matkou tří dětí. Společně se svou rodinou prošla všemi nucenými transporty. Nejprve byli 25. července 1942 deportováni do ghetta v Terezíně a následně 1. září 1942 pokračovali z Terezína do estonského Raasiku v transportu Be, č. 2, což byl jediný transport z Terezína, který směřoval do Estonska. Po příjezdu do Raasiku byla Blanka Rosenbachová spolu s většinou své rodiny zavražděna nacisty."
+     ],
+     "maps": "https://maps.app.goo.gl/Lac1iuoYNLpWnVss7",
+     "old_images": [
+      "2024/11/Blanka-Rosenbachova.webp"
+     ],
+     "coords": [
+      50.7737725,
+      15.0789789
+     ]
+    },
+    {
+     "name": "Heřman Rosenbach",
+     "text": [
+      "Heřman Rosenbach, mladší syn rodiny Rosenbachových, byl deportován spolu s rodinou z Libníkovic. Na rozdíl od ostatních členů měl však v Protektorátu Čechy a Morava registrovanou odlišnou adresu – na Praze VIII, V Mezihoří 6. Spolu s rodinou prošel nejprve transportem do Terezína 25. července 1942 a poté 1. září 1942 transportem do estonského Raasiku, kde většina rodiny při příjezdu zahynula."
+     ],
+     "maps": "https://maps.app.goo.gl/Lac1iuoYNLpWnVss7",
+     "old_images": [
+      "2024/11/Herman-Rosenbach.webp"
+     ],
+     "coords": [
+      50.7737725,
+      15.0789789
+     ]
+    },
+    {
+     "name": "Karel Rosenbach",
+     "text": [
+      "Karel Rosenbach, starší syn rodiny Rosenbachových, sdílel s rodinou těžkou cestu transportem na daleký severovýchod. Společně prošli deportací do ghetta v Terezíně, odkud byli 1. září 1942 posláni transportem do estonského Raasiku, jediným transportem z Terezína, který vedl do Estonska. Karel zemřel během selekce po příjezdu, společně s většinou své rodiny, ve věku pouhých 19 let."
+     ],
+     "maps": "https://maps.app.goo.gl/Lac1iuoYNLpWnVss7",
+     "old_images": [
+      "2024/11/Karel-Rosenbach.webp"
+     ],
+     "coords": [
+      50.7737725,
+      15.0789789
+     ]
+    },
+    {
+     "name": "Anna Rosenbach",
+     "text": [
+      "Anna Rosenbachová byla jedinou členkou rodiny Rosenbachových, která přežila hrůzy holocaustu. Bylo jí pouhých 15 let, když byla společně s rodinou deportována. Po vraždě jejího otce, matky a obou bratrů v Estonsku ji čekala strastiplná cesta po dalších koncentračních táborech v Estonsku, Polsku a Německu. V táborech byla nucena pracovat v lesích, na polích, odklízet trosky po bombardování a pracovat v továrnách zbrojního průmyslu. Kromě nelidského zacházení a hladu musela čelit i krutým zimám a epidemii tyfu, které mnohé vězně připravily o život.",
+      "Ačkoliv Anna válku přežila, utrpěla nezměrné ztráty a prošla si nevýslovným utrpením. I proto jí dnes náleží vlastní Stolperstein (pamětní kámen), umístěný vedle kamenů připomínajících členy její rodiny, kteří se již domů nikdy nevrátili."
+     ],
+     "maps": "https://maps.app.goo.gl/Lac1iuoYNLpWnVss7",
+     "old_images": [
+      "2024/11/Anna-Rosenbachova.webp"
+     ],
+     "coords": [
+      50.7737725,
+      15.0789789
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "namesti-dr-edvarda-benese",
+   "title": "Náměstí Dr. Edvarda Beneše",
+   "published": "2024-11-06",
+   "videos": [],
+   "persons": [
+    {
+     "name": "Friedrich Sommer",
+     "text": [
+      "Friedrich Sommer, narozený 19. ledna 1875 poblíž Brna, studoval na pražské konzervatoři, kde byl doložen jako student v roce 1890. Profesní dráhu zahájil jako druhý dirigent v olomouckém Městském divadle (1899–1900), poté se stal prvním dirigentem opery (1900–1901). V říjnu 1905 se připojil k Městskému divadlu v Liberci (Reichenberg), kde působil jako dirigent až do roku 1922. Od roku 1906 zde společně s Karlem Krugem vedl divadlo a vytvořil úspěšný operní a dramatický program, který oslovoval široké publikum ochotné za kvalitní představení zaplatit. Pod jeho vedením se již před 1. světovou válkou uváděla Wagnerova díla jako Prsten Nibelungů a Tristan a Isolda.",
+      "Po smrti Karla Kruga v roce 1919 vedl divadlo společně s jeho vdovou Karolínou Krugovou. V roce 1920 založil vlastní hudební a divadelní agenturu, která se specializovala na koncerty, hostující představení a přednášky. V letech 1923–1925 a znovu 1929–1934 byl ředitelem libereckého divadla, kde v sezóně 1930/31 vystoupila jako Madame Butterfly japonská sopranistka Hat Hat Yuasa.",
+      "Po podepsání Mnichovské dohody v roce 1938 Sommer odešel z Liberce a uchýlil se do rodného Brna, kde žil u své sestry. Poslední známá adresa před deportací se také nacházela v Brně. Byl deportován transportem G s číslem 808, který 2. prosince 1941 vyrazil z Brna do Terezína a přepravil přes tisíc lidí. V roce 1943 byl následně z Terezína deportován do Osvětimi, kam dorazil těsně před Vánocemi."
+     ],
+     "maps": "https://maps.app.goo.gl/5L9cLuSEG7A3yF1q7",
+     "old_images": [
+      "2024/11/Sommer.webp"
+     ],
+     "coords": [
+      50.7705216,
+      15.0584467
+     ]
+    },
+    {
+     "name": "Oskar Basch",
+     "text": [
+      "Oskar Basch se narodil 7. listopadu 1879 v Linci. V roce 1934 se přestěhoval do Liberce z Karlových Varů a od roku 1936 zastával pozici ředitele libereckého městského divadla. Za jeho vedení byly na scénu uvedeny významné operní inscenace, včetně Smetanova *Dalibora* a Straussovy *Elektřy*. Jeho poslední známé bydliště před deportací byla Libnická 10, Praha XII.",
+      "Dne 12. února 1942 byl deportován transportem X s číslem 405 z Prahy do Terezína, který odvezl přes tisíc lidí, z nichž přežilo pouhých 86. Následně byl 11. března 1942 transportován pod označením Aa s číslem 339 do Izbice, kde byl zavražděn."
+     ],
+     "maps": "https://maps.app.goo.gl/BjaQcGRVemWF32hd9",
+     "old_images": [
+      "2024/11/Basch.webp"
+     ],
+     "coords": [
+      50.7705117,
+      15.0586466
+     ]
+    },
+    {
+     "name": "Walter Schürmacher",
+     "text": [
+      "JUDr. Walter Schnürmacher se narodil 26. srpna 1905. Jeho otec Wilhelm, původem z Rakouska, se do Liberce přestěhoval v roce 1887 a působil zde na významných postech. V letech 1900 až 1911 vykonával funkci předsedy místní náboženské obce a v letech 1910 až 1916 zastával post zástupce náboženské obce v krajské školní radě a reprezentoval zemskou židovskou organizaci. Wilhelm Schnürmacher vlastnil vilu v dnešní Horově ulici a společně se synem Walterem vedli advokátní kancelář na náměstí Dr. E. Beneše.",
+      "Před deportací bylo jejich poslední známé bydliště v Praze XIII, třída Krále Jiřího 791. Dne 2. července 1942 byli oba deportováni transportem AAl z Prahy do Terezína a o 26 dní později z Terezína do Baranovič. Transport měl původně směřovat do Minsku, avšak kvůli masové vyhlazovací akci byl zastaven v Baranovičích. Lidé, kteří vystoupili, byli přesvědčeni, že na ně čeká přestávka s teplým jídlem. Část z nich byla na místě postřílena, jiní skončili v pojízdných plynových komorách. Z tisíce deportovaných nikdo nepřežil; JUDr. Walter Schnürmacher byl zavražděn spolu s ostatními dne 28. července 1942."
+     ],
+     "maps": "https://maps.app.goo.gl/ZBoZ2ZGoWmhnqGZLA",
+     "old_images": [
+      "2024/11/Schnurmacher.webp"
+     ],
+     "coords": [
+      50.768902,
+      15.0579551
+     ]
+    },
+    {
+     "name": "Alfred Kraus",
+     "text": [
+      "O Alfredu Krausovi je známo jen málo informací. Jeho jméno se objevuje v jedné básni, která poskytuje stručné svědectví o jeho životě. Víme, že byl Rom, a dosud (k roku 2019) zůstává jedinou romskou obětí v Liberci, která má svůj vlastní „Kámen zmizelých“."
+     ],
+     "maps": "https://maps.app.goo.gl/K5tVLQerdVccRqeh7",
+     "old_images": [
+      "2024/11/Kraus.webp"
+     ],
+     "coords": [
+      50.7690914,
+      15.0573367
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": {
+  "o-stolpersteinech": {
+   "headings": [
+    "Stolpersteine",
+    "Přispějte na pokládání kamenů zmizelých",
+    "Boj proti zapomnění",
+    "Poselství proti nenávisti",
+    "Podpora historického odkazu",
+    "Odpovědnost za minulost",
+    "Připomínka boje proti totalitě",
+    "Projekt podporují",
+    "Odebírejte náš občasník",
+    "Provozovatel",
+    "O nás",
+    "Důležité odkazy"
+   ],
+   "paras": [
+    "Stolpersteine, pro které se vžil český název Kameny zmizelých, se dají doslova přeložit jako „kameny, o které je třeba klopýtnout“. Jedná se o betonovou dlažební kostku o velikosti 10×10 centimetrů s mosaznou deskou, na které se nachází jméno a životní data obětí nacistického vyhlazování nebo pronásledování. Tento památník má mimo jiné také připomínat barbarské chování nacistického režimu v Německu, kdy byly v mnoha případech použity náhrobní desky z židovských hřbitovů jako materiál pro stavbu chodníků. Stolpersteine jsou nechráněné vůči přírodním podmínkám i lidskému faktoru. V dnešní době se na světě nachází více než 70,000 Stolpersteine a jedná se tak o největší decentralizovaný památník na světě.",
+    "Zdroj videa: Český rozhlas Liberec – https://liberec.rozhlas.cz/",
+    "Autorem tohoto konceptu je Gunter Demnig, který zasadil první Stolperstein před radnici v Kolíně nad Rýnem v prosinci 1992. Projekt dal vzniknout myšlence, že by si každá z obětí zasloužila vlastní památník a sám Gunter Demnig v podpoře této ideje cituje Talmud, kde se píše:",
+    "„Člověk je zapomenut ve chvíli, kdy je zapomenuto jeho jméno.“",
+    "Většina Stolpersteine ​​připomíná židovské oběti holocaustu. Jsou zde ale i takové, které připomínají Sinti a Romy, homosexuály, tělesně nebo mentálně postižené, svědky Jehovovi, mormony, černochy, členy komunistické i sociálně demokratické strany, členy protinacistického odboje, křesťanské opozice, Zednáře a v neposlední řadě také vojáky bojujících proti nacismu.",
+    "Člověk je zapomenut ve chvíli, kdy je zapomenuto jeho jméno.",
+    "Lukáš Koula – Pro své klienty zajišťuje tvorbu reklamních kampaní na platformách SKlik a Google Ads. Nebo Vám vytvoří e-shopu na míru.",
+    "Memoriae Loci, z.ú.\nPrávní forma: Ústav\nIČO: 21168415\ninfo@memoriaeloci.cz\nU 257/KSUL Krajský soud v Ústí nad Labem\nČ. účtu: 183848685/0600",
+    "Usilujeme o zachování historické paměti a kultury prostřednictvím vzdělávacích programů a projektů. Naše mise spočívá v připomínání historie a podpoře vzájemného porozumění nejen pro budoucí generace.",
+    "Naše vize\nZásady ochrany osobních údajů\nZásady cookies\nZápis v OR\nMemoranda o spolupráci\nMožnost podpory projektu"
+   ],
+   "links": [
+    "https://lukaskoula.com/",
+    "https://memoriaeloci.cz/#newsletter",
+    "https://memoriaeloci.cz/nase-vize/",
+    "https://memoriaeloci.cz/ochrana-osobnich-udaju/",
+    "https://memoriaeloci.cz/zasady-cookies/",
+    "https://or.justice.cz/ias/ui/vypis-sl-firma?subjektId=1228147"
+   ]
+  },
+  "kde-kameny-najdete": {
+   "headings": [
+    "Kde kameny najdete?",
+    "Bendlova ulice",
+    "1. máje",
+    "Náměstí Dr. Edvarda Beneše",
+    "Husova ulice",
+    "Jablonecká ulice",
+    "Kozinova ulice",
+    "Masarykova ulice",
+    "Na Ladech",
+    "Pražská ulice",
+    "Odebírejte náš občasník",
+    "Provozovatel",
+    "O nás",
+    "Důležité odkazy"
+   ],
+   "paras": [
+    "Stolpersteiny, v češtině známé jako Kameny zmizelých, jsou památníky věnované obětem nacistického režimu. Jedná se o malé betonové kostky s mosaznou deskou, na které jsou vyryta jména, data a informace o jednotlivcích, kteří byli pronásledováni, deportováni a zavražděni během druhé světové války. Stolpersteiny se pokládají na chodníky před domy, kde oběti naposledy žily, a jejich cílem je udržet živou vzpomínku na jejich osudy. Tento projekt, který zahájil umělec Gunter Demnig v roce 1992, má dnes po celém světě více než 70 000 kamenů, čímž se stal největším decentralizovaným památníkem holocaustu a nacistického pronásledování.",
+    "Pokládání Stolpersteinů je důležitým aktem nejen pro připomenutí obětí, ale také jako symbol boje proti zapomnění a nenávisti. Každý nový kámen zviditelňuje příběhy těch, kteří trpěli pod režimem, a zároveň varuje současné i budoucí generace před opakováním podobných tragédií. Kameny na těchto místech připomínají, že historie je stále součástí našich ulic a že je důležité udržovat paměť živou. Pokládání Stolpersteinů přináší nejen historickou osvětu, ale i příležitost k úctě a zamyšlení nad tím, jaký význam má lidskost a spravedlnost ve světě.",
+    "Memoriae Loci, z.ú.\nPrávní forma: Ústav\nIČO: 21168415\ninfo@memoriaeloci.cz\nU 257/KSUL Krajský soud v Ústí nad Labem\nČ. účtu: 183848685/0600",
+    "Usilujeme o zachování historické paměti a kultury prostřednictvím vzdělávacích programů a projektů. Naše mise spočívá v připomínání historie a podpoře vzájemného porozumění nejen pro budoucí generace.",
+    "Naše vize\nZásady ochrany osobních údajů\nZásady cookies\nZápis v OR\nMemoranda o spolupráci\nMožnost podpory projektu"
+   ],
+   "links": [
+    "https://memoriaeloci.cz/#newsletter",
+    "https://memoriaeloci.cz/nase-vize/",
+    "https://memoriaeloci.cz/ochrana-osobnich-udaju/",
+    "https://memoriaeloci.cz/zasady-cookies/",
+    "https://or.justice.cz/ias/ui/vypis-sl-firma?subjektId=1228147"
+   ]
+  },
+  "prispejte-na-stolpersteine": {
+   "headings": [
+    "Podpořte náš projekt",
+    "Pokládání kamenů zmizelých",
+    "O Projektu Stolpersteine",
+    "Odebírej náš občasník",
+    "Provozovatel",
+    "O nás",
+    "Důležité odkazy"
+   ],
+   "paras": [
+    "Pomozte nám zachovat vzpomínky na oběti holocaustu prostřednictvím projektu Stolpersteine. Vaše podpora je klíčová pro udržení historie živé.",
+    "Č. účtu: 183848685/0600",
+    "Kontakt pro vystavení dokladu o daru a možnost spolupráce",
+    "Bc. Radek Moťka – ředitel Memoriae Loci, z.ú.\nradek.motka@memoriaeloci.cz",
+    "V Československu došlo v prvních poválečných letech k výrazným změnám v oblasti politické, sociální a národnostní. Tyto proměny ve společnosti jsou zvláště patrné v pohraničních oblastech. Jedním z klíčových center pohraničí bylo město Liberec, které před okupací nacionálně socialistickým Německem patřilo mezi nejvýznamnější centra českých Němců. Po osvobození se charakter města výrazně změnil. Původní obyvatelstvo bylo až na výjimky vysídleno do některé z okupačních zón Německa a v rámci procesu osídlení pohraničí „nahrazeno“ obyvatelstvem slovanského původu. Díky tomuto procesu zmizeli původní němečtí obyvatelé a v důsledku válečných událostí i ti, kteří byli Norimberskými zákony označeny za židy, cíleně z „paměti“ města. Tento proces „zapomínání“ byl završen po únorových změnách roku 1948. Cílem projektu je tento deficit napravit.",
+    "Memoriae Loci, z.ú.\nPrávní forma: Ústav\nIČO: 21168415\ninfo@memoriaeloci.cz\nU 257/KSUL Krajský soud v Ústí nad Labem\nČ. účtu: 183848685/0600",
+    "Usilujeme o zachování historické paměti a kultury prostřednictvím vzdělávacích programů a projektů. Naše mise spočívá v připomínání historie a podpoře vzájemného porozumění nejen pro budoucí generace.",
+    "Naše vize\nZásady ochrany osobních údajů\nZásady cookies\nZápis v OR\nMemoranda o spolupráci\nMožnost podpory projektu"
+   ],
+   "links": [
+    "https://memoriaeloci.cz/#newsletter",
+    "https://memoriaeloci.cz/nase-vize/",
+    "https://memoriaeloci.cz/ochrana-osobnich-udaju/",
+    "https://memoriaeloci.cz/zasady-cookies/",
+    "https://or.justice.cz/ias/ui/vypis-sl-firma?subjektId=1228147"
+   ]
+  },
+  "kontakt": {
+   "headings": [
+    "Kontakt",
+    "Memoriae Loci, z.ú",
+    "E-mail",
+    "Dary od fyzických a právnických osob",
+    "",
+    "Odebírejte náš občasník",
+    "Provozovatel",
+    "O nás",
+    "Důležité odkazy"
+   ],
+   "paras": [
+    "Usilujeme o zachování historické paměti a kultury prostřednictvím vzdělávacích programů a projektů. Naše mise spočívá v připomínání historie a podpoře vzájemného porozumění nejen pro budoucí generace.",
+    "Nezisková organizace\nPrávní forma: Ústav\nMlýnská 602/31,\n46001 Liberec\nIČO: 21168415\nU 257/KSUL Krajský soud v Ústí nad Labem",
+    "info@memoriaeloci.com",
+    "Č. účtu: 183848685/0600\nIBAN: CZ84 0600 0000 0003 8486 8895\nBIC: AGBACZPP",
+    "Kontakt pro vystavení dokladu o daru a možnost spolupráce",
+    "Bc. Radek Moťka – ředitel Memoriae Loci, z.ú.\nradek.motka@memoriaeloci.cz",
+    "Mediální zastoupení, eventy a marketing\nMgr. Lukáš Koula – předseda správní rady Memoriae Loci, z.ú.\nlukas.koula@memoriaeloci.cz",
+    "Memoriae Loci, z.ú.\nPrávní forma: Ústav\nIČO: 21168415\ninfo@memoriaeloci.cz\nU 257/KSUL Krajský soud v Ústí nad Labem\nČ. účtu: 183848685/0600",
+    "Usilujeme o zachování historické paměti a kultury prostřednictvím vzdělávacích programů a projektů. Naše mise spočívá v připomínání historie a podpoře vzájemného porozumění nejen pro budoucí generace.",
+    "Naše vize\nZásady ochrany osobních údajů\nZásady cookies\nZápis v OR\nMemoranda o spolupráci\nMožnost podpory projektu"
+   ],
+   "links": [
+    "https://ares.gov.cz/ekonomicke-subjekty/res/21168415",
+    "https://memoriaeloci.cz/#newsletter",
+    "https://memoriaeloci.cz/nase-vize/",
+    "https://memoriaeloci.cz/ochrana-osobnich-udaju/",
+    "https://memoriaeloci.cz/zasady-cookies/",
+    "https://or.justice.cz/ias/ui/vypis-sl-firma?subjektId=1228147"
+   ]
+  },
+  "index": {
+   "headings": [
+    "Kameny zmizelých",
+    "Kdy a kde?",
+    "Krajská věděcká knihovna",
+    "21. října 2024",
+    "17:00",
+    "Catharina a Thomas, děti Hanse Petera Perlmanna, se po pěti letech vrátí do Liberce spolu se svými rodinami, aby uvedli do světa knihu \"Návrat domů\".",
+    "Bendlova ulice",
+    "1. máje",
+    "Náměstí Dr. Edvarda Beneše",
+    "Husova ulice",
+    "Jablonecká ulice",
+    "Kozinova ulice",
+    "Masarykova ulice",
+    "Na Ladech",
+    "Pražská ulice",
+    "Odebírej náš občasník",
+    "Provozovatel",
+    "O nás",
+    "Důležité odkazy"
+   ],
+   "paras": [
+    "Stolpersteine, pro které se vžil český název Kameny zmizelých, se dají doslova přeložit jako „kameny, o které je třeba klopýtnout“.",
+    "Každý příspěvek pomáhá rozšiřovat tyto památníky, které připomínají hrůzy holocaustu a pronásledování. Společně můžeme zajistit, aby jména nevinných obětí nezmizela z paměti, a postavit se proti nenávisti a netoleranci.",
+    "Pokládání kamenů zmizelých",
+    "Kameny zmizelých",
+    "Kameny zmizelých",
+    "Kameny zmizelých",
+    "Kameny zmizelých",
+    "Kameny zmizelých",
+    "Kameny zmizelých",
+    "Kameny zmizelých",
+    "Kameny zmizelých",
+    "Kameny zmizelých",
+    "Memoriae Loci, z.ú.\nPrávní forma: Ústav\nIČO: 21168415\ninfo@memoriaeloci.cz\nU 257/KSUL Krajský soud v Ústí nad Labem\nČ. účtu: 183848685/0600",
+    "Usilujeme o zachování historické paměti a kultury prostřednictvím vzdělávacích programů a projektů. Naše mise spočívá v připomínání historie a podpoře vzájemného porozumění nejen pro budoucí generace.",
+    "Naše vize\nZásady ochrany osobních údajů\nZásady cookies\nZápis v OR\nMemoranda o spolupráci\nMožnost podpory projektu"
+   ],
+   "links": [
+    "https://memoriaeloci.cz/#newsletter",
+    "https://memoriaeloci.cz/nase-vize/",
+    "https://memoriaeloci.cz/ochrana-osobnich-udaju/",
+    "https://memoriaeloci.cz/zasady-cookies/",
+    "https://or.justice.cz/ias/ui/vypis-sl-firma?subjektId=1228147",
+    "https://www.facebook.com/locimemoriae"
+   ]
+  }
+ }
+}

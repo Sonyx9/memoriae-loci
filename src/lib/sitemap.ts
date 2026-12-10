@@ -62,6 +62,7 @@ const STATIC_PAGES: SitemapUrl[] = [
   { loc: '/podporte-nas', changefreq: 'monthly', priority: 0.8 },
   { loc: '/kontakt', changefreq: 'monthly', priority: 0.7 },
   // /ve-jmenu-lilie/ je mikroweb z repa skaut-osa – má vlastní sitemap (/ve-jmenu-lilie/sitemap.xml v sitemap-index)
+  // /kameny-zmizelych/ je mikroweb z kameny/build.py – má vlastní sitemap (/kameny-zmizelych/sitemap.xml v sitemap-index)
   { loc: '/zasady-ochrany-osobnich-udaju', changefreq: 'yearly', priority: 0.5 },
   { loc: '/zasady-cookies', changefreq: 'yearly', priority: 0.3 },
   { loc: '/projekty', changefreq: 'weekly', priority: 0.9 },
