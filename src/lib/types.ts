@@ -34,4 +34,6 @@ export interface Project {
   longDescription?: string;
   externalUrl?: string;
   subtitle?: string;
+  /** Podtitul jen v menu Projekty (když se má lišit od karty na úvodu) */
+  menuSubtitle?: string;
 }

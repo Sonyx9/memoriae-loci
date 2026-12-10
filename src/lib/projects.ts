@@ -13,6 +13,7 @@ export const projects: Project[] = [
     subtitle: 'Kameny zmizelých',
     // mikroweb z kameny/build.py, sestavuje ho .github/workflows/deploy.yml
     externalUrl: '/kameny-zmizelych/',
+    menuSubtitle: 'Stolpersteine Liberec',
   },
   {
     slug: 'pribehy-mest',

@@ -67,8 +67,8 @@ const navItems = [
                     {...(isExternalUrl ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
                   >
                     <div class="font-medium">{project.name}</div>
-                    {project.subtitle && (
-                      <div class="text-xs text-slate-300 mt-0.5">{project.subtitle}</div>
+                    {(project.menuSubtitle || project.subtitle) && (
+                      <div class="text-xs text-slate-300 mt-0.5">{project.menuSubtitle || project.subtitle}</div>
                     )}
                   </a>
                 );
@@ -168,8 +168,8 @@ const navItems = [
               {...(isExternalUrl ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
             >
               <div class="font-medium">{project.name}</div>
-              {project.subtitle && (
-                <div class="text-xs text-slate-300 mt-0.5">{project.subtitle}</div>
+              {(project.menuSubtitle || project.subtitle) && (
+                <div class="text-xs text-slate-300 mt-0.5">{project.menuSubtitle || project.subtitle}</div>
               )}
             </a>
           );
